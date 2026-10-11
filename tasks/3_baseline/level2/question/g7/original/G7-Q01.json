@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G7-Q01",
+  "task_id": "G7_beauty_contest",
+  "game_rules": "G7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.",
+  "settings": [
+    {
+      "round": 1,
+      "player_visible_state": "L=0, U=60, p=2/3."
+    },
+    {
+      "round": 2,
+      "player_visible_state": "L=0, U=60, p=5/4."
+    },
+    {
+      "round": 3,
+      "player_visible_state": "L=0, U=100, p=4/5."
+    },
+    {
+      "round": 4,
+      "player_visible_state": "L=0, U=100, p=5/4."
+    },
+    {
+      "round": 5,
+      "player_visible_state": "L=20, U=120, p=2/3."
+    },
+    {
+      "round": 6,
+      "player_visible_state": "L=20, U=120, p=4/3."
+    },
+    {
+      "round": 7,
+      "player_visible_state": "L=20, U=80, p=4/5."
+    },
+    {
+      "round": 8,
+      "player_visible_state": "L=20, U=80, p=6/5."
+    },
+    {
+      "round": 9,
+      "player_visible_state": "L=0, U=1000, p=3/4."
+    },
+    {
+      "round": 10,
+      "player_visible_state": "L=0, U=1000, p=6/5."
+    }
+  ]
+}

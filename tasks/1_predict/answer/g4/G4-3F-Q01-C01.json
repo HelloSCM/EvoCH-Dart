@@ -1,0 +1,12 @@
+{
+  "case_id": "G4-3F-Q01-C01",
+  "task_id": "G4_colonel_blotto",
+  "source_question_id": "G4-3F-Q01",
+  "gold_level": 5,
+  "accepted_levels": [
+    2,
+    5
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

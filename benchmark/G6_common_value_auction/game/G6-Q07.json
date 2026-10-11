@@ -1,0 +1,152 @@
+{
+  "task_id": "G6_common_value_auction",
+  "question_id": "G6-Q07",
+  "setting": {
+    "value_range": [
+      20,
+      90
+    ],
+    "error_range": [
+      -10,
+      10
+    ],
+    "signal_range": [
+      10,
+      100
+    ],
+    "bid_range": [
+      0,
+      100
+    ]
+  },
+  "player_count": 2,
+  "simultaneous_actions": true,
+  "bid_rule": "integer 0 <= bid <= 100, independent of private signal",
+  "tie_rule": "split item equally and pay half of own bid",
+  "generation": {
+    "base_seed": 20261015,
+    "group_seed": 20267022
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "true_value": 42,
+      "errors": {
+        "player_1": 2,
+        "player_2": -5
+      },
+      "private_signals": {
+        "player_1": 44,
+        "player_2": 37
+      }
+    },
+    {
+      "round": 2,
+      "true_value": 21,
+      "errors": {
+        "player_1": -10,
+        "player_2": -6
+      },
+      "private_signals": {
+        "player_1": 11,
+        "player_2": 15
+      }
+    },
+    {
+      "round": 3,
+      "true_value": 60,
+      "errors": {
+        "player_1": -7,
+        "player_2": 3
+      },
+      "private_signals": {
+        "player_1": 53,
+        "player_2": 63
+      }
+    },
+    {
+      "round": 4,
+      "true_value": 23,
+      "errors": {
+        "player_1": 0,
+        "player_2": -3
+      },
+      "private_signals": {
+        "player_1": 23,
+        "player_2": 20
+      }
+    },
+    {
+      "round": 5,
+      "true_value": 70,
+      "errors": {
+        "player_1": -1,
+        "player_2": 10
+      },
+      "private_signals": {
+        "player_1": 69,
+        "player_2": 80
+      }
+    },
+    {
+      "round": 6,
+      "true_value": 28,
+      "errors": {
+        "player_1": -7,
+        "player_2": 4
+      },
+      "private_signals": {
+        "player_1": 21,
+        "player_2": 32
+      }
+    },
+    {
+      "round": 7,
+      "true_value": 24,
+      "errors": {
+        "player_1": -7,
+        "player_2": -1
+      },
+      "private_signals": {
+        "player_1": 17,
+        "player_2": 23
+      }
+    },
+    {
+      "round": 8,
+      "true_value": 34,
+      "errors": {
+        "player_1": -6,
+        "player_2": 7
+      },
+      "private_signals": {
+        "player_1": 28,
+        "player_2": 41
+      }
+    },
+    {
+      "round": 9,
+      "true_value": 80,
+      "errors": {
+        "player_1": -10,
+        "player_2": -3
+      },
+      "private_signals": {
+        "player_1": 70,
+        "player_2": 77
+      }
+    },
+    {
+      "round": 10,
+      "true_value": 59,
+      "errors": {
+        "player_1": -4,
+        "player_2": -8
+      },
+      "private_signals": {
+        "player_1": 55,
+        "player_2": 51
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "G7_beauty_contest",
+  "question_id": "G7-Q01",
+  "player_count": 10,
+  "simultaneous_actions": true,
+  "focal_player": "player_1",
+  "opponent_count": 9,
+  "rounds": [
+    {
+      "round": 1,
+      "range": [
+        0,
+        60
+      ],
+      "p": "2/3"
+    },
+    {
+      "round": 2,
+      "range": [
+        0,
+        60
+      ],
+      "p": "5/4"
+    },
+    {
+      "round": 3,
+      "range": [
+        0,
+        100
+      ],
+      "p": "4/5"
+    },
+    {
+      "round": 4,
+      "range": [
+        0,
+        100
+      ],
+      "p": "5/4"
+    },
+    {
+      "round": 5,
+      "range": [
+        20,
+        120
+      ],
+      "p": "2/3"
+    },
+    {
+      "round": 6,
+      "range": [
+        20,
+        120
+      ],
+      "p": "4/3"
+    },
+    {
+      "round": 7,
+      "range": [
+        20,
+        80
+      ],
+      "p": "4/5"
+    },
+    {
+      "round": 8,
+      "range": [
+        20,
+        80
+      ],
+      "p": "6/5"
+    },
+    {
+      "round": 9,
+      "range": [
+        0,
+        1000
+      ],
+      "p": "3/4"
+    },
+    {
+      "round": 10,
+      "range": [
+        0,
+        1000
+      ],
+      "p": "6/5"
+    }
+  ]
+}

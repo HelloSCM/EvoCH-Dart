@@ -1,0 +1,11 @@
+{
+  "case_id": "G5-K10-Q03-C03",
+  "task_id": "G5_private_value_auction",
+  "source_question_id": "G5-K10-Q03",
+  "gold_level": 2,
+  "accepted_levels": [
+    2
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

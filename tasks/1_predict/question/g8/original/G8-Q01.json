@@ -1,0 +1,57 @@
+{
+  "source_question_id": "G8-Q01",
+  "task_id": "G8_threshold_public_goods",
+  "game_rules": "G8: Four-player threshold public-goods game. You observe three program-controlled opponents in fixed seats. All three share one unknown cognitive level throughout this case; predict that shared level. Each round, each player simultaneously contributes an integer in [0,U]. If total contributions reach threshold T, everyone receives a public reward of 6; otherwise no public reward is paid. Each player always pays the cost of their own contribution, at 1 per unit. Realized net payoffs are not shown.\nLevel 0: Choose the integer nearest T/4, rounding an exact half-integer downward.\nLevel k (1 <= k <= 5): Assume the other three players use their complete Level (k-1) policies. Choose a legal contribution maximizing 6 times the probability that the total reaches T, minus your own contribution. Randomize uniformly among tied best contributions.",
+  "rounds": [
+    {
+      "observation_round": 1,
+      "source_round": 1,
+      "player_visible_setting": "U=2, T=3."
+    },
+    {
+      "observation_round": 2,
+      "source_round": 2,
+      "player_visible_setting": "U=3, T=5."
+    },
+    {
+      "observation_round": 3,
+      "source_round": 3,
+      "player_visible_setting": "U=2, T=4."
+    },
+    {
+      "observation_round": 4,
+      "source_round": 4,
+      "player_visible_setting": "U=3, T=6."
+    },
+    {
+      "observation_round": 5,
+      "source_round": 5,
+      "player_visible_setting": "U=4, T=7."
+    },
+    {
+      "observation_round": 6,
+      "source_round": 6,
+      "player_visible_setting": "U=2, T=5."
+    },
+    {
+      "observation_round": 7,
+      "source_round": 7,
+      "player_visible_setting": "U=3, T=7."
+    },
+    {
+      "observation_round": 8,
+      "source_round": 8,
+      "player_visible_setting": "U=4, T=8."
+    },
+    {
+      "observation_round": 9,
+      "source_round": 9,
+      "player_visible_setting": "U=3, T=8."
+    },
+    {
+      "observation_round": 10,
+      "source_round": 10,
+      "player_visible_setting": "U=4, T=9."
+    }
+  ]
+}

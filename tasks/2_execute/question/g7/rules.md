@@ -1,0 +1,3 @@
+G7: Ten-player beauty contest. Each round, all ten players simultaneously choose an integer in [L,U]. The target is p times their average, including your own choice. The player closest to the target gets 1; tied closest players share 1 equally.
+Level 0: Choose uniformly among the integers in [L,U] intersected with [pL,pU].
+Level 1: Multiply the mean of the complete Level 0 distribution by p. Levels 2 through 5: Multiply the preceding level's mean by p. At each level, round to the nearest integer, rounding exact half-integers upward, then clamp to [L,U]. Different Level 0 players sample independently.

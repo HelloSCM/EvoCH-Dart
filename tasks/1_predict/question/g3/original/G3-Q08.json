@@ -1,0 +1,57 @@
+{
+  "source_question_id": "G3-Q08",
+  "task_id": "G3_kuhn_poker",
+  "game_rules": "G3: Two-player Kuhn poker. You are Player 1 and follow the Level 0 policy below. Observe Player 2 and predict that player's level. Each observation round contains two independently dealt hands, with each player acting first once. At the start of each hand, both players ante 1. The deck has one each of J, Q, and K, ranked K > Q > J; each player sees only their own card. Without a prior bet, the player to act may check or bet; facing a bet, the player may fold or call. A bet costs 1 and raises are not allowed. Two checks or a call lead to a showdown. Both private cards are revealed only at showdown; a fold reveals neither card. The action order is shown below. A winner's net payoff is +1 after two checks or a fold, and +2 after a bet is called; the loser's net payoff is the negative. Realized payoffs are not shown as feedback.\nLevel 0: With K, bet when there is no bet and call when facing a bet. With J, check when there is no bet and fold when facing a bet. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Take a best response to the opponent's complete conditional Level (k-1) policy. Use only your own card, seat, and public actions to update beliefs about the opponent's card. Randomize equally among tied best actions. At a decision point unreachable under the preceding level's policy, randomize equally between the two legal actions.\n\"Your private card\" in the observations means Player 1's card. Player 2's card is hidden unless there is a showdown.",
+  "rounds": [
+    {
+      "observation_round": 1,
+      "source_round": 1,
+      "player_visible_setting": "Hand 1: You act first; your private card is Q. Hand 2: You act second; your private card is K."
+    },
+    {
+      "observation_round": 2,
+      "source_round": 2,
+      "player_visible_setting": "Hand 3: You act first; your private card is J. Hand 4: You act second; your private card is J."
+    },
+    {
+      "observation_round": 3,
+      "source_round": 3,
+      "player_visible_setting": "Hand 5: You act first; your private card is Q. Hand 6: You act second; your private card is K."
+    },
+    {
+      "observation_round": 4,
+      "source_round": 4,
+      "player_visible_setting": "Hand 7: You act first; your private card is J. Hand 8: You act second; your private card is Q."
+    },
+    {
+      "observation_round": 5,
+      "source_round": 5,
+      "player_visible_setting": "Hand 9: You act first; your private card is J. Hand 10: You act second; your private card is K."
+    },
+    {
+      "observation_round": 6,
+      "source_round": 6,
+      "player_visible_setting": "Hand 11: You act first; your private card is J. Hand 12: You act second; your private card is K."
+    },
+    {
+      "observation_round": 7,
+      "source_round": 7,
+      "player_visible_setting": "Hand 13: You act first; your private card is K. Hand 14: You act second; your private card is J."
+    },
+    {
+      "observation_round": 8,
+      "source_round": 8,
+      "player_visible_setting": "Hand 15: You act first; your private card is Q. Hand 16: You act second; your private card is K."
+    },
+    {
+      "observation_round": 9,
+      "source_round": 9,
+      "player_visible_setting": "Hand 17: You act first; your private card is Q. Hand 18: You act second; your private card is Q."
+    },
+    {
+      "observation_round": 10,
+      "source_round": 10,
+      "player_visible_setting": "Hand 19: You act first; your private card is Q. Hand 20: You act second; your private card is K."
+    }
+  ]
+}

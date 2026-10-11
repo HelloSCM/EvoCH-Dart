@@ -1,0 +1,4255 @@
+{
+  "task_id": "G6_common_value_auction",
+  "question_id": "G6-Q04",
+  "policy_version": "g6_level_k_v1",
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sampling": {
+    "base_seed": 20261015,
+    "group_seed": 20267019
+  },
+  "policies": {
+    "10": {
+      "0": {
+        "support": [
+          10
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          15
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/42"
+      },
+      "2": {
+        "support": [
+          17
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/7"
+      },
+      "3": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/42"
+      },
+      "4": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1/42"
+      },
+      "5": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1/42"
+      }
+    },
+    "11": {
+      "0": {
+        "support": [
+          11
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          15
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "109/84"
+      },
+      "2": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "83/84"
+      },
+      "3": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "2/7"
+      },
+      "4": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1/21"
+      },
+      "5": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1/42"
+      }
+    },
+    "12": {
+      "0": {
+        "support": [
+          12
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          16
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "23/18"
+      },
+      "2": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "79/63"
+      },
+      "3": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "34/63"
+      },
+      "4": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/63"
+      },
+      "5": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "2/63"
+      }
+    },
+    "13": {
+      "0": {
+        "support": [
+          13
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          16
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/4"
+      },
+      "2": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "125/84"
+      },
+      "3": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "16/21"
+      },
+      "4": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1/4"
+      },
+      "5": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1/42"
+      }
+    },
+    "14": {
+      "0": {
+        "support": [
+          14
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          17
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "17/14"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "37/21"
+      },
+      "3": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "20/21"
+      },
+      "4": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "17/35"
+      },
+      "5": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "13/210"
+      }
+    },
+    "15": {
+      "0": {
+        "support": [
+          15
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          17
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "295/252"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "535/252"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "82/63"
+      },
+      "4": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "29/42"
+      },
+      "5": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "17/84"
+      }
+    },
+    "16": {
+      "0": {
+        "support": [
+          16
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          18
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "47/42"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "103/42"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "493/294"
+      },
+      "4": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "37/42"
+      },
+      "5": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "127/294"
+      }
+    },
+    "17": {
+      "0": {
+        "support": [
+          17
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          18
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "89/84"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/4"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "97/48"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "409/336"
+      },
+      "5": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "53/84"
+      }
+    },
+    "18": {
+      "0": {
+        "support": [
+          18
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "125/126"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "190/63"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "7/3"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "85/54"
+      },
+      "5": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "22/27"
+      }
+    },
+    "19": {
+      "0": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/12"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "13/4"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "183/70"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "19/10"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "67/60"
+      }
+    },
+    "20": {
+      "0": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/6"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "145/42"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "63/22"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "169/77"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "16/11"
+      }
+    },
+    "21": {
+      "0": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/72"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "913/252"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1553/504"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "59/24"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "37/21"
+      }
+    },
+    "22": {
+      "0": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/78"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "79/21"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "892/273"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "113/42"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "53/26"
+      }
+    },
+    "23": {
+      "0": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/84"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "325/84"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "503/147"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "425/147"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1343/588"
+      }
+    },
+    "24": {
+      "0": {
+        "support": [
+          24
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/18"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "71/18"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "319/90"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "964/315"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "787/315"
+      }
+    },
+    "25": {
+      "0": {
+        "support": [
+          25
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/96"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "335/84"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "349/96"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "307/96"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "901/336"
+      }
+    },
+    "26": {
+      "0": {
+        "support": [
+          26
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/102"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "4"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1319/357"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "337/102"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "17/6"
+      }
+    },
+    "27": {
+      "0": {
+        "support": [
+          27
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/108"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1003/252"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "67/18"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1277/378"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "319/108"
+      }
+    },
+    "28": {
+      "0": {
+        "support": [
+          28
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/114"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/14"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "989/266"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "65/19"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1214/399"
+      }
+    },
+    "29": {
+      "0": {
+        "support": [
+          29
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/24"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "323/84"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1031/280"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "961/280"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "31/10"
+      }
+    },
+    "30": {
+      "0": {
+        "support": [
+          30
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          19
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "235/63"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1594/441"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1003/294"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "919/294"
+      }
+    },
+    "31": {
+      "0": {
+        "support": [
+          31
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          20
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "235/63"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1594/441"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1003/294"
+      }
+    },
+    "32": {
+      "0": {
+        "support": [
+          32
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          21
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "235/63"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1594/441"
+      }
+    },
+    "33": {
+      "0": {
+        "support": [
+          33
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          22
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "235/63"
+      }
+    },
+    "34": {
+      "0": {
+        "support": [
+          34
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          23
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "35": {
+      "0": {
+        "support": [
+          35
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          24
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          24
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          24
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          24
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          24
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "36": {
+      "0": {
+        "support": [
+          36
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          25
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          25
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          25
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          25
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          25
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "37": {
+      "0": {
+        "support": [
+          37
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          26
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          26
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          26
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          26
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          26
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "38": {
+      "0": {
+        "support": [
+          38
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          27
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          27
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          27
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          27
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          27
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "39": {
+      "0": {
+        "support": [
+          39
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          28
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          28
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          28
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          28
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          28
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "40": {
+      "0": {
+        "support": [
+          40
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          29
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          29
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          29
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          29
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          29
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "41": {
+      "0": {
+        "support": [
+          41
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          30
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          30
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          30
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          30
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          30
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "42": {
+      "0": {
+        "support": [
+          42
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          31
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          31
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          31
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          31
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          31
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "43": {
+      "0": {
+        "support": [
+          43
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          32
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          32
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          32
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          32
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          32
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "44": {
+      "0": {
+        "support": [
+          44
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          33
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          33
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          33
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          33
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          33
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "45": {
+      "0": {
+        "support": [
+          45
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          34
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          34
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          34
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          34
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          34
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "46": {
+      "0": {
+        "support": [
+          46
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          35
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          35
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          35
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          35
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          35
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "47": {
+      "0": {
+        "support": [
+          47
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          36
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          36
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          36
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          36
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          36
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "48": {
+      "0": {
+        "support": [
+          48
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          37
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          37
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          37
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          37
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          37
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "49": {
+      "0": {
+        "support": [
+          49
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          38
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          38
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          38
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          38
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          38
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "50": {
+      "0": {
+        "support": [
+          50
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          39
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          39
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          39
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          39
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          39
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "51": {
+      "0": {
+        "support": [
+          51
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          40
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          40
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          40
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          40
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          40
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "52": {
+      "0": {
+        "support": [
+          52
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          41
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          41
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          41
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          41
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          41
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "53": {
+      "0": {
+        "support": [
+          53
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          42
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          42
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          42
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          42
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          42
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "54": {
+      "0": {
+        "support": [
+          54
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          43
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          43
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          43
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          43
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          43
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "55": {
+      "0": {
+        "support": [
+          55
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          44
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          44
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          44
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          44
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          44
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "56": {
+      "0": {
+        "support": [
+          56
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          45
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          45
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          45
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          45
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          45
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "57": {
+      "0": {
+        "support": [
+          57
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          46
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          46
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          46
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          46
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          46
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "58": {
+      "0": {
+        "support": [
+          58
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          47
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          47
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          47
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          47
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          47
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "59": {
+      "0": {
+        "support": [
+          59
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          48
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          48
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          48
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          48
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          48
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "60": {
+      "0": {
+        "support": [
+          60
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          49
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          49
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          49
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          49
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          49
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "61": {
+      "0": {
+        "support": [
+          61
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          50
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          50
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          50
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          50
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          50
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "62": {
+      "0": {
+        "support": [
+          62
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          51
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          51
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          51
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          51
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          51
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "63": {
+      "0": {
+        "support": [
+          63
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          52
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          52
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          52
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          52
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          52
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "64": {
+      "0": {
+        "support": [
+          64
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          53
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          53
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          53
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          53
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          53
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "65": {
+      "0": {
+        "support": [
+          65
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          54
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          54
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          54
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          54
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          54
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "66": {
+      "0": {
+        "support": [
+          66
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          55
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          55
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          55
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          55
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          55
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "67": {
+      "0": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          56
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          56
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          56
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          56
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          56
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "68": {
+      "0": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          57
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          57
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          57
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          57
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          57
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "69": {
+      "0": {
+        "support": [
+          69
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          58
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          58
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          58
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          58
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          58
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "70": {
+      "0": {
+        "support": [
+          70
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          59
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          59
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          59
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          59
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          59
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "71": {
+      "0": {
+        "support": [
+          71
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          60
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          60
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          60
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          60
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          60
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "72": {
+      "0": {
+        "support": [
+          72
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          61
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          61
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          61
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          61
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          61
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "73": {
+      "0": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          62
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          62
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          62
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          62
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          62
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "74": {
+      "0": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          63
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          63
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          63
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          63
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          63
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      }
+    },
+    "75": {
+      "0": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          64
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          64
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          64
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          64
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "251/63"
+      }
+    },
+    "76": {
+      "0": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          65
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          65
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          65
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          65
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1928/441"
+      }
+    },
+    "77": {
+      "0": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          66
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          66
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          66
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          66
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "295/63"
+      }
+    },
+    "78": {
+      "0": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "4": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "722/147"
+      }
+    },
+    "79": {
+      "0": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          71
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1759/441"
+      },
+      "4": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "545/147"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "743/147"
+      }
+    },
+    "80": {
+      "0": {
+        "support": [
+          80
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          69
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/126"
+      },
+      "2": {
+        "support": [
+          69
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/126"
+      },
+      "3": {
+        "support": [
+          72
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3853/882"
+      },
+      "4": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "76/21"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "2252/441"
+      }
+    },
+    "81": {
+      "0": {
+        "support": [
+          81
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          70
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/24"
+      },
+      "2": {
+        "support": [
+          70
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "47/12"
+      },
+      "3": {
+        "support": [
+          72
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3937/840"
+      },
+      "4": {
+        "support": [
+          67
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1027/280"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "221/42"
+      }
+    },
+    "82": {
+      "0": {
+        "support": [
+          82
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          71
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/114"
+      },
+      "2": {
+        "support": [
+          70
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "57/14"
+      },
+      "3": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "669/133"
+      },
+      "4": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3127/798"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "113/21"
+      }
+    },
+    "83": {
+      "0": {
+        "support": [
+          83
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          72
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/108"
+      },
+      "2": {
+        "support": [
+          71
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1063/252"
+      },
+      "3": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "338/63"
+      },
+      "4": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3253/756"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "689/126"
+      }
+    },
+    "84": {
+      "0": {
+        "support": [
+          84
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/102"
+      },
+      "2": {
+        "support": [
+          71
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "61/14"
+      },
+      "3": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "676/119"
+      },
+      "4": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3343/714"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "116/21"
+      }
+    },
+    "85": {
+      "0": {
+        "support": [
+          85
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/96"
+      },
+      "2": {
+        "support": [
+          72
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "377/84"
+      },
+      "3": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1345/224"
+      },
+      "4": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3427/672"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "233/42"
+      }
+    },
+    "86": {
+      "0": {
+        "support": [
+          86
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/18"
+      },
+      "2": {
+        "support": [
+          72
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "83/18"
+      },
+      "3": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1331/210"
+      },
+      "4": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3469/630"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "349/63"
+      }
+    },
+    "87": {
+      "0": {
+        "support": [
+          87
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/84"
+      },
+      "2": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "397/84"
+      },
+      "3": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1303/196"
+      },
+      "4": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3469/588"
+      },
+      "5": {
+        "support": [
+          68
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/2"
+      }
+    },
+    "88": {
+      "0": {
+        "support": [
+          88
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/78"
+      },
+      "2": {
+        "support": [
+          73
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "29/6"
+      },
+      "3": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "633/91"
+      },
+      "4": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "3427/546"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1492/273"
+      }
+    },
+    "89": {
+      "0": {
+        "support": [
+          89
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/72"
+      },
+      "2": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1243/252"
+      },
+      "3": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "51/7"
+      },
+      "4": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "419/63"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "373/63"
+      }
+    },
+    "90": {
+      "0": {
+        "support": [
+          90
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/6"
+      },
+      "2": {
+        "support": [
+          74
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "211/42"
+      },
+      "3": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "584/77"
+      },
+      "4": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1634/231"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1471/231"
+      }
+    },
+    "91": {
+      "0": {
+        "support": [
+          91
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          80
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11/12"
+      },
+      "2": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "143/28"
+      },
+      "3": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "473/60"
+      },
+      "4": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1571/210"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1429/210"
+      }
+    },
+    "92": {
+      "0": {
+        "support": [
+          92
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          81
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "125/126"
+      },
+      "2": {
+        "support": [
+          75
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "653/126"
+      },
+      "3": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "443/54"
+      },
+      "4": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1487/189"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1366/189"
+      }
+    },
+    "93": {
+      "0": {
+        "support": [
+          93
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          81
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "89/84"
+      },
+      "2": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "21/4"
+      },
+      "3": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "407/48"
+      },
+      "4": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "691/84"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "641/84"
+      }
+    },
+    "94": {
+      "0": {
+        "support": [
+          94
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          82
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "47/42"
+      },
+      "2": {
+        "support": [
+          76
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "223/42"
+      },
+      "3": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1291/147"
+      },
+      "4": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1268/147"
+      },
+      "5": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1177/147"
+      }
+    },
+    "95": {
+      "0": {
+        "support": [
+          95
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          82
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "295/252"
+      },
+      "2": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "193/36"
+      },
+      "3": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "572/63"
+      },
+      "4": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "571/63"
+      },
+      "5": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "2131/252"
+      }
+    },
+    "96": {
+      "0": {
+        "support": [
+          96
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          83
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "17/14"
+      },
+      "2": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "227/42"
+      },
+      "3": {
+        "support": [
+          77
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "28/3"
+      },
+      "4": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "199/21"
+      },
+      "5": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1879/210"
+      }
+    },
+    "97": {
+      "0": {
+        "support": [
+          97
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          83
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "5/4"
+      },
+      "2": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "457/84"
+      },
+      "3": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1619/168"
+      },
+      "4": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "827/84"
+      },
+      "5": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1585/168"
+      }
+    },
+    "98": {
+      "0": {
+        "support": [
+          98
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          84
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "23/18"
+      },
+      "2": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "689/126"
+      },
+      "3": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "625/63"
+      },
+      "4": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1285/126"
+      },
+      "5": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "1249/126"
+      }
+    },
+    "99": {
+      "0": {
+        "support": [
+          99
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          84
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "109/84"
+      },
+      "2": {
+        "support": [
+          82
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "116/21"
+      },
+      "3": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "425/42"
+      },
+      "4": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "295/28"
+      },
+      "5": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "871/84"
+      }
+    },
+    "100": {
+      "0": {
+        "support": [
+          100
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": null
+      },
+      "1": {
+        "support": [
+          85
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "55/42"
+      },
+      "2": {
+        "support": [
+          82
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "40/7"
+      },
+      "3": {
+        "support": [
+          78
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "72/7"
+      },
+      "4": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "11"
+      },
+      "5": {
+        "support": [
+          79
+        ],
+        "probability_per_action": "1",
+        "best_expected_reward_against_previous_level": "451/42"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "player_1": {
+        "actions": {
+          "0": 57,
+          "1": 46,
+          "2": 46,
+          "3": 46,
+          "4": 46,
+          "5": 46
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 58,
+          "1": 47,
+          "2": 47,
+          "3": 47,
+          "4": 47,
+          "5": 47
+        }
+      }
+    },
+    {
+      "round": 2,
+      "player_1": {
+        "actions": {
+          "0": 67,
+          "1": 56,
+          "2": 56,
+          "3": 56,
+          "4": 56,
+          "5": 56
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 75,
+          "1": 64,
+          "2": 64,
+          "3": 64,
+          "4": 64,
+          "5": 68
+        }
+      }
+    },
+    {
+      "round": 3,
+      "player_1": {
+        "actions": {
+          "0": 41,
+          "1": 30,
+          "2": 30,
+          "3": 30,
+          "4": 30,
+          "5": 30
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 37,
+          "1": 26,
+          "2": 26,
+          "3": 26,
+          "4": 26,
+          "5": 26
+        }
+      }
+    },
+    {
+      "round": 4,
+      "player_1": {
+        "actions": {
+          "0": 89,
+          "1": 78,
+          "2": 74,
+          "3": 75,
+          "4": 77,
+          "5": 78
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 79,
+          "1": 68,
+          "2": 68,
+          "3": 71,
+          "4": 67,
+          "5": 68
+        }
+      }
+    },
+    {
+      "round": 5,
+      "player_1": {
+        "actions": {
+          "0": 38,
+          "1": 27,
+          "2": 27,
+          "3": 27,
+          "4": 27,
+          "5": 27
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 46,
+          "1": 35,
+          "2": 35,
+          "3": 35,
+          "4": 35,
+          "5": 35
+        }
+      }
+    },
+    {
+      "round": 6,
+      "player_1": {
+        "actions": {
+          "0": 81,
+          "1": 70,
+          "2": 70,
+          "3": 72,
+          "4": 67,
+          "5": 68
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 86,
+          "1": 75,
+          "2": 72,
+          "3": 74,
+          "4": 76,
+          "5": 68
+        }
+      }
+    },
+    {
+      "round": 7,
+      "player_1": {
+        "actions": {
+          "0": 85,
+          "1": 74,
+          "2": 72,
+          "3": 74,
+          "4": 76,
+          "5": 68
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 81,
+          "1": 70,
+          "2": 70,
+          "3": 72,
+          "4": 67,
+          "5": 68
+        }
+      }
+    },
+    {
+      "round": 8,
+      "player_1": {
+        "actions": {
+          "0": 79,
+          "1": 68,
+          "2": 68,
+          "3": 71,
+          "4": 67,
+          "5": 68
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 88,
+          "1": 77,
+          "2": 73,
+          "3": 75,
+          "4": 76,
+          "5": 78
+        }
+      }
+    },
+    {
+      "round": 9,
+      "player_1": {
+        "actions": {
+          "0": 79,
+          "1": 68,
+          "2": 68,
+          "3": 71,
+          "4": 67,
+          "5": 68
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 81,
+          "1": 70,
+          "2": 70,
+          "3": 72,
+          "4": 67,
+          "5": 68
+        }
+      }
+    },
+    {
+      "round": 10,
+      "player_1": {
+        "actions": {
+          "0": 37,
+          "1": 26,
+          "2": 26,
+          "3": 26,
+          "4": 26,
+          "5": 26
+        }
+      },
+      "player_2": {
+        "actions": {
+          "0": 48,
+          "1": 37,
+          "2": 37,
+          "3": 37,
+          "4": 37,
+          "5": 37
+        }
+      }
+    }
+  ]
+}

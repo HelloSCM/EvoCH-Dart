@@ -1,0 +1,121 @@
+{
+  "case_id": "G6-Q03-P1-A1-B2",
+  "task_id": "G6_common_value_auction",
+  "source_question_id": "G6-Q03",
+  "source_player": "player_1",
+  "target_player": "player_2",
+  "source_level": 1,
+  "target_level": 2,
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "source_action": 69,
+      "accepted_actions": [
+        76
+      ],
+      "sampled_target_action": 76,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "source_action": 26,
+      "accepted_actions": [
+        34
+      ],
+      "sampled_target_action": 34,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "source_action": 49,
+      "accepted_actions": [
+        45
+      ],
+      "sampled_target_action": 45,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "source_action": 56,
+      "accepted_actions": [
+        57
+      ],
+      "sampled_target_action": 57,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "source_action": 66,
+      "accepted_actions": [
+        58
+      ],
+      "sampled_target_action": 58,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "source_action": 45,
+      "accepted_actions": [
+        40
+      ],
+      "sampled_target_action": 40,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "source_action": 19,
+      "accepted_actions": [
+        20
+      ],
+      "sampled_target_action": 20,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "source_action": 36,
+      "accepted_actions": [
+        26
+      ],
+      "sampled_target_action": 26,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "source_action": 19,
+      "accepted_actions": [
+        33
+      ],
+      "sampled_target_action": 33,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "source_action": 31,
+      "accepted_actions": [
+        43
+      ],
+      "sampled_target_action": 43,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    }
+  ]
+}

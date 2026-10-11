@@ -1,0 +1,99 @@
+{
+  "task_id": "G2_gap_bonus_number_choice",
+  "question_id": "G2-Q01",
+  "player_count": 2,
+  "simultaneous_actions": true,
+  "bonus_rule": "U-L+10",
+  "rounds": [
+    {
+      "round": 1,
+      "range": [
+        10,
+        25
+      ],
+      "d": 3,
+      "bonus": 25
+    },
+    {
+      "round": 2,
+      "range": [
+        12,
+        24
+      ],
+      "d": 2,
+      "bonus": 22
+    },
+    {
+      "round": 3,
+      "range": [
+        18,
+        25
+      ],
+      "d": 1,
+      "bonus": 17
+    },
+    {
+      "round": 4,
+      "range": [
+        9,
+        25
+      ],
+      "d": 2,
+      "bonus": 26
+    },
+    {
+      "round": 5,
+      "range": [
+        15,
+        24
+      ],
+      "d": 1,
+      "bonus": 19
+    },
+    {
+      "round": 6,
+      "range": [
+        21,
+        24
+      ],
+      "d": 1,
+      "bonus": 13
+    },
+    {
+      "round": 7,
+      "range": [
+        19,
+        25
+      ],
+      "d": 2,
+      "bonus": 16
+    },
+    {
+      "round": 8,
+      "range": [
+        16,
+        24
+      ],
+      "d": 2,
+      "bonus": 18
+    },
+    {
+      "round": 9,
+      "range": [
+        17,
+        25
+      ],
+      "d": 4,
+      "bonus": 18
+    },
+    {
+      "round": 10,
+      "range": [
+        19,
+        24
+      ],
+      "d": 5,
+      "bonus": 15
+    }
+  ]
+}

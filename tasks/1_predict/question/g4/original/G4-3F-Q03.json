@@ -1,0 +1,57 @@
+{
+  "source_question_id": "G4-3F-Q03",
+  "task_id": "G4_colonel_blotto",
+  "game_rules": "G4: Two-player Colonel Blotto. You observe Player 2 and predict that player's level. Each round, both players simultaneously allocate all N resources across M equally valued battlefields. An action is an ordered vector of M nonnegative integers summing to N. A player wins a battlefield by allocating more there; a tie gives that battlefield to neither player. The player winning more battlefields gets net payoff +1 and the other gets -1; if they win the same number, both get 0. Realized payoffs are not shown.\nLevel 0: Allocate N as evenly as possible, so allocations differ by at most 1 across battlefields; choose uniformly among distinct ordered allocations.\nLevel k (1 <= k <= 5): Assume the opponent uses its complete randomized Level (k-1) policy. Enumerate all legal allocations, maximize expected payoff, and choose uniformly among tied best allocations.",
+  "rounds": [
+    {
+      "observation_round": 1,
+      "source_round": 1,
+      "player_visible_setting": "M=3, N=4."
+    },
+    {
+      "observation_round": 2,
+      "source_round": 2,
+      "player_visible_setting": "M=3, N=4."
+    },
+    {
+      "observation_round": 3,
+      "source_round": 3,
+      "player_visible_setting": "M=3, N=4."
+    },
+    {
+      "observation_round": 4,
+      "source_round": 4,
+      "player_visible_setting": "M=3, N=4."
+    },
+    {
+      "observation_round": 5,
+      "source_round": 5,
+      "player_visible_setting": "M=3, N=4."
+    },
+    {
+      "observation_round": 6,
+      "source_round": 6,
+      "player_visible_setting": "M=3, N=6."
+    },
+    {
+      "observation_round": 7,
+      "source_round": 7,
+      "player_visible_setting": "M=3, N=6."
+    },
+    {
+      "observation_round": 8,
+      "source_round": 8,
+      "player_visible_setting": "M=3, N=6."
+    },
+    {
+      "observation_round": 9,
+      "source_round": 9,
+      "player_visible_setting": "M=3, N=6."
+    },
+    {
+      "observation_round": 10,
+      "source_round": 10,
+      "player_visible_setting": "M=3, N=6."
+    }
+  ]
+}

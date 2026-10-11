@@ -1,0 +1,11 @@
+{
+  "case_id": "G6-Q02-C04",
+  "task_id": "G6_common_value_auction",
+  "source_question_id": "G6-Q02",
+  "gold_level": 3,
+  "accepted_levels": [
+    3
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

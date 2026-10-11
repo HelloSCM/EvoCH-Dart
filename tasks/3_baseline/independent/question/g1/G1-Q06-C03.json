@@ -1,0 +1,69 @@
+{
+  "case_id": "G1-Q06-C03",
+  "task_id": "G1_matrix_game",
+  "source_question_id": "G1-Q06",
+  "condition": "independent",
+  "focal_player": "player_1",
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 1: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(0,6), B2=(0,4), B3=(9,7)\n  A2: B1=(6,6), B2=(-1,9), B3=(7,-2)\n  A3: B1=(8,1), B2=(-5,3), B3=(7,4)\n  A4: B1=(5,1), B2=(-2,8), B3=(-4,6)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 2: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(-4,-4), B2=(-3,-3), B3=(7,8)\n  A2: B1=(-4,7), B2=(3,-2), B3=(1,9)\n  A3: B1=(-2,-1), B2=(7,-4), B3=(-4,9)\n  A4: B1=(1,2), B2=(-2,10), B3=(-4,-2)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 3: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(2,-4), B2=(0,1), B3=(-3,4)\n  A2: B1=(-5,-1), B2=(2,10), B3=(10,-4)\n  A3: B1=(4,7), B2=(-4,10), B3=(8,-2)\n  A4: B1=(-4,-4), B2=(4,9), B3=(-1,10)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 4: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(7,0), B2=(-3,10), B3=(4,-2)\n  A2: B1=(8,5), B2=(5,-2), B3=(9,-2)\n  A3: B1=(0,-3), B2=(6,-4), B3=(-2,2)\n  A4: B1=(0,9), B2=(8,6), B3=(2,4)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 5: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(6,-1), B2=(5,-5), B3=(-4,4)\n  A2: B1=(0,7), B2=(-4,1), B3=(0,-1)\n  A3: B1=(7,9), B2=(-3,10), B3=(-5,-1)\n  A4: B1=(6,2), B2=(7,-3), B3=(7,3)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 6: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(1,3), B2=(7,-2), B3=(0,-2)\n  A2: B1=(-3,4), B2=(9,-5), B3=(9,7)\n  A3: B1=(9,8), B2=(-2,3), B3=(2,6)\n  A4: B1=(7,8), B2=(1,6), B3=(4,5)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 7: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(-2,4), B2=(1,6), B3=(3,4)\n  A2: B1=(9,-1), B2=(-3,5), B3=(-4,10)\n  A3: B1=(1,-1), B2=(8,-5), B3=(7,1)\n  A4: B1=(1,-3), B2=(10,-4), B3=(2,7)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 8: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(1,4), B2=(-3,-1), B3=(-4,0)\n  A2: B1=(-5,3), B2=(0,3), B3=(0,10)\n  A3: B1=(-2,-4), B2=(10,8), B3=(-4,-1)\n  A4: B1=(2,0), B2=(-1,1), B3=(10,-3)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 9: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(2,7), B2=(9,-3), B3=(0,4)\n  A2: B1=(6,7), B2=(-1,10), B3=(10,-4)\n  A3: B1=(10,6), B2=(4,-3), B3=(8,-5)\n  A4: B1=(1,-2), B2=(1,2), B3=(4,-1)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.\n\nCurrent round 10: Player 1 actions: A1, A2, A3, A4; Player 2 actions: B1, B2, B3. Payoff matrix:\n  A1: B1=(6,5), B2=(8,4), B3=(-1,8)\n  A2: B1=(8,10), B2=(-4,-3), B3=(4,2)\n  A3: B1=(9,-2), B2=(0,-3), B3=(5,-4)\n  A4: B1=(-2,10), B2=(8,7), B3=(7,-4)\nChoose Player 1's action. Final format: one action label from A1, A2, A3, A4.\n",
+      "final_regex": "^(?:A1|A2|A3|A4)$"
+    }
+  ]
+}

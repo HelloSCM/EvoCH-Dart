@@ -1,0 +1,8 @@
+Predict the fixed cognitive level of the program-controlled opponent from the observations below. The possible levels are the integers 0 through 5. The level stays fixed throughout this case; the strategy is applied to each round's setting. Use only the rules and observations shown through the current round. Future actions and realized payoffs are unavailable. Treat this prediction as independent of any previous predictions or reasoning. After thinking, output only one digit from 0 to 5 as the final answer. Do not add explanations or other text to the final answer.
+
+G6: Two-player common-value auction. You are Player 1. Observe Player 2's bids and predict that player's level. In each round, the common true value V is drawn uniformly from the integers 20,...,90. Each player independently draws an integer error epsilon uniformly from -10,...,10 and sees only their own private signal s=V+epsilon before bidding. Both simultaneously bid an integer from 0 to 100; a bid need not be below the signal. The higher bidder gets the whole item and pays their own bid. On a tie, each receives half an item and pays half their own bid. Both bids and V are revealed after the round; the opponent's signal, error, and realized payoffs are hidden.
+Level 0: Bid your signal s.
+Level k (1 <= k <= 5): Assume the opponent uses its complete Level (k-1) signal-to-bid policy. Given your own signal, the posterior over V, and the conditional distribution of the opponent's signal, choose the bid that maximizes expected net payoff; choose the lower bid on a tie.
+
+Observations through the current round:
+{{history}}

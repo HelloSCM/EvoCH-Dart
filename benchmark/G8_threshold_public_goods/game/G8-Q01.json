@@ -1,0 +1,92 @@
+{
+  "task_id": "G8_threshold_public_goods",
+  "question_id": "G8-Q01",
+  "player_count": 4,
+  "opponent_count": 3,
+  "focal_player": "player_1",
+  "simultaneous_actions": true,
+  "public_reward": 6,
+  "unit_contribution_cost": 1,
+  "rounds": [
+    {
+      "round": 1,
+      "contribution_range": [
+        0,
+        2
+      ],
+      "threshold": 3
+    },
+    {
+      "round": 2,
+      "contribution_range": [
+        0,
+        3
+      ],
+      "threshold": 5
+    },
+    {
+      "round": 3,
+      "contribution_range": [
+        0,
+        2
+      ],
+      "threshold": 4
+    },
+    {
+      "round": 4,
+      "contribution_range": [
+        0,
+        3
+      ],
+      "threshold": 6
+    },
+    {
+      "round": 5,
+      "contribution_range": [
+        0,
+        4
+      ],
+      "threshold": 7
+    },
+    {
+      "round": 6,
+      "contribution_range": [
+        0,
+        2
+      ],
+      "threshold": 5
+    },
+    {
+      "round": 7,
+      "contribution_range": [
+        0,
+        3
+      ],
+      "threshold": 7
+    },
+    {
+      "round": 8,
+      "contribution_range": [
+        0,
+        4
+      ],
+      "threshold": 8
+    },
+    {
+      "round": 9,
+      "contribution_range": [
+        0,
+        3
+      ],
+      "threshold": 8
+    },
+    {
+      "round": 10,
+      "contribution_range": [
+        0,
+        4
+      ],
+      "threshold": 9
+    }
+  ]
+}

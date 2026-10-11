@@ -1,0 +1,69 @@
+{
+  "case_id": "G7-Q01-C06",
+  "task_id": "G7_beauty_contest",
+  "source_question_id": "G7-Q01",
+  "condition": "independent",
+  "focal_player": "player_1",
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 1: L=0, U=60, p=2/3.\nChoose Player 1's action. Final format: one integer in [0,60].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 2: L=0, U=60, p=5/4.\nChoose Player 1's action. Final format: one integer in [0,60].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 3: L=0, U=100, p=4/5.\nChoose Player 1's action. Final format: one integer in [0,100].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 4: L=0, U=100, p=5/4.\nChoose Player 1's action. Final format: one integer in [0,100].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 5: L=20, U=120, p=2/3.\nChoose Player 1's action. Final format: one integer in [20,120].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 6: L=20, U=120, p=4/3.\nChoose Player 1's action. Final format: one integer in [20,120].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 7: L=20, U=80, p=4/5.\nChoose Player 1's action. Final format: one integer in [20,80].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 8: L=20, U=80, p=6/5.\nChoose Player 1's action. Final format: one integer in [20,80].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 9: L=0, U=1000, p=3/4.\nChoose Player 1's action. Final format: one integer in [0,1000].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.\n\nCurrent round 10: L=0, U=1000, p=6/5.\nChoose Player 1's action. Final format: one integer in [0,1000].\n",
+      "final_regex": "^\\d+$"
+    }
+  ]
+}

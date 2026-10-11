@@ -1,0 +1,11 @@
+{
+  "case_id": "G3-Q20-C04",
+  "task_id": "G3_kuhn_poker",
+  "source_question_id": "G3-Q20",
+  "gold_level": 5,
+  "accepted_levels": [
+    5
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

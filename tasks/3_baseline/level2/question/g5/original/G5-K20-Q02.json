@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G5-K20-Q02",
+  "task_id": "G5_private_value_auction",
+  "game_rules": "G5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.",
+  "settings": [
+    {
+      "round": 1,
+      "player_visible_state": "K=20. Your private value v=3."
+    },
+    {
+      "round": 2,
+      "player_visible_state": "K=20. Your private value v=12."
+    },
+    {
+      "round": 3,
+      "player_visible_state": "K=20. Your private value v=10."
+    },
+    {
+      "round": 4,
+      "player_visible_state": "K=20. Your private value v=3."
+    },
+    {
+      "round": 5,
+      "player_visible_state": "K=20. Your private value v=13."
+    },
+    {
+      "round": 6,
+      "player_visible_state": "K=20. Your private value v=11."
+    },
+    {
+      "round": 7,
+      "player_visible_state": "K=20. Your private value v=8."
+    },
+    {
+      "round": 8,
+      "player_visible_state": "K=20. Your private value v=10."
+    },
+    {
+      "round": 9,
+      "player_visible_state": "K=20. Your private value v=4."
+    },
+    {
+      "round": 10,
+      "player_visible_state": "K=20. Your private value v=17."
+    }
+  ]
+}

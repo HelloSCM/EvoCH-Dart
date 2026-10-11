@@ -1,0 +1,11 @@
+{
+  "case_id": "G7-Q01-C05",
+  "task_id": "G7_beauty_contest",
+  "source_question_id": "G7-Q01",
+  "gold_level": 2,
+  "accepted_levels": [
+    2
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

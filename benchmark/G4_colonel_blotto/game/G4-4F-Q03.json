@@ -1,0 +1,92 @@
+{
+  "task_id": "G4_colonel_blotto",
+  "question_id": "G4-4F-Q03",
+  "group": 3,
+  "variant": "4_battlefields",
+  "player_count": 2,
+  "simultaneous_actions": true,
+  "battlefield_count": 4,
+  "resource_schedule": [
+    6,
+    7,
+    8
+  ],
+  "rounds_per_resource": 5,
+  "rounds": [
+    {
+      "round": 1,
+      "resources_per_player": 6,
+      "battlefield_count": 4
+    },
+    {
+      "round": 2,
+      "resources_per_player": 6,
+      "battlefield_count": 4
+    },
+    {
+      "round": 3,
+      "resources_per_player": 6,
+      "battlefield_count": 4
+    },
+    {
+      "round": 4,
+      "resources_per_player": 6,
+      "battlefield_count": 4
+    },
+    {
+      "round": 5,
+      "resources_per_player": 6,
+      "battlefield_count": 4
+    },
+    {
+      "round": 6,
+      "resources_per_player": 7,
+      "battlefield_count": 4
+    },
+    {
+      "round": 7,
+      "resources_per_player": 7,
+      "battlefield_count": 4
+    },
+    {
+      "round": 8,
+      "resources_per_player": 7,
+      "battlefield_count": 4
+    },
+    {
+      "round": 9,
+      "resources_per_player": 7,
+      "battlefield_count": 4
+    },
+    {
+      "round": 10,
+      "resources_per_player": 7,
+      "battlefield_count": 4
+    },
+    {
+      "round": 11,
+      "resources_per_player": 8,
+      "battlefield_count": 4
+    },
+    {
+      "round": 12,
+      "resources_per_player": 8,
+      "battlefield_count": 4
+    },
+    {
+      "round": 13,
+      "resources_per_player": 8,
+      "battlefield_count": 4
+    },
+    {
+      "round": 14,
+      "resources_per_player": 8,
+      "battlefield_count": 4
+    },
+    {
+      "round": 15,
+      "resources_per_player": 8,
+      "battlefield_count": 4
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_question_id": "G5-K20-Q02",
+  "task_id": "G5_private_value_auction",
+  "game_rules": "G5: Two-player private-value auction. You are Player 1. Observe Player 2's bids and predict that player's level. In each round, each player independently draws an integer private value v uniformly from [1,K] and sees only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bidder gets the whole item and pays their own bid. On a tie, each receives half an item and pays half their own bid. Bids are revealed after the round; the opponent's value and realized payoffs are hidden.\nLevel 0: Choose uniformly among all legal bids 0,...,v-1.\nLevel k (1 <= k <= 5): Assume the opponent's complete conditional Level (k-1) bidding policy and a uniform prior over the opponent's value. Choose a legal bid that maximizes your expected net payoff; choose the lower bid on a tie.",
+  "rounds": [
+    {
+      "observation_round": 1,
+      "source_round": 1,
+      "player_visible_setting": "K=20; your private value v=3."
+    },
+    {
+      "observation_round": 2,
+      "source_round": 2,
+      "player_visible_setting": "K=20; your private value v=12."
+    },
+    {
+      "observation_round": 3,
+      "source_round": 3,
+      "player_visible_setting": "K=20; your private value v=10."
+    },
+    {
+      "observation_round": 4,
+      "source_round": 4,
+      "player_visible_setting": "K=20; your private value v=3."
+    },
+    {
+      "observation_round": 5,
+      "source_round": 5,
+      "player_visible_setting": "K=20; your private value v=13."
+    },
+    {
+      "observation_round": 6,
+      "source_round": 6,
+      "player_visible_setting": "K=20; your private value v=11."
+    },
+    {
+      "observation_round": 7,
+      "source_round": 7,
+      "player_visible_setting": "K=20; your private value v=8."
+    },
+    {
+      "observation_round": 8,
+      "source_round": 8,
+      "player_visible_setting": "K=20; your private value v=10."
+    },
+    {
+      "observation_round": 9,
+      "source_round": 9,
+      "player_visible_setting": "K=20; your private value v=4."
+    },
+    {
+      "observation_round": 10,
+      "source_round": 10,
+      "player_visible_setting": "K=20; your private value v=17."
+    }
+  ]
+}

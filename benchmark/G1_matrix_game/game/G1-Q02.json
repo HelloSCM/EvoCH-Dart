@@ -1,0 +1,443 @@
+{
+  "task_id": "G1_matrix_game",
+  "question_id": "G1-Q02",
+  "setting": {
+    "player_1_action_count": 2,
+    "player_2_action_count": 3
+  },
+  "player_1_actions": [
+    "A1",
+    "A2"
+  ],
+  "player_2_actions": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "payoff_order": [
+    "player_1",
+    "player_2"
+  ],
+  "simultaneous_actions": true,
+  "generation": {
+    "base_seed": 20261009,
+    "question_seed": 20261011,
+    "question_attempt": 72,
+    "payoff_range_inclusive": [
+      -5,
+      10
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            -3,
+            5
+          ],
+          [
+            9,
+            -5
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        [
+          [
+            4,
+            -5
+          ],
+          [
+            9,
+            -4
+          ],
+          [
+            -5,
+            -4
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 2,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            -4,
+            8
+          ]
+        ],
+        [
+          [
+            3,
+            9
+          ],
+          [
+            -5,
+            8
+          ],
+          [
+            -1,
+            -5
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 3,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            -1
+          ],
+          [
+            9,
+            -2
+          ]
+        ],
+        [
+          [
+            5,
+            -4
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            -3,
+            4
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 4,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            -5,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            6,
+            6
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            -2,
+            0
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 5,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            -2,
+            2
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            6,
+            -1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            -5,
+            10
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 6,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            1,
+            -2
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            4,
+            -5
+          ]
+        ],
+        [
+          [
+            -2,
+            -5
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            9,
+            -2
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 7,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            9,
+            -2
+          ],
+          [
+            -3,
+            7
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            -5,
+            2
+          ],
+          [
+            -4,
+            9
+          ],
+          [
+            -4,
+            0
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 8,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            2,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            -2,
+            -5
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 9,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            -1,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            2,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            -4,
+            6
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    },
+    {
+      "round": 10,
+      "shape": [
+        2,
+        3
+      ],
+      "payoff_matrix": [
+        [
+          [
+            10,
+            -2
+          ],
+          [
+            8,
+            -5
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            -4,
+            3
+          ]
+        ]
+      ],
+      "checks": {
+        "general_sum": true,
+        "distinct_payoff_pairs": true
+      }
+    }
+  ]
+}

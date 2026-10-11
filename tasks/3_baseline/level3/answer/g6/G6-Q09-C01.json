@@ -1,0 +1,63 @@
+{
+  "case_id": "G6-Q09-C01",
+  "task_id": "G6_common_value_auction",
+  "source_question_id": "G6-Q09",
+  "condition": "with_history",
+  "opponent_profile": "3",
+  "opponent_levels_by_internal_seat": [
+    3
+  ],
+  "public_seat_map": {},
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "opponent_action": 46
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "opponent_action": 23
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "opponent_action": 59
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "opponent_action": 52
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "opponent_action": 62
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "opponent_action": 21
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "opponent_action": 20
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "opponent_action": 22
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "opponent_action": 20
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "opponent_action": 39
+    }
+  ]
+}

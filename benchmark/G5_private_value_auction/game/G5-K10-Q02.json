@@ -1,0 +1,191 @@
+{
+  "task_id": "G5_private_value_auction",
+  "question_id": "G5-K10-Q02",
+  "setting": {
+    "value_limit": 10,
+    "value_range": [
+      1,
+      10
+    ]
+  },
+  "player_count": 2,
+  "simultaneous_actions": true,
+  "bid_rule": "integer 0 <= bid < own private value",
+  "tie_rule": "split item equally and pay half of own bid",
+  "generation": {
+    "base_seed": 20261015,
+    "group_seed": 20262017
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "private_values": {
+        "player_1": 3,
+        "player_2": 5
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          2
+        ],
+        "player_2": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "private_values": {
+        "player_1": 1,
+        "player_2": 5
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          0
+        ],
+        "player_2": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "private_values": {
+        "player_1": 1,
+        "player_2": 5
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          0
+        ],
+        "player_2": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "private_values": {
+        "player_1": 5,
+        "player_2": 9
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          4
+        ],
+        "player_2": [
+          0,
+          8
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "private_values": {
+        "player_1": 6,
+        "player_2": 5
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          5
+        ],
+        "player_2": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "round": 6,
+      "private_values": {
+        "player_1": 9,
+        "player_2": 9
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          8
+        ],
+        "player_2": [
+          0,
+          8
+        ]
+      }
+    },
+    {
+      "round": 7,
+      "private_values": {
+        "player_1": 2,
+        "player_2": 9
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          1
+        ],
+        "player_2": [
+          0,
+          8
+        ]
+      }
+    },
+    {
+      "round": 8,
+      "private_values": {
+        "player_1": 1,
+        "player_2": 8
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          0
+        ],
+        "player_2": [
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "round": 9,
+      "private_values": {
+        "player_1": 7,
+        "player_2": 4
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          6
+        ],
+        "player_2": [
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "round": 10,
+      "private_values": {
+        "player_1": 7,
+        "player_2": 9
+      },
+      "legal_bid_ranges": {
+        "player_1": [
+          0,
+          6
+        ],
+        "player_2": [
+          0,
+          8
+        ]
+      }
+    }
+  ]
+}

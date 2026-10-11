@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G7-Q01",
+  "task_id": "G7_beauty_contest",
+  "game_rules": "G7: Ten-player beauty contest. Each round, all ten players simultaneously choose an integer in [L,U]. The target is p times their average, including your own choice. The player closest to the target gets 1; tied closest players share 1 equally.\nLevel 0: Choose uniformly among the integers in [L,U] intersected with [pL,pU].\nLevel 1: Multiply the mean of the complete Level 0 distribution by p. Levels 2 through 5: Multiply the preceding level's mean by p. At each level, round to the nearest integer, rounding exact half-integers upward, then clamp to [L,U]. Different Level 0 players sample independently.",
+  "settings": [
+    {
+      "round": 1,
+      "public_setting": "L=0, U=60, p=2/3."
+    },
+    {
+      "round": 2,
+      "public_setting": "L=0, U=60, p=5/4."
+    },
+    {
+      "round": 3,
+      "public_setting": "L=0, U=100, p=4/5."
+    },
+    {
+      "round": 4,
+      "public_setting": "L=0, U=100, p=5/4."
+    },
+    {
+      "round": 5,
+      "public_setting": "L=20, U=120, p=2/3."
+    },
+    {
+      "round": 6,
+      "public_setting": "L=20, U=120, p=4/3."
+    },
+    {
+      "round": 7,
+      "public_setting": "L=20, U=80, p=4/5."
+    },
+    {
+      "round": 8,
+      "public_setting": "L=20, U=80, p=6/5."
+    },
+    {
+      "round": 9,
+      "public_setting": "L=0, U=1000, p=3/4."
+    },
+    {
+      "round": 10,
+      "public_setting": "L=0, U=1000, p=6/5."
+    }
+  ]
+}

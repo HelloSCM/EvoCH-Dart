@@ -1,0 +1,182 @@
+{
+  "case_id": "G7-Q01-C06",
+  "task_id": "G7_beauty_contest",
+  "source_question_id": "G7-Q01",
+  "condition": "independent",
+  "opponent_profile": "0",
+  "opponent_levels_by_internal_seat": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "public_seat_map": {
+    "player_1": "player_1",
+    "player_2": "player_6",
+    "player_3": "player_2",
+    "player_4": "player_3",
+    "player_5": "player_8",
+    "player_6": "player_7",
+    "player_7": "player_4",
+    "player_8": "player_5",
+    "player_9": "player_10",
+    "player_10": "player_9"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "opponent_action": [
+        25,
+        21,
+        1,
+        40,
+        8,
+        36,
+        37,
+        36,
+        0
+      ]
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "opponent_action": [
+        0,
+        33,
+        47,
+        31,
+        29,
+        10,
+        52,
+        8,
+        19
+      ]
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "opponent_action": [
+        23,
+        47,
+        30,
+        15,
+        49,
+        27,
+        64,
+        50,
+        76
+      ]
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "opponent_action": [
+        86,
+        70,
+        9,
+        52,
+        40,
+        51,
+        6,
+        46,
+        58
+      ]
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "opponent_action": [
+        56,
+        77,
+        25,
+        25,
+        28,
+        69,
+        54,
+        51,
+        77
+      ]
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "opponent_action": [
+        31,
+        87,
+        60,
+        88,
+        106,
+        86,
+        82,
+        38,
+        111
+      ]
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "opponent_action": [
+        38,
+        35,
+        48,
+        52,
+        30,
+        26,
+        32,
+        61,
+        38
+      ]
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "opponent_action": [
+        26,
+        26,
+        42,
+        43,
+        49,
+        53,
+        37,
+        71,
+        48
+      ]
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "opponent_action": [
+        733,
+        660,
+        65,
+        678,
+        64,
+        728,
+        79,
+        492,
+        596
+      ]
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "opponent_action": [
+        119,
+        777,
+        748,
+        153,
+        138,
+        274,
+        44,
+        958,
+        130
+      ]
+    }
+  ]
+}

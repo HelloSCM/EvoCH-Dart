@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G6-Q01",
+  "task_id": "G6_common_value_auction",
+  "game_rules": "G6: Two-player common-value auction. Each round, a common true value V is uniform on the integers 20,...,90. Each player independently draws an integer error from -10,...,10 and sees only their own signal s=V+error. Both simultaneously bid an integer from 0 to 100. The higher bid wins the whole item and pays its bid; on a tie, each gets half the item and pays half their bid. Net payoff is the value of the share minus payment.\nLevel 0: Bid your own signal s.\nLevel k (1 <= k <= 5): Assume the opponent's complete Level (k-1) signal-to-bid policy. Condition on your own signal, the posterior over V, and the conditional distribution of the opponent's signal. Choose the bid maximizing expected net payoff, breaking ties toward the lower bid.",
+  "settings": [
+    {
+      "round": 1,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 2,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 3,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 4,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 5,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 6,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 7,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 8,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 9,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    },
+    {
+      "round": 10,
+      "public_setting": "The current true value and the other player's signal are unknown before bidding."
+    }
+  ]
+}

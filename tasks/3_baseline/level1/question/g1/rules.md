@@ -1,0 +1,1 @@
+G1: Two-player matrix game. You are Player 1. Both players choose simultaneously. Each cell of the payoff matrix is (Player 1 payoff, Player 2 payoff); rows are Player 1 actions and columns are Player 2 actions. Higher payoff is better. The complete current matrix is visible before you act.

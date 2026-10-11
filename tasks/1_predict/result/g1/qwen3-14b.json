@@ -1,0 +1,5501 @@
+{
+  "task": "1_predict",
+  "game": "g1",
+  "model": "qwen3-14b",
+  "scoring": {
+    "primary": "accuracy_accepted",
+    "accuracy_accepted": "prediction is in the case's accepted_levels",
+    "accuracy_exact": "prediction equals the case's gold_level",
+    "rounds": "Each turn is an independent prediction using observations through that turn."
+  },
+  "coverage": {
+    "expected_cases": 60,
+    "completed_cases": 60,
+    "expected_predictions": 600,
+    "completed_predictions": 600,
+    "source_questions": 10
+  },
+  "overall": {
+    "predictions": 600,
+    "correct_accepted": 344,
+    "accuracy_accepted": 0.573333,
+    "correct_exact": 335,
+    "accuracy_exact": 0.558333
+  },
+  "rounds": [
+    {
+      "turn": 1,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 16,
+      "accuracy_accepted": 0.266667,
+      "correct_exact": 16,
+      "accuracy_exact": 0.266667
+    },
+    {
+      "turn": 2,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 26,
+      "accuracy_accepted": 0.433333,
+      "correct_exact": 25,
+      "accuracy_exact": 0.416667
+    },
+    {
+      "turn": 3,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 32,
+      "accuracy_accepted": 0.533333,
+      "correct_exact": 31,
+      "accuracy_exact": 0.516667
+    },
+    {
+      "turn": 4,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 31,
+      "accuracy_accepted": 0.516667,
+      "correct_exact": 30,
+      "accuracy_exact": 0.5
+    },
+    {
+      "turn": 5,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 39,
+      "accuracy_accepted": 0.65,
+      "correct_exact": 38,
+      "accuracy_exact": 0.633333
+    },
+    {
+      "turn": 6,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 39,
+      "accuracy_accepted": 0.65,
+      "correct_exact": 38,
+      "accuracy_exact": 0.633333
+    },
+    {
+      "turn": 7,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 39,
+      "accuracy_accepted": 0.65,
+      "correct_exact": 38,
+      "accuracy_exact": 0.633333
+    },
+    {
+      "turn": 8,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 41,
+      "accuracy_accepted": 0.683333,
+      "correct_exact": 40,
+      "accuracy_exact": 0.666667
+    },
+    {
+      "turn": 9,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 41,
+      "accuracy_accepted": 0.683333,
+      "correct_exact": 40,
+      "accuracy_exact": 0.666667
+    },
+    {
+      "turn": 10,
+      "completed_cases": 60,
+      "predictions": 60,
+      "correct_accepted": 40,
+      "accuracy_accepted": 0.666667,
+      "correct_exact": 39,
+      "accuracy_exact": 0.65
+    }
+  ],
+  "by_gold_level": [
+    {
+      "gold_level": 0,
+      "completed_cases": 10,
+      "predictions": 100,
+      "correct_accepted": 87,
+      "accuracy_accepted": 0.87,
+      "correct_exact": 87,
+      "accuracy_exact": 0.87,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        },
+        {
+          "turn": 2,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        },
+        {
+          "turn": 3,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 7,
+          "accuracy_accepted": 0.7,
+          "correct_exact": 7,
+          "accuracy_exact": 0.7
+        },
+        {
+          "turn": 4,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 5,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        },
+        {
+          "turn": 7,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 8,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        }
+      ]
+    },
+    {
+      "gold_level": 1,
+      "completed_cases": 10,
+      "predictions": 100,
+      "correct_accepted": 92,
+      "accuracy_accepted": 0.92,
+      "correct_exact": 92,
+      "accuracy_exact": 0.92,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 5,
+          "accuracy_accepted": 0.5,
+          "correct_exact": 5,
+          "accuracy_exact": 0.5
+        },
+        {
+          "turn": 2,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        },
+        {
+          "turn": 5,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 6,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 2,
+      "completed_cases": 10,
+      "predictions": 100,
+      "correct_accepted": 77,
+      "accuracy_accepted": 0.77,
+      "correct_exact": 77,
+      "accuracy_exact": 0.77,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 1,
+          "accuracy_exact": 0.1
+        },
+        {
+          "turn": 2,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 4,
+          "accuracy_accepted": 0.4,
+          "correct_exact": 4,
+          "accuracy_exact": 0.4
+        },
+        {
+          "turn": 3,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        },
+        {
+          "turn": 4,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 7,
+          "accuracy_accepted": 0.7,
+          "correct_exact": 7,
+          "accuracy_exact": 0.7
+        },
+        {
+          "turn": 5,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 6,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 8,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 9,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 3,
+      "completed_cases": 10,
+      "predictions": 100,
+      "correct_accepted": 63,
+      "accuracy_accepted": 0.63,
+      "correct_exact": 63,
+      "accuracy_exact": 0.63,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 2,
+          "accuracy_accepted": 0.2,
+          "correct_exact": 2,
+          "accuracy_exact": 0.2
+        },
+        {
+          "turn": 2,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 2,
+          "accuracy_accepted": 0.2,
+          "correct_exact": 2,
+          "accuracy_exact": 0.2
+        },
+        {
+          "turn": 3,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 3,
+          "accuracy_accepted": 0.3,
+          "correct_exact": 3,
+          "accuracy_exact": 0.3
+        },
+        {
+          "turn": 4,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 4,
+          "accuracy_accepted": 0.4,
+          "correct_exact": 4,
+          "accuracy_exact": 0.4
+        },
+        {
+          "turn": 5,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 6,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 7,
+          "accuracy_accepted": 0.7,
+          "correct_exact": 7,
+          "accuracy_exact": 0.7
+        },
+        {
+          "turn": 7,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 8,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 9,
+          "accuracy_accepted": 0.9,
+          "correct_exact": 9,
+          "accuracy_exact": 0.9
+        },
+        {
+          "turn": 9,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 8,
+          "accuracy_accepted": 0.8,
+          "correct_exact": 8,
+          "accuracy_exact": 0.8
+        },
+        {
+          "turn": 10,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 10,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 10,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 4,
+      "completed_cases": 10,
+      "predictions": 100,
+      "correct_accepted": 13,
+      "accuracy_accepted": 0.13,
+      "correct_exact": 13,
+      "accuracy_exact": 0.13,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 0,
+          "accuracy_accepted": 0.0,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 1,
+          "accuracy_exact": 0.1
+        },
+        {
+          "turn": 3,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 3,
+          "accuracy_accepted": 0.3,
+          "correct_exact": 3,
+          "accuracy_exact": 0.3
+        },
+        {
+          "turn": 4,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 2,
+          "accuracy_accepted": 0.2,
+          "correct_exact": 2,
+          "accuracy_exact": 0.2
+        },
+        {
+          "turn": 5,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 1,
+          "accuracy_exact": 0.1
+        },
+        {
+          "turn": 6,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 2,
+          "accuracy_accepted": 0.2,
+          "correct_exact": 2,
+          "accuracy_exact": 0.2
+        },
+        {
+          "turn": 7,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 1,
+          "accuracy_exact": 0.1
+        },
+        {
+          "turn": 8,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 0,
+          "accuracy_accepted": 0.0,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 2,
+          "accuracy_accepted": 0.2,
+          "correct_exact": 2,
+          "accuracy_exact": 0.2
+        },
+        {
+          "turn": 10,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 1,
+          "accuracy_exact": 0.1
+        }
+      ]
+    },
+    {
+      "gold_level": 5,
+      "completed_cases": 10,
+      "predictions": 100,
+      "correct_accepted": 12,
+      "accuracy_accepted": 0.12,
+      "correct_exact": 3,
+      "accuracy_exact": 0.03,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 0,
+          "accuracy_accepted": 0.0,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 2,
+          "accuracy_accepted": 0.2,
+          "correct_exact": 1,
+          "accuracy_exact": 0.1
+        },
+        {
+          "turn": 7,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 3,
+          "accuracy_accepted": 0.3,
+          "correct_exact": 2,
+          "accuracy_exact": 0.2
+        },
+        {
+          "turn": 9,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 10,
+          "predictions": 10,
+          "correct_accepted": 1,
+          "accuracy_accepted": 0.1,
+          "correct_exact": 0,
+          "accuracy_exact": 0.0
+        }
+      ]
+    }
+  ],
+  "by_source_question": [
+    {
+      "source_question_id": "G1-Q01",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 41,
+      "accuracy_accepted": 0.683333,
+      "correct_exact": 32,
+      "accuracy_exact": 0.533333
+    },
+    {
+      "source_question_id": "G1-Q02",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 37,
+      "accuracy_accepted": 0.616667,
+      "correct_exact": 37,
+      "accuracy_exact": 0.616667
+    },
+    {
+      "source_question_id": "G1-Q03",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 32,
+      "accuracy_accepted": 0.533333,
+      "correct_exact": 32,
+      "accuracy_exact": 0.533333
+    },
+    {
+      "source_question_id": "G1-Q04",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 35,
+      "accuracy_accepted": 0.583333,
+      "correct_exact": 35,
+      "accuracy_exact": 0.583333
+    },
+    {
+      "source_question_id": "G1-Q05",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 31,
+      "accuracy_accepted": 0.516667,
+      "correct_exact": 31,
+      "accuracy_exact": 0.516667
+    },
+    {
+      "source_question_id": "G1-Q06",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 32,
+      "accuracy_accepted": 0.533333,
+      "correct_exact": 32,
+      "accuracy_exact": 0.533333
+    },
+    {
+      "source_question_id": "G1-Q07",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 37,
+      "accuracy_accepted": 0.616667,
+      "correct_exact": 37,
+      "accuracy_exact": 0.616667
+    },
+    {
+      "source_question_id": "G1-Q08",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 31,
+      "accuracy_accepted": 0.516667,
+      "correct_exact": 31,
+      "accuracy_exact": 0.516667
+    },
+    {
+      "source_question_id": "G1-Q09",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 30,
+      "accuracy_accepted": 0.5,
+      "correct_exact": 30,
+      "accuracy_exact": 0.5
+    },
+    {
+      "source_question_id": "G1-Q10",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 38,
+      "accuracy_accepted": 0.633333,
+      "correct_exact": 38,
+      "accuracy_exact": 0.633333
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "G1-Q01-C01",
+      "source_question_id": "G1-Q01",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 6,
+        "accuracy_accepted": 0.6,
+        "correct_exact": 6,
+        "accuracy_exact": 0.6
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q01-C02",
+      "source_question_id": "G1-Q01",
+      "gold_level": 1,
+      "accepted_levels": [
+        1,
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q01-C03",
+      "source_question_id": "G1-Q01",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q01-C04",
+      "source_question_id": "G1-Q01",
+      "gold_level": 5,
+      "accepted_levels": [
+        1,
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q01-C05",
+      "source_question_id": "G1-Q01",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q01-C06",
+      "source_question_id": "G1-Q01",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q02-C01",
+      "source_question_id": "G1-Q02",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q02-C02",
+      "source_question_id": "G1-Q02",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q02-C03",
+      "source_question_id": "G1-Q02",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 3,
+        "accuracy_accepted": 0.3,
+        "correct_exact": 3,
+        "accuracy_exact": 0.3
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q02-C04",
+      "source_question_id": "G1-Q02",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 4,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q02-C05",
+      "source_question_id": "G1-Q02",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q02-C06",
+      "source_question_id": "G1-Q02",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q03-C01",
+      "source_question_id": "G1-Q03",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q03-C02",
+      "source_question_id": "G1-Q03",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q03-C03",
+      "source_question_id": "G1-Q03",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 6,
+        "accuracy_accepted": 0.6,
+        "correct_exact": 6,
+        "accuracy_exact": 0.6
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q03-C04",
+      "source_question_id": "G1-Q03",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q03-C05",
+      "source_question_id": "G1-Q03",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q03-C06",
+      "source_question_id": "G1-Q03",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q04-C01",
+      "source_question_id": "G1-Q04",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q04-C02",
+      "source_question_id": "G1-Q04",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q04-C03",
+      "source_question_id": "G1-Q04",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q04-C04",
+      "source_question_id": "G1-Q04",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q04-C05",
+      "source_question_id": "G1-Q04",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q04-C06",
+      "source_question_id": "G1-Q04",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q05-C01",
+      "source_question_id": "G1-Q05",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q05-C02",
+      "source_question_id": "G1-Q05",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q05-C03",
+      "source_question_id": "G1-Q05",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q05-C04",
+      "source_question_id": "G1-Q05",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 3,
+        "accuracy_accepted": 0.3,
+        "correct_exact": 3,
+        "accuracy_exact": 0.3
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q05-C05",
+      "source_question_id": "G1-Q05",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q05-C06",
+      "source_question_id": "G1-Q05",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q06-C01",
+      "source_question_id": "G1-Q06",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 6,
+        "accuracy_accepted": 0.6,
+        "correct_exact": 6,
+        "accuracy_exact": 0.6
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q06-C02",
+      "source_question_id": "G1-Q06",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 5,
+        "accuracy_accepted": 0.5,
+        "correct_exact": 5,
+        "accuracy_exact": 0.5
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q06-C03",
+      "source_question_id": "G1-Q06",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q06-C04",
+      "source_question_id": "G1-Q06",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 4,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 4,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q06-C05",
+      "source_question_id": "G1-Q06",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q06-C06",
+      "source_question_id": "G1-Q06",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q07-C01",
+      "source_question_id": "G1-Q07",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q07-C02",
+      "source_question_id": "G1-Q07",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 3,
+        "accuracy_accepted": 0.3,
+        "correct_exact": 3,
+        "accuracy_exact": 0.3
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q07-C03",
+      "source_question_id": "G1-Q07",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q07-C04",
+      "source_question_id": "G1-Q07",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q07-C05",
+      "source_question_id": "G1-Q07",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q07-C06",
+      "source_question_id": "G1-Q07",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q08-C01",
+      "source_question_id": "G1-Q08",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q08-C02",
+      "source_question_id": "G1-Q08",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q08-C03",
+      "source_question_id": "G1-Q08",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 5,
+        "accuracy_accepted": 0.5,
+        "correct_exact": 5,
+        "accuracy_exact": 0.5
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q08-C04",
+      "source_question_id": "G1-Q08",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q08-C05",
+      "source_question_id": "G1-Q08",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q08-C06",
+      "source_question_id": "G1-Q08",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 6,
+        "accuracy_accepted": 0.6,
+        "correct_exact": 6,
+        "accuracy_exact": 0.6
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q09-C01",
+      "source_question_id": "G1-Q09",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q09-C02",
+      "source_question_id": "G1-Q09",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 1,
+        "accuracy_accepted": 0.1,
+        "correct_exact": 1,
+        "accuracy_exact": 0.1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q09-C03",
+      "source_question_id": "G1-Q09",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q09-C04",
+      "source_question_id": "G1-Q09",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 6,
+        "accuracy_accepted": 0.6,
+        "correct_exact": 6,
+        "accuracy_exact": 0.6
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 4,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q09-C05",
+      "source_question_id": "G1-Q09",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 8,
+        "accuracy_accepted": 0.8,
+        "correct_exact": 8,
+        "accuracy_exact": 0.8
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q09-C06",
+      "source_question_id": "G1-Q09",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 4,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q10-C01",
+      "source_question_id": "G1-Q10",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q10-C02",
+      "source_question_id": "G1-Q10",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q10-C03",
+      "source_question_id": "G1-Q10",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 0,
+        "accuracy_accepted": 0.0,
+        "correct_exact": 0,
+        "accuracy_exact": 0.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 4,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q10-C04",
+      "source_question_id": "G1-Q10",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 7,
+        "accuracy_accepted": 0.7,
+        "correct_exact": 7,
+        "accuracy_exact": 0.7
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 5,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q10-C05",
+      "source_question_id": "G1-Q10",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 9,
+        "accuracy_accepted": 0.9,
+        "correct_exact": 9,
+        "accuracy_exact": 0.9
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G1-Q10-C06",
+      "source_question_id": "G1-Q10",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 2,
+        "accuracy_accepted": 0.2,
+        "correct_exact": 2,
+        "accuracy_exact": 0.2
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 2,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": false,
+          "correct_exact": false
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": false,
+          "correct_exact": false
+        }
+      ]
+    }
+  ]
+}

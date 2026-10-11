@@ -1,0 +1,11 @@
+{
+  "case_id": "G1-Q05-C02",
+  "task_id": "G1_matrix_game",
+  "source_question_id": "G1-Q05",
+  "gold_level": 2,
+  "accepted_levels": [
+    2
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

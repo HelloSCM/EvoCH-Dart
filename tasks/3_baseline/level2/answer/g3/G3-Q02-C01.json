@@ -1,0 +1,169 @@
+{
+  "case_id": "G3-Q02-C01",
+  "task_id": "G3_kuhn_poker",
+  "source_question_id": "G3-Q02",
+  "condition": "with_history",
+  "opponent_profile": "2",
+  "hands": [
+    {
+      "hand": 1,
+      "opponent_card": "K",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "check"
+      }
+    },
+    {
+      "hand": 2,
+      "opponent_card": "K",
+      "opponent_conditional_actions": {
+        "check_bet": "call",
+        "start": "check"
+      }
+    },
+    {
+      "hand": 3,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "check"
+      }
+    },
+    {
+      "hand": 4,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "check_bet": "call",
+        "start": "check"
+      }
+    },
+    {
+      "hand": 5,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "bet"
+      }
+    },
+    {
+      "hand": 6,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "check_bet": "fold",
+        "start": "bet"
+      }
+    },
+    {
+      "hand": 7,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "check"
+      }
+    },
+    {
+      "hand": 8,
+      "opponent_card": "K",
+      "opponent_conditional_actions": {
+        "check_bet": "call",
+        "start": "check"
+      }
+    },
+    {
+      "hand": 9,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "bet"
+      }
+    },
+    {
+      "hand": 10,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "check_bet": "fold",
+        "start": "bet"
+      }
+    },
+    {
+      "hand": 11,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "check"
+      }
+    },
+    {
+      "hand": 12,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "check_bet": "fold",
+        "start": "bet"
+      }
+    },
+    {
+      "hand": 13,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "bet"
+      }
+    },
+    {
+      "hand": 14,
+      "opponent_card": "K",
+      "opponent_conditional_actions": {
+        "check_bet": "call",
+        "start": "check"
+      }
+    },
+    {
+      "hand": 15,
+      "opponent_card": "K",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "bet"
+      }
+    },
+    {
+      "hand": 16,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "check_bet": "fold",
+        "start": "bet"
+      }
+    },
+    {
+      "hand": 17,
+      "opponent_card": "J",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "bet"
+      }
+    },
+    {
+      "hand": 18,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "check_bet": "call",
+        "start": "check"
+      }
+    },
+    {
+      "hand": 19,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "bet": "fold",
+        "check": "check"
+      }
+    },
+    {
+      "hand": 20,
+      "opponent_card": "Q",
+      "opponent_conditional_actions": {
+        "check_bet": "call",
+        "start": "check"
+      }
+    }
+  ]
+}

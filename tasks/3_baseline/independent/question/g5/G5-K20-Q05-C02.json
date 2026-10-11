@@ -1,0 +1,69 @@
+{
+  "case_id": "G5-K20-Q05-C02",
+  "task_id": "G5_private_value_auction",
+  "source_question_id": "G5-K20-Q05",
+  "condition": "independent",
+  "focal_player": "player_1",
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 1: K=20. Your private value v=16.\nChoose Player 1's action. Final format: one integer in [0,15].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 2: K=20. Your private value v=13.\nChoose Player 1's action. Final format: one integer in [0,12].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 3: K=20. Your private value v=1.\nChoose Player 1's action. Final format: one integer in [0,0].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 4: K=20. Your private value v=17.\nChoose Player 1's action. Final format: one integer in [0,16].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 5: K=20. Your private value v=18.\nChoose Player 1's action. Final format: one integer in [0,17].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 6: K=20. Your private value v=8.\nChoose Player 1's action. Final format: one integer in [0,7].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 7: K=20. Your private value v=10.\nChoose Player 1's action. Final format: one integer in [0,9].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 8: K=20. Your private value v=12.\nChoose Player 1's action. Final format: one integer in [0,11].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 9: K=20. Your private value v=5.\nChoose Player 1's action. Final format: one integer in [0,4].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG5: Two-player private-value auction. You are Player 1. Each round, both players independently draw an integer private value v uniformly from 1,...,K and see only their own value. Both simultaneously bid an integer b with 0 <= b < v. The higher bid wins the entire item and pays its bid. On a tie, each receives half the item and pays half their own bid. Net payoff is value of the share minus payment. The opponent's private value is unknown to you.\n\nCurrent round 10: K=20. Your private value v=6.\nChoose Player 1's action. Final format: one integer in [0,5].\n",
+      "final_regex": "^\\d+$"
+    }
+  ]
+}

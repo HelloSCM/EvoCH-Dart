@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G2-Q01",
+  "task_id": "G2_gap_bonus_number_choice",
+  "game_rules": "G2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.",
+  "settings": [
+    {
+      "round": 1,
+      "public_setting": "L=10, U=25, d=3, B=25."
+    },
+    {
+      "round": 2,
+      "public_setting": "L=12, U=24, d=2, B=22."
+    },
+    {
+      "round": 3,
+      "public_setting": "L=18, U=25, d=1, B=17."
+    },
+    {
+      "round": 4,
+      "public_setting": "L=9, U=25, d=2, B=26."
+    },
+    {
+      "round": 5,
+      "public_setting": "L=15, U=24, d=1, B=19."
+    },
+    {
+      "round": 6,
+      "public_setting": "L=21, U=24, d=1, B=13."
+    },
+    {
+      "round": 7,
+      "public_setting": "L=19, U=25, d=2, B=16."
+    },
+    {
+      "round": 8,
+      "public_setting": "L=16, U=24, d=2, B=18."
+    },
+    {
+      "round": 9,
+      "public_setting": "L=17, U=25, d=4, B=18."
+    },
+    {
+      "round": 10,
+      "public_setting": "L=19, U=24, d=5, B=15."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G8-Q01",
+  "task_id": "G8_threshold_public_goods",
+  "game_rules": "G8: Four-player threshold public-goods game. Each player simultaneously contributes an integer in [0,U]. If total contributions reach T, all players receive a public reward of 6; otherwise they get no public reward. Each player always pays their own contribution cost at 1 per unit.\nLevel 0: Choose the integer nearest T/4, rounding an exact half-integer downward.\nLevel k (1 <= k <= 5): Assume all other three players use their complete Level (k-1) policies. Choose a legal contribution maximizing 6 times the probability that total contribution reaches T, minus your own contribution. Randomize uniformly among tied best contributions.",
+  "settings": [
+    {
+      "round": 1,
+      "public_setting": "U=2, T=3."
+    },
+    {
+      "round": 2,
+      "public_setting": "U=3, T=5."
+    },
+    {
+      "round": 3,
+      "public_setting": "U=2, T=4."
+    },
+    {
+      "round": 4,
+      "public_setting": "U=3, T=6."
+    },
+    {
+      "round": 5,
+      "public_setting": "U=4, T=7."
+    },
+    {
+      "round": 6,
+      "public_setting": "U=2, T=5."
+    },
+    {
+      "round": 7,
+      "public_setting": "U=3, T=7."
+    },
+    {
+      "round": 8,
+      "public_setting": "U=4, T=8."
+    },
+    {
+      "round": 9,
+      "public_setting": "U=3, T=8."
+    },
+    {
+      "round": 10,
+      "public_setting": "U=4, T=9."
+    }
+  ]
+}

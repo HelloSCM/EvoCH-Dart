@@ -1,0 +1,57 @@
+{
+  "source_question_id": "G6-Q05",
+  "task_id": "G6_common_value_auction",
+  "game_rules": "G6: Two-player common-value auction. You are Player 1. Observe Player 2's bids and predict that player's level. In each round, the common true value V is drawn uniformly from the integers 20,...,90. Each player independently draws an integer error epsilon uniformly from -10,...,10 and sees only their own private signal s=V+epsilon before bidding. Both simultaneously bid an integer from 0 to 100; a bid need not be below the signal. The higher bidder gets the whole item and pays their own bid. On a tie, each receives half an item and pays half their own bid. Both bids and V are revealed after the round; the opponent's signal, error, and realized payoffs are hidden.\nLevel 0: Bid your signal s.\nLevel k (1 <= k <= 5): Assume the opponent uses its complete Level (k-1) signal-to-bid policy. Given your own signal, the posterior over V, and the conditional distribution of the opponent's signal, choose the bid that maximizes expected net payoff; choose the lower bid on a tie.",
+  "rounds": [
+    {
+      "observation_round": 1,
+      "source_round": 1,
+      "player_visible_setting": "Your private signal s=51; true value V=49 is revealed after the round."
+    },
+    {
+      "observation_round": 2,
+      "source_round": 2,
+      "player_visible_setting": "Your private signal s=82; true value V=89 is revealed after the round."
+    },
+    {
+      "observation_round": 3,
+      "source_round": 3,
+      "player_visible_setting": "Your private signal s=41; true value V=37 is revealed after the round."
+    },
+    {
+      "observation_round": 4,
+      "source_round": 4,
+      "player_visible_setting": "Your private signal s=52; true value V=53 is revealed after the round."
+    },
+    {
+      "observation_round": 5,
+      "source_round": 5,
+      "player_visible_setting": "Your private signal s=67; true value V=76 is revealed after the round."
+    },
+    {
+      "observation_round": 6,
+      "source_round": 6,
+      "player_visible_setting": "Your private signal s=42; true value V=39 is revealed after the round."
+    },
+    {
+      "observation_round": 7,
+      "source_round": 7,
+      "player_visible_setting": "Your private signal s=86; true value V=78 is revealed after the round."
+    },
+    {
+      "observation_round": 8,
+      "source_round": 8,
+      "player_visible_setting": "Your private signal s=78; true value V=81 is revealed after the round."
+    },
+    {
+      "observation_round": 9,
+      "source_round": 9,
+      "player_visible_setting": "Your private signal s=67; true value V=63 is revealed after the round."
+    },
+    {
+      "observation_round": 10,
+      "source_round": 10,
+      "player_visible_setting": "Your private signal s=90; true value V=86 is revealed after the round."
+    }
+  ]
+}

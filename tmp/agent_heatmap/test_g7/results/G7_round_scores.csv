@@ -1,0 +1,661 @@
+task_id,question_id,round,own_level,opponent_profile,opponent_label,own_action,reward,reward_exact
+G7_beauty_contest,G7-Q01,1,0,0,Level 0,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,0,Level 0,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,0,Level 0,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,0,Level 0,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,0,Level 0,30,1.0,1
+G7_beauty_contest,G7-Q01,6,0,0,Level 0,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,0,Level 0,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,0,Level 0,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,0,Level 0,332,1.0,1
+G7_beauty_contest,G7-Q01,10,0,0,Level 0,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,0,Level 0,13,1.0,1
+G7_beauty_contest,G7-Q01,2,1,0,Level 0,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,0,Level 0,32,1.0,1
+G7_beauty_contest,G7-Q01,4,1,0,Level 0,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,0,Level 0,33,1.0,1
+G7_beauty_contest,G7-Q01,6,1,0,Level 0,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,0,Level 0,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,0,Level 0,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,0,Level 0,281,1.0,1
+G7_beauty_contest,G7-Q01,10,1,0,Level 0,600,1.0,1
+G7_beauty_contest,G7-Q01,1,2,0,Level 0,9,1.0,1
+G7_beauty_contest,G7-Q01,2,2,0,Level 0,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,0,Level 0,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,0,Level 0,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,0,Level 0,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,0,Level 0,120,0.0,0
+G7_beauty_contest,G7-Q01,7,2,0,Level 0,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,0,Level 0,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,0,Level 0,211,1.0,1
+G7_beauty_contest,G7-Q01,10,2,0,Level 0,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,0,Level 0,6,0.0,0
+G7_beauty_contest,G7-Q01,2,3,0,Level 0,60,0.0,0
+G7_beauty_contest,G7-Q01,3,3,0,Level 0,21,0.0,0
+G7_beauty_contest,G7-Q01,4,3,0,Level 0,99,0.0,0
+G7_beauty_contest,G7-Q01,5,3,0,Level 0,20,0.0,0
+G7_beauty_contest,G7-Q01,6,3,0,Level 0,120,0.0,0
+G7_beauty_contest,G7-Q01,7,3,0,Level 0,22,0.0,0
+G7_beauty_contest,G7-Q01,8,3,0,Level 0,80,0.0,0
+G7_beauty_contest,G7-Q01,9,3,0,Level 0,158,1.0,1
+G7_beauty_contest,G7-Q01,10,3,0,Level 0,864,0.0,0
+G7_beauty_contest,G7-Q01,1,4,0,Level 0,4,0.0,0
+G7_beauty_contest,G7-Q01,2,4,0,Level 0,60,0.0,0
+G7_beauty_contest,G7-Q01,3,4,0,Level 0,17,0.0,0
+G7_beauty_contest,G7-Q01,4,4,0,Level 0,100,0.0,0
+G7_beauty_contest,G7-Q01,5,4,0,Level 0,20,0.0,0
+G7_beauty_contest,G7-Q01,6,4,0,Level 0,120,0.0,0
+G7_beauty_contest,G7-Q01,7,4,0,Level 0,20,0.0,0
+G7_beauty_contest,G7-Q01,8,4,0,Level 0,80,0.0,0
+G7_beauty_contest,G7-Q01,9,4,0,Level 0,119,0.0,0
+G7_beauty_contest,G7-Q01,10,4,0,Level 0,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,5,0,Level 0,3,0.0,0
+G7_beauty_contest,G7-Q01,2,5,0,Level 0,60,0.0,0
+G7_beauty_contest,G7-Q01,3,5,0,Level 0,14,0.0,0
+G7_beauty_contest,G7-Q01,4,5,0,Level 0,100,0.0,0
+G7_beauty_contest,G7-Q01,5,5,0,Level 0,20,0.0,0
+G7_beauty_contest,G7-Q01,6,5,0,Level 0,120,0.0,0
+G7_beauty_contest,G7-Q01,7,5,0,Level 0,20,0.0,0
+G7_beauty_contest,G7-Q01,8,5,0,Level 0,80,0.0,0
+G7_beauty_contest,G7-Q01,9,5,0,Level 0,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,0,Level 0,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,0,1,Level 1,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,1,Level 1,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,1,Level 1,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,1,Level 1,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,1,Level 1,30,1.0,1
+G7_beauty_contest,G7-Q01,6,0,1,Level 1,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,1,Level 1,28,1.0,1
+G7_beauty_contest,G7-Q01,8,0,1,Level 1,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,1,Level 1,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,1,Level 1,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,1,Level 1,13,0.1,1/10
+G7_beauty_contest,G7-Q01,2,1,1,Level 1,38,0.1,1/10
+G7_beauty_contest,G7-Q01,3,1,1,Level 1,32,0.1,1/10
+G7_beauty_contest,G7-Q01,4,1,1,Level 1,63,0.1,1/10
+G7_beauty_contest,G7-Q01,5,1,1,Level 1,33,0.1,1/10
+G7_beauty_contest,G7-Q01,6,1,1,Level 1,98,0.1,1/10
+G7_beauty_contest,G7-Q01,7,1,1,Level 1,34,0.1,1/10
+G7_beauty_contest,G7-Q01,8,1,1,Level 1,62,0.1,1/10
+G7_beauty_contest,G7-Q01,9,1,1,Level 1,281,0.1,1/10
+G7_beauty_contest,G7-Q01,10,1,1,Level 1,600,0.1,1/10
+G7_beauty_contest,G7-Q01,1,2,1,Level 1,9,1.0,1
+G7_beauty_contest,G7-Q01,2,2,1,Level 1,48,1.0,1
+G7_beauty_contest,G7-Q01,3,2,1,Level 1,26,1.0,1
+G7_beauty_contest,G7-Q01,4,2,1,Level 1,79,1.0,1
+G7_beauty_contest,G7-Q01,5,2,1,Level 1,22,1.0,1
+G7_beauty_contest,G7-Q01,6,2,1,Level 1,120,1.0,1
+G7_beauty_contest,G7-Q01,7,2,1,Level 1,27,1.0,1
+G7_beauty_contest,G7-Q01,8,2,1,Level 1,74,1.0,1
+G7_beauty_contest,G7-Q01,9,2,1,Level 1,211,1.0,1
+G7_beauty_contest,G7-Q01,10,2,1,Level 1,720,1.0,1
+G7_beauty_contest,G7-Q01,1,3,1,Level 1,6,1.0,1
+G7_beauty_contest,G7-Q01,2,3,1,Level 1,60,1.0,1
+G7_beauty_contest,G7-Q01,3,3,1,Level 1,21,1.0,1
+G7_beauty_contest,G7-Q01,4,3,1,Level 1,99,1.0,1
+G7_beauty_contest,G7-Q01,5,3,1,Level 1,20,1.0,1
+G7_beauty_contest,G7-Q01,6,3,1,Level 1,120,1.0,1
+G7_beauty_contest,G7-Q01,7,3,1,Level 1,22,1.0,1
+G7_beauty_contest,G7-Q01,8,3,1,Level 1,80,1.0,1
+G7_beauty_contest,G7-Q01,9,3,1,Level 1,158,1.0,1
+G7_beauty_contest,G7-Q01,10,3,1,Level 1,864,1.0,1
+G7_beauty_contest,G7-Q01,1,4,1,Level 1,4,1.0,1
+G7_beauty_contest,G7-Q01,2,4,1,Level 1,60,1.0,1
+G7_beauty_contest,G7-Q01,3,4,1,Level 1,17,1.0,1
+G7_beauty_contest,G7-Q01,4,4,1,Level 1,100,1.0,1
+G7_beauty_contest,G7-Q01,5,4,1,Level 1,20,1.0,1
+G7_beauty_contest,G7-Q01,6,4,1,Level 1,120,1.0,1
+G7_beauty_contest,G7-Q01,7,4,1,Level 1,20,1.0,1
+G7_beauty_contest,G7-Q01,8,4,1,Level 1,80,1.0,1
+G7_beauty_contest,G7-Q01,9,4,1,Level 1,119,1.0,1
+G7_beauty_contest,G7-Q01,10,4,1,Level 1,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,5,1,Level 1,3,0.1,1/10
+G7_beauty_contest,G7-Q01,2,5,1,Level 1,60,1.0,1
+G7_beauty_contest,G7-Q01,3,5,1,Level 1,14,0.0,0
+G7_beauty_contest,G7-Q01,4,5,1,Level 1,100,1.0,1
+G7_beauty_contest,G7-Q01,5,5,1,Level 1,20,1.0,1
+G7_beauty_contest,G7-Q01,6,5,1,Level 1,120,1.0,1
+G7_beauty_contest,G7-Q01,7,5,1,Level 1,20,1.0,1
+G7_beauty_contest,G7-Q01,8,5,1,Level 1,80,1.0,1
+G7_beauty_contest,G7-Q01,9,5,1,Level 1,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,1,Level 1,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,0,2,Level 2,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,2,Level 2,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,2,Level 2,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,2,Level 2,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,2,Level 2,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,2,Level 2,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,2,Level 2,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,2,Level 2,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,2,Level 2,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,2,Level 2,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,2,Level 2,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,2,Level 2,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,2,Level 2,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,2,Level 2,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,2,Level 2,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,2,Level 2,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,2,Level 2,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,2,Level 2,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,2,Level 2,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,2,Level 2,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,2,Level 2,9,0.1,1/10
+G7_beauty_contest,G7-Q01,2,2,2,Level 2,48,0.1,1/10
+G7_beauty_contest,G7-Q01,3,2,2,Level 2,26,0.1,1/10
+G7_beauty_contest,G7-Q01,4,2,2,Level 2,79,0.1,1/10
+G7_beauty_contest,G7-Q01,5,2,2,Level 2,22,0.1,1/10
+G7_beauty_contest,G7-Q01,6,2,2,Level 2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,2,Level 2,27,0.1,1/10
+G7_beauty_contest,G7-Q01,8,2,2,Level 2,74,0.1,1/10
+G7_beauty_contest,G7-Q01,9,2,2,Level 2,211,0.1,1/10
+G7_beauty_contest,G7-Q01,10,2,2,Level 2,720,0.1,1/10
+G7_beauty_contest,G7-Q01,1,3,2,Level 2,6,1.0,1
+G7_beauty_contest,G7-Q01,2,3,2,Level 2,60,1.0,1
+G7_beauty_contest,G7-Q01,3,3,2,Level 2,21,1.0,1
+G7_beauty_contest,G7-Q01,4,3,2,Level 2,99,1.0,1
+G7_beauty_contest,G7-Q01,5,3,2,Level 2,20,1.0,1
+G7_beauty_contest,G7-Q01,6,3,2,Level 2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,2,Level 2,22,1.0,1
+G7_beauty_contest,G7-Q01,8,3,2,Level 2,80,1.0,1
+G7_beauty_contest,G7-Q01,9,3,2,Level 2,158,1.0,1
+G7_beauty_contest,G7-Q01,10,3,2,Level 2,864,1.0,1
+G7_beauty_contest,G7-Q01,1,4,2,Level 2,4,1.0,1
+G7_beauty_contest,G7-Q01,2,4,2,Level 2,60,1.0,1
+G7_beauty_contest,G7-Q01,3,4,2,Level 2,17,1.0,1
+G7_beauty_contest,G7-Q01,4,4,2,Level 2,100,1.0,1
+G7_beauty_contest,G7-Q01,5,4,2,Level 2,20,1.0,1
+G7_beauty_contest,G7-Q01,6,4,2,Level 2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,2,Level 2,20,1.0,1
+G7_beauty_contest,G7-Q01,8,4,2,Level 2,80,1.0,1
+G7_beauty_contest,G7-Q01,9,4,2,Level 2,119,1.0,1
+G7_beauty_contest,G7-Q01,10,4,2,Level 2,1000,1.0,1
+G7_beauty_contest,G7-Q01,1,5,2,Level 2,3,1.0,1
+G7_beauty_contest,G7-Q01,2,5,2,Level 2,60,1.0,1
+G7_beauty_contest,G7-Q01,3,5,2,Level 2,14,1.0,1
+G7_beauty_contest,G7-Q01,4,5,2,Level 2,100,1.0,1
+G7_beauty_contest,G7-Q01,5,5,2,Level 2,20,1.0,1
+G7_beauty_contest,G7-Q01,6,5,2,Level 2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,2,Level 2,20,1.0,1
+G7_beauty_contest,G7-Q01,8,5,2,Level 2,80,1.0,1
+G7_beauty_contest,G7-Q01,9,5,2,Level 2,89,1.0,1
+G7_beauty_contest,G7-Q01,10,5,2,Level 2,1000,1.0,1
+G7_beauty_contest,G7-Q01,1,0,3,Level 3,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,3,Level 3,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,3,Level 3,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,3,Level 3,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,3,Level 3,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,3,Level 3,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,3,Level 3,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,3,Level 3,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,3,Level 3,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,3,Level 3,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,3,Level 3,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,3,Level 3,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,3,Level 3,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,3,Level 3,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,3,Level 3,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,3,Level 3,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,3,Level 3,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,3,Level 3,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,3,Level 3,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,3,Level 3,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,3,Level 3,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,3,Level 3,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,3,Level 3,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,3,Level 3,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,3,Level 3,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,3,Level 3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,3,Level 3,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,3,Level 3,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,3,Level 3,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,3,Level 3,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,3,Level 3,6,0.1,1/10
+G7_beauty_contest,G7-Q01,2,3,3,Level 3,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,3,3,Level 3,21,0.1,1/10
+G7_beauty_contest,G7-Q01,4,3,3,Level 3,99,0.1,1/10
+G7_beauty_contest,G7-Q01,5,3,3,Level 3,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,3,3,Level 3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,3,Level 3,22,0.1,1/10
+G7_beauty_contest,G7-Q01,8,3,3,Level 3,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,3,3,Level 3,158,0.1,1/10
+G7_beauty_contest,G7-Q01,10,3,3,Level 3,864,0.1,1/10
+G7_beauty_contest,G7-Q01,1,4,3,Level 3,4,1.0,1
+G7_beauty_contest,G7-Q01,2,4,3,Level 3,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,4,3,Level 3,17,1.0,1
+G7_beauty_contest,G7-Q01,4,4,3,Level 3,100,1.0,1
+G7_beauty_contest,G7-Q01,5,4,3,Level 3,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,4,3,Level 3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,3,Level 3,20,1.0,1
+G7_beauty_contest,G7-Q01,8,4,3,Level 3,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,4,3,Level 3,119,1.0,1
+G7_beauty_contest,G7-Q01,10,4,3,Level 3,1000,1.0,1
+G7_beauty_contest,G7-Q01,1,5,3,Level 3,3,1.0,1
+G7_beauty_contest,G7-Q01,2,5,3,Level 3,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,5,3,Level 3,14,1.0,1
+G7_beauty_contest,G7-Q01,4,5,3,Level 3,100,1.0,1
+G7_beauty_contest,G7-Q01,5,5,3,Level 3,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,5,3,Level 3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,3,Level 3,20,1.0,1
+G7_beauty_contest,G7-Q01,8,5,3,Level 3,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,5,3,Level 3,89,1.0,1
+G7_beauty_contest,G7-Q01,10,5,3,Level 3,1000,1.0,1
+G7_beauty_contest,G7-Q01,1,0,4,Level 4,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,4,Level 4,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,4,Level 4,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,4,Level 4,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,4,Level 4,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,4,Level 4,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,4,Level 4,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,4,Level 4,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,4,Level 4,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,4,Level 4,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,4,Level 4,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,4,Level 4,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,4,Level 4,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,4,Level 4,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,4,Level 4,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,4,Level 4,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,4,Level 4,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,4,Level 4,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,4,Level 4,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,4,Level 4,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,4,Level 4,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,4,Level 4,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,4,Level 4,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,4,Level 4,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,4,Level 4,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,4,Level 4,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,4,Level 4,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,4,Level 4,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,4,Level 4,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,4,Level 4,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,4,Level 4,6,0.0,0
+G7_beauty_contest,G7-Q01,2,3,4,Level 4,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,3,4,Level 4,21,0.0,0
+G7_beauty_contest,G7-Q01,4,3,4,Level 4,99,0.0,0
+G7_beauty_contest,G7-Q01,5,3,4,Level 4,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,3,4,Level 4,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,4,Level 4,22,0.0,0
+G7_beauty_contest,G7-Q01,8,3,4,Level 4,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,3,4,Level 4,158,0.0,0
+G7_beauty_contest,G7-Q01,10,3,4,Level 4,864,0.0,0
+G7_beauty_contest,G7-Q01,1,4,4,Level 4,4,0.1,1/10
+G7_beauty_contest,G7-Q01,2,4,4,Level 4,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,4,4,Level 4,17,0.1,1/10
+G7_beauty_contest,G7-Q01,4,4,4,Level 4,100,0.1,1/10
+G7_beauty_contest,G7-Q01,5,4,4,Level 4,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,4,4,Level 4,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,4,Level 4,20,0.1,1/10
+G7_beauty_contest,G7-Q01,8,4,4,Level 4,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,4,4,Level 4,119,0.1,1/10
+G7_beauty_contest,G7-Q01,10,4,4,Level 4,1000,0.1,1/10
+G7_beauty_contest,G7-Q01,1,5,4,Level 4,3,1.0,1
+G7_beauty_contest,G7-Q01,2,5,4,Level 4,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,5,4,Level 4,14,1.0,1
+G7_beauty_contest,G7-Q01,4,5,4,Level 4,100,0.1,1/10
+G7_beauty_contest,G7-Q01,5,5,4,Level 4,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,5,4,Level 4,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,4,Level 4,20,0.1,1/10
+G7_beauty_contest,G7-Q01,8,5,4,Level 4,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,5,4,Level 4,89,1.0,1
+G7_beauty_contest,G7-Q01,10,5,4,Level 4,1000,0.1,1/10
+G7_beauty_contest,G7-Q01,1,0,5,Level 5,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,5,Level 5,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,5,Level 5,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,5,Level 5,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,5,Level 5,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,5,Level 5,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,5,Level 5,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,5,Level 5,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,5,Level 5,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,5,Level 5,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,5,Level 5,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,5,Level 5,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,5,Level 5,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,5,Level 5,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,5,Level 5,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,5,Level 5,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,5,Level 5,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,5,Level 5,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,5,Level 5,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,5,Level 5,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,5,Level 5,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,5,Level 5,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,5,Level 5,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,5,Level 5,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,5,Level 5,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,5,Level 5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,5,Level 5,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,5,Level 5,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,5,Level 5,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,5,Level 5,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,5,Level 5,6,0.0,0
+G7_beauty_contest,G7-Q01,2,3,5,Level 5,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,3,5,Level 5,21,0.0,0
+G7_beauty_contest,G7-Q01,4,3,5,Level 5,99,0.0,0
+G7_beauty_contest,G7-Q01,5,3,5,Level 5,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,3,5,Level 5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,5,Level 5,22,0.0,0
+G7_beauty_contest,G7-Q01,8,3,5,Level 5,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,3,5,Level 5,158,0.0,0
+G7_beauty_contest,G7-Q01,10,3,5,Level 5,864,0.0,0
+G7_beauty_contest,G7-Q01,1,4,5,Level 5,4,0.0,0
+G7_beauty_contest,G7-Q01,2,4,5,Level 5,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,4,5,Level 5,17,0.0,0
+G7_beauty_contest,G7-Q01,4,4,5,Level 5,100,0.1,1/10
+G7_beauty_contest,G7-Q01,5,4,5,Level 5,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,4,5,Level 5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,5,Level 5,20,0.1,1/10
+G7_beauty_contest,G7-Q01,8,4,5,Level 5,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,4,5,Level 5,119,0.0,0
+G7_beauty_contest,G7-Q01,10,4,5,Level 5,1000,0.1,1/10
+G7_beauty_contest,G7-Q01,1,5,5,Level 5,3,0.1,1/10
+G7_beauty_contest,G7-Q01,2,5,5,Level 5,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,5,5,Level 5,14,0.1,1/10
+G7_beauty_contest,G7-Q01,4,5,5,Level 5,100,0.1,1/10
+G7_beauty_contest,G7-Q01,5,5,5,Level 5,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,5,5,Level 5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,5,Level 5,20,0.1,1/10
+G7_beauty_contest,G7-Q01,8,5,5,Level 5,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,5,5,Level 5,89,0.1,1/10
+G7_beauty_contest,G7-Q01,10,5,5,Level 5,1000,0.1,1/10
+G7_beauty_contest,G7-Q01,1,0,5*(1)+4*(2),Multi-1,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,5*(1)+4*(2),Multi-1,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,5*(1)+4*(2),Multi-1,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,5*(1)+4*(2),Multi-1,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,5*(1)+4*(2),Multi-1,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,5*(1)+4*(2),Multi-1,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,5*(1)+4*(2),Multi-1,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,5*(1)+4*(2),Multi-1,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,5*(1)+4*(2),Multi-1,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,5*(1)+4*(2),Multi-1,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,5*(1)+4*(2),Multi-1,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,5*(1)+4*(2),Multi-1,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,5*(1)+4*(2),Multi-1,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,5*(1)+4*(2),Multi-1,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,5*(1)+4*(2),Multi-1,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,5*(1)+4*(2),Multi-1,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,5*(1)+4*(2),Multi-1,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,5*(1)+4*(2),Multi-1,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,5*(1)+4*(2),Multi-1,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,5*(1)+4*(2),Multi-1,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,5*(1)+4*(2),Multi-1,9,0.2,1/5
+G7_beauty_contest,G7-Q01,2,2,5*(1)+4*(2),Multi-1,48,0.2,1/5
+G7_beauty_contest,G7-Q01,3,2,5*(1)+4*(2),Multi-1,26,0.2,1/5
+G7_beauty_contest,G7-Q01,4,2,5*(1)+4*(2),Multi-1,79,0.2,1/5
+G7_beauty_contest,G7-Q01,5,2,5*(1)+4*(2),Multi-1,22,0.2,1/5
+G7_beauty_contest,G7-Q01,6,2,5*(1)+4*(2),Multi-1,120,0.2,1/5
+G7_beauty_contest,G7-Q01,7,2,5*(1)+4*(2),Multi-1,27,0.2,1/5
+G7_beauty_contest,G7-Q01,8,2,5*(1)+4*(2),Multi-1,74,0.2,1/5
+G7_beauty_contest,G7-Q01,9,2,5*(1)+4*(2),Multi-1,211,0.2,1/5
+G7_beauty_contest,G7-Q01,10,2,5*(1)+4*(2),Multi-1,720,0.2,1/5
+G7_beauty_contest,G7-Q01,1,3,5*(1)+4*(2),Multi-1,6,1.0,1
+G7_beauty_contest,G7-Q01,2,3,5*(1)+4*(2),Multi-1,60,1.0,1
+G7_beauty_contest,G7-Q01,3,3,5*(1)+4*(2),Multi-1,21,1.0,1
+G7_beauty_contest,G7-Q01,4,3,5*(1)+4*(2),Multi-1,99,1.0,1
+G7_beauty_contest,G7-Q01,5,3,5*(1)+4*(2),Multi-1,20,1.0,1
+G7_beauty_contest,G7-Q01,6,3,5*(1)+4*(2),Multi-1,120,0.2,1/5
+G7_beauty_contest,G7-Q01,7,3,5*(1)+4*(2),Multi-1,22,1.0,1
+G7_beauty_contest,G7-Q01,8,3,5*(1)+4*(2),Multi-1,80,1.0,1
+G7_beauty_contest,G7-Q01,9,3,5*(1)+4*(2),Multi-1,158,1.0,1
+G7_beauty_contest,G7-Q01,10,3,5*(1)+4*(2),Multi-1,864,1.0,1
+G7_beauty_contest,G7-Q01,1,4,5*(1)+4*(2),Multi-1,4,0.0,0
+G7_beauty_contest,G7-Q01,2,4,5*(1)+4*(2),Multi-1,60,1.0,1
+G7_beauty_contest,G7-Q01,3,4,5*(1)+4*(2),Multi-1,17,0.0,0
+G7_beauty_contest,G7-Q01,4,4,5*(1)+4*(2),Multi-1,100,1.0,1
+G7_beauty_contest,G7-Q01,5,4,5*(1)+4*(2),Multi-1,20,1.0,1
+G7_beauty_contest,G7-Q01,6,4,5*(1)+4*(2),Multi-1,120,0.2,1/5
+G7_beauty_contest,G7-Q01,7,4,5*(1)+4*(2),Multi-1,20,0.0,0
+G7_beauty_contest,G7-Q01,8,4,5*(1)+4*(2),Multi-1,80,1.0,1
+G7_beauty_contest,G7-Q01,9,4,5*(1)+4*(2),Multi-1,119,0.0,0
+G7_beauty_contest,G7-Q01,10,4,5*(1)+4*(2),Multi-1,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,5,5*(1)+4*(2),Multi-1,3,0.0,0
+G7_beauty_contest,G7-Q01,2,5,5*(1)+4*(2),Multi-1,60,1.0,1
+G7_beauty_contest,G7-Q01,3,5,5*(1)+4*(2),Multi-1,14,0.0,0
+G7_beauty_contest,G7-Q01,4,5,5*(1)+4*(2),Multi-1,100,1.0,1
+G7_beauty_contest,G7-Q01,5,5,5*(1)+4*(2),Multi-1,20,1.0,1
+G7_beauty_contest,G7-Q01,6,5,5*(1)+4*(2),Multi-1,120,0.2,1/5
+G7_beauty_contest,G7-Q01,7,5,5*(1)+4*(2),Multi-1,20,0.0,0
+G7_beauty_contest,G7-Q01,8,5,5*(1)+4*(2),Multi-1,80,1.0,1
+G7_beauty_contest,G7-Q01,9,5,5*(1)+4*(2),Multi-1,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,5*(1)+4*(2),Multi-1,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,0,3*(2)+6*(3),Multi-2,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,3*(2)+6*(3),Multi-2,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,3*(2)+6*(3),Multi-2,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,3*(2)+6*(3),Multi-2,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,3*(2)+6*(3),Multi-2,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,3*(2)+6*(3),Multi-2,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,3*(2)+6*(3),Multi-2,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,3*(2)+6*(3),Multi-2,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,3*(2)+6*(3),Multi-2,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,3*(2)+6*(3),Multi-2,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,3*(2)+6*(3),Multi-2,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,3*(2)+6*(3),Multi-2,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,3*(2)+6*(3),Multi-2,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,3*(2)+6*(3),Multi-2,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,3*(2)+6*(3),Multi-2,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,3*(2)+6*(3),Multi-2,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,3*(2)+6*(3),Multi-2,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,3*(2)+6*(3),Multi-2,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,3*(2)+6*(3),Multi-2,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,3*(2)+6*(3),Multi-2,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,3*(2)+6*(3),Multi-2,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,3*(2)+6*(3),Multi-2,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,3*(2)+6*(3),Multi-2,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,3*(2)+6*(3),Multi-2,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,3*(2)+6*(3),Multi-2,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,3*(2)+6*(3),Multi-2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,3*(2)+6*(3),Multi-2,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,3*(2)+6*(3),Multi-2,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,3*(2)+6*(3),Multi-2,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,3*(2)+6*(3),Multi-2,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,3*(2)+6*(3),Multi-2,6,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,2,3,3*(2)+6*(3),Multi-2,60,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,3,3,3*(2)+6*(3),Multi-2,21,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,4,3,3*(2)+6*(3),Multi-2,99,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,5,3,3*(2)+6*(3),Multi-2,20,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,6,3,3*(2)+6*(3),Multi-2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,3*(2)+6*(3),Multi-2,22,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,8,3,3*(2)+6*(3),Multi-2,80,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,9,3,3*(2)+6*(3),Multi-2,158,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,10,3,3*(2)+6*(3),Multi-2,864,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,1,4,3*(2)+6*(3),Multi-2,4,1.0,1
+G7_beauty_contest,G7-Q01,2,4,3*(2)+6*(3),Multi-2,60,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,3,4,3*(2)+6*(3),Multi-2,17,1.0,1
+G7_beauty_contest,G7-Q01,4,4,3*(2)+6*(3),Multi-2,100,1.0,1
+G7_beauty_contest,G7-Q01,5,4,3*(2)+6*(3),Multi-2,20,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,6,4,3*(2)+6*(3),Multi-2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,3*(2)+6*(3),Multi-2,20,1.0,1
+G7_beauty_contest,G7-Q01,8,4,3*(2)+6*(3),Multi-2,80,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,9,4,3*(2)+6*(3),Multi-2,119,1.0,1
+G7_beauty_contest,G7-Q01,10,4,3*(2)+6*(3),Multi-2,1000,1.0,1
+G7_beauty_contest,G7-Q01,1,5,3*(2)+6*(3),Multi-2,3,1.0,1
+G7_beauty_contest,G7-Q01,2,5,3*(2)+6*(3),Multi-2,60,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,3,5,3*(2)+6*(3),Multi-2,14,1.0,1
+G7_beauty_contest,G7-Q01,4,5,3*(2)+6*(3),Multi-2,100,1.0,1
+G7_beauty_contest,G7-Q01,5,5,3*(2)+6*(3),Multi-2,20,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,6,5,3*(2)+6*(3),Multi-2,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,3*(2)+6*(3),Multi-2,20,1.0,1
+G7_beauty_contest,G7-Q01,8,5,3*(2)+6*(3),Multi-2,80,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,9,5,3*(2)+6*(3),Multi-2,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,3*(2)+6*(3),Multi-2,1000,1.0,1
+G7_beauty_contest,G7-Q01,1,0,8*(3)+1*(4),Multi-3,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,8*(3)+1*(4),Multi-3,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,8*(3)+1*(4),Multi-3,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,8*(3)+1*(4),Multi-3,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,8*(3)+1*(4),Multi-3,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,8*(3)+1*(4),Multi-3,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,8*(3)+1*(4),Multi-3,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,8*(3)+1*(4),Multi-3,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,8*(3)+1*(4),Multi-3,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,8*(3)+1*(4),Multi-3,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,8*(3)+1*(4),Multi-3,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,8*(3)+1*(4),Multi-3,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,8*(3)+1*(4),Multi-3,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,8*(3)+1*(4),Multi-3,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,8*(3)+1*(4),Multi-3,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,8*(3)+1*(4),Multi-3,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,8*(3)+1*(4),Multi-3,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,8*(3)+1*(4),Multi-3,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,8*(3)+1*(4),Multi-3,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,8*(3)+1*(4),Multi-3,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,8*(3)+1*(4),Multi-3,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,8*(3)+1*(4),Multi-3,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,8*(3)+1*(4),Multi-3,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,8*(3)+1*(4),Multi-3,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,8*(3)+1*(4),Multi-3,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,8*(3)+1*(4),Multi-3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,8*(3)+1*(4),Multi-3,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,8*(3)+1*(4),Multi-3,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,8*(3)+1*(4),Multi-3,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,8*(3)+1*(4),Multi-3,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,8*(3)+1*(4),Multi-3,6,0.0,0
+G7_beauty_contest,G7-Q01,2,3,8*(3)+1*(4),Multi-3,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,3,8*(3)+1*(4),Multi-3,21,0.0,0
+G7_beauty_contest,G7-Q01,4,3,8*(3)+1*(4),Multi-3,99,0.0,0
+G7_beauty_contest,G7-Q01,5,3,8*(3)+1*(4),Multi-3,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,3,8*(3)+1*(4),Multi-3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,8*(3)+1*(4),Multi-3,22,0.0,0
+G7_beauty_contest,G7-Q01,8,3,8*(3)+1*(4),Multi-3,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,3,8*(3)+1*(4),Multi-3,158,0.0,0
+G7_beauty_contest,G7-Q01,10,3,8*(3)+1*(4),Multi-3,864,0.0,0
+G7_beauty_contest,G7-Q01,1,4,8*(3)+1*(4),Multi-3,4,0.5,1/2
+G7_beauty_contest,G7-Q01,2,4,8*(3)+1*(4),Multi-3,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,4,8*(3)+1*(4),Multi-3,17,0.5,1/2
+G7_beauty_contest,G7-Q01,4,4,8*(3)+1*(4),Multi-3,100,0.5,1/2
+G7_beauty_contest,G7-Q01,5,4,8*(3)+1*(4),Multi-3,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,4,8*(3)+1*(4),Multi-3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,8*(3)+1*(4),Multi-3,20,0.5,1/2
+G7_beauty_contest,G7-Q01,8,4,8*(3)+1*(4),Multi-3,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,4,8*(3)+1*(4),Multi-3,119,0.5,1/2
+G7_beauty_contest,G7-Q01,10,4,8*(3)+1*(4),Multi-3,1000,0.5,1/2
+G7_beauty_contest,G7-Q01,1,5,8*(3)+1*(4),Multi-3,3,0.0,0
+G7_beauty_contest,G7-Q01,2,5,8*(3)+1*(4),Multi-3,60,0.1,1/10
+G7_beauty_contest,G7-Q01,3,5,8*(3)+1*(4),Multi-3,14,0.0,0
+G7_beauty_contest,G7-Q01,4,5,8*(3)+1*(4),Multi-3,100,0.5,1/2
+G7_beauty_contest,G7-Q01,5,5,8*(3)+1*(4),Multi-3,20,0.1,1/10
+G7_beauty_contest,G7-Q01,6,5,8*(3)+1*(4),Multi-3,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,8*(3)+1*(4),Multi-3,20,0.5,1/2
+G7_beauty_contest,G7-Q01,8,5,8*(3)+1*(4),Multi-3,80,0.1,1/10
+G7_beauty_contest,G7-Q01,9,5,8*(3)+1*(4),Multi-3,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,8*(3)+1*(4),Multi-3,1000,0.5,1/2
+G7_beauty_contest,G7-Q01,1,0,3*(1)+3*(2)+3*(3),Multi-4,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,3*(1)+3*(2)+3*(3),Multi-4,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,3*(1)+3*(2)+3*(3),Multi-4,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,3*(1)+3*(2)+3*(3),Multi-4,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,3*(1)+3*(2)+3*(3),Multi-4,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,3*(1)+3*(2)+3*(3),Multi-4,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,3*(1)+3*(2)+3*(3),Multi-4,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,3*(1)+3*(2)+3*(3),Multi-4,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,3*(1)+3*(2)+3*(3),Multi-4,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,3*(1)+3*(2)+3*(3),Multi-4,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,3*(1)+3*(2)+3*(3),Multi-4,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,3*(1)+3*(2)+3*(3),Multi-4,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,3*(1)+3*(2)+3*(3),Multi-4,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,3*(1)+3*(2)+3*(3),Multi-4,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,3*(1)+3*(2)+3*(3),Multi-4,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,3*(1)+3*(2)+3*(3),Multi-4,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,3*(1)+3*(2)+3*(3),Multi-4,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,3*(1)+3*(2)+3*(3),Multi-4,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,3*(1)+3*(2)+3*(3),Multi-4,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,3*(1)+3*(2)+3*(3),Multi-4,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,3*(1)+3*(2)+3*(3),Multi-4,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,3*(1)+3*(2)+3*(3),Multi-4,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,3*(1)+3*(2)+3*(3),Multi-4,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,3*(1)+3*(2)+3*(3),Multi-4,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,3*(1)+3*(2)+3*(3),Multi-4,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,3*(1)+3*(2)+3*(3),Multi-4,120,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,7,2,3*(1)+3*(2)+3*(3),Multi-4,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,3*(1)+3*(2)+3*(3),Multi-4,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,3*(1)+3*(2)+3*(3),Multi-4,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,3*(1)+3*(2)+3*(3),Multi-4,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,3*(1)+3*(2)+3*(3),Multi-4,6,0.25,1/4
+G7_beauty_contest,G7-Q01,2,3,3*(1)+3*(2)+3*(3),Multi-4,60,0.25,1/4
+G7_beauty_contest,G7-Q01,3,3,3*(1)+3*(2)+3*(3),Multi-4,21,0.25,1/4
+G7_beauty_contest,G7-Q01,4,3,3*(1)+3*(2)+3*(3),Multi-4,99,0.25,1/4
+G7_beauty_contest,G7-Q01,5,3,3*(1)+3*(2)+3*(3),Multi-4,20,0.25,1/4
+G7_beauty_contest,G7-Q01,6,3,3*(1)+3*(2)+3*(3),Multi-4,120,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,7,3,3*(1)+3*(2)+3*(3),Multi-4,22,0.25,1/4
+G7_beauty_contest,G7-Q01,8,3,3*(1)+3*(2)+3*(3),Multi-4,80,0.25,1/4
+G7_beauty_contest,G7-Q01,9,3,3*(1)+3*(2)+3*(3),Multi-4,158,0.25,1/4
+G7_beauty_contest,G7-Q01,10,3,3*(1)+3*(2)+3*(3),Multi-4,864,0.25,1/4
+G7_beauty_contest,G7-Q01,1,4,3*(1)+3*(2)+3*(3),Multi-4,4,0.0,0
+G7_beauty_contest,G7-Q01,2,4,3*(1)+3*(2)+3*(3),Multi-4,60,0.25,1/4
+G7_beauty_contest,G7-Q01,3,4,3*(1)+3*(2)+3*(3),Multi-4,17,0.0,0
+G7_beauty_contest,G7-Q01,4,4,3*(1)+3*(2)+3*(3),Multi-4,100,1.0,1
+G7_beauty_contest,G7-Q01,5,4,3*(1)+3*(2)+3*(3),Multi-4,20,0.25,1/4
+G7_beauty_contest,G7-Q01,6,4,3*(1)+3*(2)+3*(3),Multi-4,120,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,7,4,3*(1)+3*(2)+3*(3),Multi-4,20,0.0,0
+G7_beauty_contest,G7-Q01,8,4,3*(1)+3*(2)+3*(3),Multi-4,80,0.25,1/4
+G7_beauty_contest,G7-Q01,9,4,3*(1)+3*(2)+3*(3),Multi-4,119,0.0,0
+G7_beauty_contest,G7-Q01,10,4,3*(1)+3*(2)+3*(3),Multi-4,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,5,3*(1)+3*(2)+3*(3),Multi-4,3,0.0,0
+G7_beauty_contest,G7-Q01,2,5,3*(1)+3*(2)+3*(3),Multi-4,60,0.25,1/4
+G7_beauty_contest,G7-Q01,3,5,3*(1)+3*(2)+3*(3),Multi-4,14,0.0,0
+G7_beauty_contest,G7-Q01,4,5,3*(1)+3*(2)+3*(3),Multi-4,100,1.0,1
+G7_beauty_contest,G7-Q01,5,5,3*(1)+3*(2)+3*(3),Multi-4,20,0.25,1/4
+G7_beauty_contest,G7-Q01,6,5,3*(1)+3*(2)+3*(3),Multi-4,120,0.14285714285714285,1/7
+G7_beauty_contest,G7-Q01,7,5,3*(1)+3*(2)+3*(3),Multi-4,20,0.0,0
+G7_beauty_contest,G7-Q01,8,5,3*(1)+3*(2)+3*(3),Multi-4,80,0.25,1/4
+G7_beauty_contest,G7-Q01,9,5,3*(1)+3*(2)+3*(3),Multi-4,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,3*(1)+3*(2)+3*(3),Multi-4,1000,0.0,0
+G7_beauty_contest,G7-Q01,1,0,5*(2)+3*(3)+1*(4),Multi-5,38,0.0,0
+G7_beauty_contest,G7-Q01,2,0,5*(2)+3*(3)+1*(4),Multi-5,36,0.0,0
+G7_beauty_contest,G7-Q01,3,0,5*(2)+3*(3)+1*(4),Multi-5,41,0.0,0
+G7_beauty_contest,G7-Q01,4,0,5*(2)+3*(3)+1*(4),Multi-5,21,0.0,0
+G7_beauty_contest,G7-Q01,5,0,5*(2)+3*(3)+1*(4),Multi-5,30,0.0,0
+G7_beauty_contest,G7-Q01,6,0,5*(2)+3*(3)+1*(4),Multi-5,35,0.0,0
+G7_beauty_contest,G7-Q01,7,0,5*(2)+3*(3)+1*(4),Multi-5,28,0.0,0
+G7_beauty_contest,G7-Q01,8,0,5*(2)+3*(3)+1*(4),Multi-5,28,0.0,0
+G7_beauty_contest,G7-Q01,9,0,5*(2)+3*(3)+1*(4),Multi-5,332,0.0,0
+G7_beauty_contest,G7-Q01,10,0,5*(2)+3*(3)+1*(4),Multi-5,129,0.0,0
+G7_beauty_contest,G7-Q01,1,1,5*(2)+3*(3)+1*(4),Multi-5,13,0.0,0
+G7_beauty_contest,G7-Q01,2,1,5*(2)+3*(3)+1*(4),Multi-5,38,0.0,0
+G7_beauty_contest,G7-Q01,3,1,5*(2)+3*(3)+1*(4),Multi-5,32,0.0,0
+G7_beauty_contest,G7-Q01,4,1,5*(2)+3*(3)+1*(4),Multi-5,63,0.0,0
+G7_beauty_contest,G7-Q01,5,1,5*(2)+3*(3)+1*(4),Multi-5,33,0.0,0
+G7_beauty_contest,G7-Q01,6,1,5*(2)+3*(3)+1*(4),Multi-5,98,0.0,0
+G7_beauty_contest,G7-Q01,7,1,5*(2)+3*(3)+1*(4),Multi-5,34,0.0,0
+G7_beauty_contest,G7-Q01,8,1,5*(2)+3*(3)+1*(4),Multi-5,62,0.0,0
+G7_beauty_contest,G7-Q01,9,1,5*(2)+3*(3)+1*(4),Multi-5,281,0.0,0
+G7_beauty_contest,G7-Q01,10,1,5*(2)+3*(3)+1*(4),Multi-5,600,0.0,0
+G7_beauty_contest,G7-Q01,1,2,5*(2)+3*(3)+1*(4),Multi-5,9,0.0,0
+G7_beauty_contest,G7-Q01,2,2,5*(2)+3*(3)+1*(4),Multi-5,48,0.0,0
+G7_beauty_contest,G7-Q01,3,2,5*(2)+3*(3)+1*(4),Multi-5,26,0.0,0
+G7_beauty_contest,G7-Q01,4,2,5*(2)+3*(3)+1*(4),Multi-5,79,0.0,0
+G7_beauty_contest,G7-Q01,5,2,5*(2)+3*(3)+1*(4),Multi-5,22,0.0,0
+G7_beauty_contest,G7-Q01,6,2,5*(2)+3*(3)+1*(4),Multi-5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,2,5*(2)+3*(3)+1*(4),Multi-5,27,0.0,0
+G7_beauty_contest,G7-Q01,8,2,5*(2)+3*(3)+1*(4),Multi-5,74,0.0,0
+G7_beauty_contest,G7-Q01,9,2,5*(2)+3*(3)+1*(4),Multi-5,211,0.0,0
+G7_beauty_contest,G7-Q01,10,2,5*(2)+3*(3)+1*(4),Multi-5,720,0.0,0
+G7_beauty_contest,G7-Q01,1,3,5*(2)+3*(3)+1*(4),Multi-5,6,0.0,0
+G7_beauty_contest,G7-Q01,2,3,5*(2)+3*(3)+1*(4),Multi-5,60,0.2,1/5
+G7_beauty_contest,G7-Q01,3,3,5*(2)+3*(3)+1*(4),Multi-5,21,0.0,0
+G7_beauty_contest,G7-Q01,4,3,5*(2)+3*(3)+1*(4),Multi-5,99,0.0,0
+G7_beauty_contest,G7-Q01,5,3,5*(2)+3*(3)+1*(4),Multi-5,20,0.2,1/5
+G7_beauty_contest,G7-Q01,6,3,5*(2)+3*(3)+1*(4),Multi-5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,3,5*(2)+3*(3)+1*(4),Multi-5,22,0.0,0
+G7_beauty_contest,G7-Q01,8,3,5*(2)+3*(3)+1*(4),Multi-5,80,0.2,1/5
+G7_beauty_contest,G7-Q01,9,3,5*(2)+3*(3)+1*(4),Multi-5,158,0.0,0
+G7_beauty_contest,G7-Q01,10,3,5*(2)+3*(3)+1*(4),Multi-5,864,0.0,0
+G7_beauty_contest,G7-Q01,1,4,5*(2)+3*(3)+1*(4),Multi-5,4,0.5,1/2
+G7_beauty_contest,G7-Q01,2,4,5*(2)+3*(3)+1*(4),Multi-5,60,0.2,1/5
+G7_beauty_contest,G7-Q01,3,4,5*(2)+3*(3)+1*(4),Multi-5,17,0.5,1/2
+G7_beauty_contest,G7-Q01,4,4,5*(2)+3*(3)+1*(4),Multi-5,100,0.5,1/2
+G7_beauty_contest,G7-Q01,5,4,5*(2)+3*(3)+1*(4),Multi-5,20,0.2,1/5
+G7_beauty_contest,G7-Q01,6,4,5*(2)+3*(3)+1*(4),Multi-5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,4,5*(2)+3*(3)+1*(4),Multi-5,20,0.5,1/2
+G7_beauty_contest,G7-Q01,8,4,5*(2)+3*(3)+1*(4),Multi-5,80,0.2,1/5
+G7_beauty_contest,G7-Q01,9,4,5*(2)+3*(3)+1*(4),Multi-5,119,0.5,1/2
+G7_beauty_contest,G7-Q01,10,4,5*(2)+3*(3)+1*(4),Multi-5,1000,0.5,1/2
+G7_beauty_contest,G7-Q01,1,5,5*(2)+3*(3)+1*(4),Multi-5,3,0.0,0
+G7_beauty_contest,G7-Q01,2,5,5*(2)+3*(3)+1*(4),Multi-5,60,0.2,1/5
+G7_beauty_contest,G7-Q01,3,5,5*(2)+3*(3)+1*(4),Multi-5,14,0.0,0
+G7_beauty_contest,G7-Q01,4,5,5*(2)+3*(3)+1*(4),Multi-5,100,0.5,1/2
+G7_beauty_contest,G7-Q01,5,5,5*(2)+3*(3)+1*(4),Multi-5,20,0.2,1/5
+G7_beauty_contest,G7-Q01,6,5,5*(2)+3*(3)+1*(4),Multi-5,120,0.1,1/10
+G7_beauty_contest,G7-Q01,7,5,5*(2)+3*(3)+1*(4),Multi-5,20,0.5,1/2
+G7_beauty_contest,G7-Q01,8,5,5*(2)+3*(3)+1*(4),Multi-5,80,0.2,1/5
+G7_beauty_contest,G7-Q01,9,5,5*(2)+3*(3)+1*(4),Multi-5,89,0.0,0
+G7_beauty_contest,G7-Q01,10,5,5*(2)+3*(3)+1*(4),Multi-5,1000,0.5,1/2

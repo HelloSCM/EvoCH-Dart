@@ -1,0 +1,1 @@
+G7: Ten-player beauty contest. You are Player 1 against nine other players in fixed seats. All ten players simultaneously choose an integer in [L,U]. The target is p times the average of all ten choices, including your own. The player closest to the target receives 1; tied closest players split 1 equally. Higher reward is better.

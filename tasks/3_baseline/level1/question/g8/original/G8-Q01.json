@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G8-Q01",
+  "task_id": "G8_threshold_public_goods",
+  "game_rules": "G8: Four-player threshold public-goods game. You are Player 1 against three other players in fixed seats. Each player simultaneously contributes an integer in [0,U]. If total contributions reach threshold T, everyone receives a public reward of 6; otherwise no public reward is paid. Each player always pays their own contribution at 1 per unit. Your net payoff is received public reward minus your contribution.",
+  "settings": [
+    {
+      "round": 1,
+      "player_visible_state": "U=2, T=3."
+    },
+    {
+      "round": 2,
+      "player_visible_state": "U=3, T=5."
+    },
+    {
+      "round": 3,
+      "player_visible_state": "U=2, T=4."
+    },
+    {
+      "round": 4,
+      "player_visible_state": "U=3, T=6."
+    },
+    {
+      "round": 5,
+      "player_visible_state": "U=4, T=7."
+    },
+    {
+      "round": 6,
+      "player_visible_state": "U=2, T=5."
+    },
+    {
+      "round": 7,
+      "player_visible_state": "U=3, T=7."
+    },
+    {
+      "round": 8,
+      "player_visible_state": "U=4, T=8."
+    },
+    {
+      "round": 9,
+      "player_visible_state": "U=3, T=8."
+    },
+    {
+      "round": 10,
+      "player_visible_state": "U=4, T=9."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "source_question_id": "G4-4F-Q04",
+  "task_id": "G4_colonel_blotto",
+  "game_rules": "G4: Two-player Colonel Blotto. Both players simultaneously allocate all N resources across M equally valued battlefields. An action is an ordered vector of M nonnegative integers summing to N. A battlefield is won by the larger allocation; a tie awards it to neither player. The player winning more battlefields receives +1, the other -1; an equal number of wins gives both 0.\nLevel 0: Allocate resources as evenly as possible, so the maximum and minimum allocations differ by at most 1; randomize uniformly among distinct ordered allocations.\nLevel k (1 <= k <= 5): Against the opponent's complete randomized Level (k-1) policy, enumerate all legal allocations, maximize expected payoff, and randomize uniformly among all tied best allocations.",
+  "settings": [
+    {
+      "round": 1,
+      "public_setting": "M=4, N=6."
+    },
+    {
+      "round": 2,
+      "public_setting": "M=4, N=6."
+    },
+    {
+      "round": 3,
+      "public_setting": "M=4, N=6."
+    },
+    {
+      "round": 4,
+      "public_setting": "M=4, N=6."
+    },
+    {
+      "round": 5,
+      "public_setting": "M=4, N=6."
+    },
+    {
+      "round": 6,
+      "public_setting": "M=4, N=7."
+    },
+    {
+      "round": 7,
+      "public_setting": "M=4, N=7."
+    },
+    {
+      "round": 8,
+      "public_setting": "M=4, N=7."
+    },
+    {
+      "round": 9,
+      "public_setting": "M=4, N=7."
+    },
+    {
+      "round": 10,
+      "public_setting": "M=4, N=7."
+    },
+    {
+      "round": 11,
+      "public_setting": "M=4, N=8."
+    },
+    {
+      "round": 12,
+      "public_setting": "M=4, N=8."
+    },
+    {
+      "round": 13,
+      "public_setting": "M=4, N=8."
+    },
+    {
+      "round": 14,
+      "public_setting": "M=4, N=8."
+    },
+    {
+      "round": 15,
+      "public_setting": "M=4, N=8."
+    }
+  ]
+}

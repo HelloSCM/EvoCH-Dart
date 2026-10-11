@@ -1,0 +1,71 @@
+{
+  "case_id": "G2-Q01-P2-A2-B3",
+  "task_id": "G2_gap_bonus_number_choice",
+  "source_question_id": "G2-Q01",
+  "source_player": "player_2",
+  "target_player": "player_1",
+  "source_level": 2,
+  "target_level": 3,
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 1: L=10, U=25, d=3, B=25.\nPlayer 2 at Level 2 sampled: 19.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [10,25].\n",
+      "final_regex": "(10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25)"
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 2: L=12, U=24, d=2, B=22.\nPlayer 2 at Level 2 sampled: 20.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [12,24].\n",
+      "final_regex": "(12|13|14|15|16|17|18|19|20|21|22|23|24)"
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 3: L=18, U=25, d=1, B=17.\nPlayer 2 at Level 2 sampled: 23.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [18,25].\n",
+      "final_regex": "(18|19|20|21|22|23|24|25)"
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 4: L=9, U=25, d=2, B=26.\nPlayer 2 at Level 2 sampled: 21.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [9,25].\n",
+      "final_regex": "(9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25)"
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 5: L=15, U=24, d=1, B=19.\nPlayer 2 at Level 2 sampled: 22.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [15,24].\n",
+      "final_regex": "(15|16|17|18|19|20|21|22|23|24)"
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 6: L=21, U=24, d=1, B=13.\nPlayer 2 at Level 2 sampled: 22.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [21,24].\n",
+      "final_regex": "(21|22|23|24)"
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 7: L=19, U=25, d=2, B=16.\nPlayer 2 at Level 2 sampled: 21.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [19,25].\n",
+      "final_regex": "(19|20|21|22|23|24|25)"
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 8: L=16, U=24, d=2, B=18.\nPlayer 2 at Level 2 sampled: 20.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [16,24].\n",
+      "final_regex": "(16|17|18|19|20|21|22|23|24)"
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 9: L=17, U=25, d=4, B=18.\nPlayer 2 at Level 2 sampled: 17.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [17,25].\n",
+      "final_regex": "(17|18|19|20|21|22|23|24|25)"
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. Both players simultaneously choose integers in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive B=U-L+10.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.\n\nGame setting, source round 10: L=19, U=24, d=5, B=15.\nPlayer 2 at Level 2 sampled: 24.\nCompute Player 1's Level 3 action for this same round.\nFinal format: one integer in [19,24].\n",
+      "final_regex": "(19|20|21|22|23|24)"
+    }
+  ]
+}

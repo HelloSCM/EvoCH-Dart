@@ -1,0 +1,241 @@
+{
+  "task_id": "G3_kuhn_poker",
+  "question_id": "G3-Q07",
+  "player_count": 2,
+  "sequential_actions": true,
+  "deck": [
+    "J",
+    "Q",
+    "K"
+  ],
+  "ante": 1,
+  "bet": 1,
+  "showdown_reveals_both_cards": true,
+  "fold_reveals_cards": false,
+  "generation": {
+    "base_seed": 20261023,
+    "question_seed": 20261030
+  },
+  "hands": [
+    {
+      "hand": 1,
+      "seat_balance_round": 1,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "K",
+        "player_2": "J"
+      },
+      "undealt_card": "Q"
+    },
+    {
+      "hand": 2,
+      "seat_balance_round": 1,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "K",
+        "player_2": "Q"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 3,
+      "seat_balance_round": 2,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "Q",
+        "player_2": "J"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 4,
+      "seat_balance_round": 2,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "K",
+        "player_2": "Q"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 5,
+      "seat_balance_round": 3,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "K",
+        "player_2": "Q"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 6,
+      "seat_balance_round": 3,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "J",
+        "player_2": "Q"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 7,
+      "seat_balance_round": 4,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "Q",
+        "player_2": "K"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 8,
+      "seat_balance_round": 4,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "J",
+        "player_2": "K"
+      },
+      "undealt_card": "Q"
+    },
+    {
+      "hand": 9,
+      "seat_balance_round": 5,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "J",
+        "player_2": "K"
+      },
+      "undealt_card": "Q"
+    },
+    {
+      "hand": 10,
+      "seat_balance_round": 5,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "J",
+        "player_2": "Q"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 11,
+      "seat_balance_round": 6,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "J",
+        "player_2": "Q"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 12,
+      "seat_balance_round": 6,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "K",
+        "player_2": "Q"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 13,
+      "seat_balance_round": 7,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "K",
+        "player_2": "Q"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 14,
+      "seat_balance_round": 7,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "Q",
+        "player_2": "J"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 15,
+      "seat_balance_round": 8,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "J",
+        "player_2": "Q"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 16,
+      "seat_balance_round": 8,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "Q",
+        "player_2": "K"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 17,
+      "seat_balance_round": 9,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "Q",
+        "player_2": "J"
+      },
+      "undealt_card": "K"
+    },
+    {
+      "hand": 18,
+      "seat_balance_round": 9,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "K",
+        "player_2": "J"
+      },
+      "undealt_card": "Q"
+    },
+    {
+      "hand": 19,
+      "seat_balance_round": 10,
+      "first_player": "player_1",
+      "second_player": "player_2",
+      "cards": {
+        "player_1": "Q",
+        "player_2": "K"
+      },
+      "undealt_card": "J"
+    },
+    {
+      "hand": 20,
+      "seat_balance_round": 10,
+      "first_player": "player_2",
+      "second_player": "player_1",
+      "cards": {
+        "player_1": "K",
+        "player_2": "J"
+      },
+      "undealt_card": "Q"
+    }
+  ]
+}

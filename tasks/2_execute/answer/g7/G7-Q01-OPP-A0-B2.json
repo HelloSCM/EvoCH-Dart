@@ -1,0 +1,221 @@
+{
+  "case_id": "G7-Q01-OPP-A0-B2",
+  "task_id": "G7_beauty_contest",
+  "source_question_id": "G7-Q01",
+  "source_player": "players_2_plus",
+  "target_player": "player_1",
+  "source_level": 0,
+  "target_level": 2,
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "source_action": [
+        25,
+        21,
+        1,
+        40,
+        8,
+        36,
+        37,
+        36,
+        0
+      ],
+      "accepted_actions": [
+        9
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 61,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "source_action": [
+        0,
+        33,
+        47,
+        31,
+        29,
+        10,
+        52,
+        8,
+        19
+      ],
+      "accepted_actions": [
+        48
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 61,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "source_action": [
+        23,
+        47,
+        30,
+        15,
+        49,
+        27,
+        64,
+        50,
+        76
+      ],
+      "accepted_actions": [
+        26
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "source_action": [
+        86,
+        70,
+        9,
+        52,
+        40,
+        51,
+        6,
+        46,
+        58
+      ],
+      "accepted_actions": [
+        79
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "source_action": [
+        56,
+        77,
+        25,
+        25,
+        28,
+        69,
+        54,
+        51,
+        77
+      ],
+      "accepted_actions": [
+        22
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "source_action": [
+        31,
+        87,
+        60,
+        88,
+        106,
+        86,
+        82,
+        38,
+        111
+      ],
+      "accepted_actions": [
+        120
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 101,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "source_action": [
+        38,
+        35,
+        48,
+        52,
+        30,
+        26,
+        32,
+        61,
+        38
+      ],
+      "accepted_actions": [
+        27
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 61,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "source_action": [
+        26,
+        26,
+        42,
+        43,
+        49,
+        53,
+        37,
+        71,
+        48
+      ],
+      "accepted_actions": [
+        74
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 61,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "source_action": [
+        733,
+        660,
+        65,
+        678,
+        64,
+        728,
+        79,
+        492,
+        596
+      ],
+      "accepted_actions": [
+        211
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 1001,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "source_action": [
+        119,
+        777,
+        748,
+        153,
+        138,
+        274,
+        44,
+        958,
+        130
+      ],
+      "accepted_actions": [
+        720
+      ],
+      "sampled_target_action": null,
+      "legal_action_count": 1001,
+      "accepted_action_count": 1
+    }
+  ]
+}

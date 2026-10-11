@@ -1,0 +1,11 @@
+{
+  "case_id": "G2-Q01-C01",
+  "task_id": "G2_gap_bonus_number_choice",
+  "source_question_id": "G2-Q01",
+  "gold_level": 4,
+  "accepted_levels": [
+    4
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

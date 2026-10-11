@@ -1,0 +1,47 @@
+{
+  "source_question_id": "G6-Q03",
+  "task_id": "G6_common_value_auction",
+  "game_rules": "G6: Two-player common-value auction. You are Player 1. Each round, a common true value V is uniform over the integers 20,...,90. Both players independently draw an error uniformly from -10,...,10 and see only their own private signal s=V+error before bidding. Both simultaneously bid an integer from 0 to 100. The higher bid wins the entire item and pays its bid; on a tie, each gets half the item and pays half their bid. Net payoff is value of the share minus payment. The current V and the opponent's signal are unknown before bidding.",
+  "settings": [
+    {
+      "round": 1,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=80."
+    },
+    {
+      "round": 2,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=37."
+    },
+    {
+      "round": 3,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=60."
+    },
+    {
+      "round": 4,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=67."
+    },
+    {
+      "round": 5,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=77."
+    },
+    {
+      "round": 6,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=56."
+    },
+    {
+      "round": 7,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=24."
+    },
+    {
+      "round": 8,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=47."
+    },
+    {
+      "round": 9,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=27."
+    },
+    {
+      "round": 10,
+      "player_visible_state": "The current true value V and the other player's signal are unknown before bidding. Your private signal s=42."
+    }
+  ]
+}

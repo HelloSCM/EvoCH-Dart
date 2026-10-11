@@ -1,0 +1,121 @@
+{
+  "case_id": "G1-Q02-P2-A0-B1",
+  "task_id": "G1_matrix_game",
+  "source_question_id": "G1-Q02",
+  "source_player": "player_2",
+  "target_player": "player_1",
+  "source_level": 0,
+  "target_level": 1,
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "source_action": "B3",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "source_action": "B2",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "source_action": "B2",
+      "accepted_actions": [
+        "A2"
+      ],
+      "sampled_target_action": "A2",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "source_action": "B2",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "source_action": "B3",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "source_action": "B2",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "source_action": "B2",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "source_action": "B1",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "source_action": "B2",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "source_action": "B3",
+      "accepted_actions": [
+        "A1"
+      ],
+      "sampled_target_action": "A1",
+      "legal_action_count": 2,
+      "accepted_action_count": 1
+    }
+  ]
+}

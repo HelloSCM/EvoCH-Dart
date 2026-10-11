@@ -1,0 +1,418 @@
+{
+  "task_id": "G1_matrix_game",
+  "question_id": "G1-Q01",
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "unavoidable_level_equivalences": {
+    "player_1": [
+      [
+        1,
+        5
+      ]
+    ],
+    "player_2": [
+      [
+        1,
+        5
+      ]
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": 5,
+            "A2": 13
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A2",
+          "1": "A1",
+          "2": "A1",
+          "3": "A1",
+          "4": "A1",
+          "5": "A1"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 3,
+            "B2": 14
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B2",
+          "1": "B2",
+          "2": "B2",
+          "3": "B2",
+          "4": "B2",
+          "5": "B2"
+        }
+      }
+    },
+    {
+      "round": 2,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": -5,
+            "A2": 5
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A2",
+          "1": "A2",
+          "2": "A1",
+          "3": "A1",
+          "4": "A2",
+          "5": "A2"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 1,
+            "B2": 6
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B2",
+          "1": "B1",
+          "2": "B1",
+          "3": "B2",
+          "4": "B2",
+          "5": "B1"
+        }
+      }
+    },
+    {
+      "round": 3,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": 7,
+            "A2": 13
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B1",
+        "actions": {
+          "0": "A2",
+          "1": "A2",
+          "2": "A2",
+          "3": "A2",
+          "4": "A2",
+          "5": "A2"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 15,
+            "B2": 6
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B1",
+          "1": "B1",
+          "2": "B1",
+          "3": "B1",
+          "4": "B1",
+          "5": "B1"
+        }
+      }
+    },
+    {
+      "round": 4,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": 1,
+            "A2": 12
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A2",
+          "1": "A2",
+          "2": "A2",
+          "3": "A2",
+          "4": "A2",
+          "5": "A2"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 6,
+            "B2": 14
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B2",
+          "1": "B2",
+          "2": "B2",
+          "3": "B2",
+          "4": "B2",
+          "5": "B2"
+        }
+      }
+    },
+    {
+      "round": 5,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": 8,
+            "A2": 1
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A1",
+          "1": "A2",
+          "2": "A2",
+          "3": "A1",
+          "4": "A1",
+          "5": "A2"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": -2,
+            "B2": 6
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A1",
+        "actions": {
+          "0": "B2",
+          "1": "B2",
+          "2": "B1",
+          "3": "B1",
+          "4": "B2",
+          "5": "B2"
+        }
+      }
+    },
+    {
+      "round": 6,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": 6,
+            "A2": -9
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A1",
+          "1": "A1",
+          "2": "A1",
+          "3": "A1",
+          "4": "A1",
+          "5": "A1"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 9,
+            "B2": 11
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A1",
+        "actions": {
+          "0": "B2",
+          "1": "B1",
+          "2": "B1",
+          "3": "B1",
+          "4": "B1",
+          "5": "B1"
+        }
+      }
+    },
+    {
+      "round": 7,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": -4,
+            "A2": -3
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A2",
+          "1": "A1",
+          "2": "A2",
+          "3": "A1",
+          "4": "A2",
+          "5": "A1"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 0,
+            "B2": 13
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B2",
+          "1": "B1",
+          "2": "B2",
+          "3": "B1",
+          "4": "B2",
+          "5": "B1"
+        }
+      }
+    },
+    {
+      "round": 8,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": -4,
+            "A2": 9
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A2",
+          "1": "A2",
+          "2": "A2",
+          "3": "A2",
+          "4": "A2",
+          "5": "A2"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": -6,
+            "B2": 16
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B2",
+          "1": "B2",
+          "2": "B2",
+          "3": "B2",
+          "4": "B2",
+          "5": "B2"
+        }
+      }
+    },
+    {
+      "round": 9,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": -2,
+            "A2": -3
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A1",
+          "1": "A1",
+          "2": "A1",
+          "3": "A1",
+          "4": "A1",
+          "5": "A1"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": 8,
+            "B2": 13
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A1",
+        "actions": {
+          "0": "B2",
+          "1": "B2",
+          "2": "B2",
+          "3": "B2",
+          "4": "B2",
+          "5": "B2"
+        }
+      }
+    },
+    {
+      "round": 10,
+      "player_1": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "A1": -9,
+            "A2": 17
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "B2",
+        "actions": {
+          "0": "A2",
+          "1": "A2",
+          "2": "A2",
+          "3": "A2",
+          "4": "A2",
+          "5": "A2"
+        }
+      },
+      "player_2": {
+        "level_0_average_payoffs": {
+          "numerators": {
+            "B1": -7,
+            "B2": 11
+          },
+          "denominator": 2
+        },
+        "level_1_assumed_opponent_action": "A2",
+        "actions": {
+          "0": "B2",
+          "1": "B2",
+          "2": "B2",
+          "3": "B2",
+          "4": "B2",
+          "5": "B2"
+        }
+      }
+    }
+  ]
+}

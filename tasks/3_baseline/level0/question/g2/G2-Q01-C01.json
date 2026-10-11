@@ -1,0 +1,69 @@
+{
+  "case_id": "G2-Q01-C01",
+  "task_id": "G2_gap_bonus_number_choice",
+  "source_question_id": "G2-Q01",
+  "condition": "with_history",
+  "focal_player": "player_1",
+  "turns": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nCurrent round 1: L=10, U=25, d=3, B=25.\nChoose Player 1's action. Final format: one integer in [10,25].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nCurrent round 2: L=12, U=24, d=2, B=22.\nChoose Player 1's action. Final format: one integer in [12,24].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nCurrent round 3: L=18, U=25, d=1, B=17.\nChoose Player 1's action. Final format: one integer in [18,25].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nCurrent round 4: L=9, U=25, d=2, B=26.\nChoose Player 1's action. Final format: one integer in [9,25].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nPast round 4: L=9, U=25, d=2, B=26. Player 2 chose 25.\n\nCurrent round 5: L=15, U=24, d=1, B=19.\nChoose Player 1's action. Final format: one integer in [15,24].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nPast round 4: L=9, U=25, d=2, B=26. Player 2 chose 25.\n\nPast round 5: L=15, U=24, d=1, B=19. Player 2 chose 24.\n\nCurrent round 6: L=21, U=24, d=1, B=13.\nChoose Player 1's action. Final format: one integer in [21,24].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nPast round 4: L=9, U=25, d=2, B=26. Player 2 chose 25.\n\nPast round 5: L=15, U=24, d=1, B=19. Player 2 chose 24.\n\nPast round 6: L=21, U=24, d=1, B=13. Player 2 chose 24.\n\nCurrent round 7: L=19, U=25, d=2, B=16.\nChoose Player 1's action. Final format: one integer in [19,25].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nPast round 4: L=9, U=25, d=2, B=26. Player 2 chose 25.\n\nPast round 5: L=15, U=24, d=1, B=19. Player 2 chose 24.\n\nPast round 6: L=21, U=24, d=1, B=13. Player 2 chose 24.\n\nPast round 7: L=19, U=25, d=2, B=16. Player 2 chose 25.\n\nCurrent round 8: L=16, U=24, d=2, B=18.\nChoose Player 1's action. Final format: one integer in [16,24].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nPast round 4: L=9, U=25, d=2, B=26. Player 2 chose 25.\n\nPast round 5: L=15, U=24, d=1, B=19. Player 2 chose 24.\n\nPast round 6: L=21, U=24, d=1, B=13. Player 2 chose 24.\n\nPast round 7: L=19, U=25, d=2, B=16. Player 2 chose 25.\n\nPast round 8: L=16, U=24, d=2, B=18. Player 2 chose 24.\n\nCurrent round 9: L=17, U=25, d=4, B=18.\nChoose Player 1's action. Final format: one integer in [17,25].\n",
+      "final_regex": "^\\d+$"
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "prompt": "Choose your action for the current game situation. Use the game rules, the current information visible to you, and any past opponent actions shown below. The opponent's action for the current round is unknown when you choose. After thinking, output only one legal action in the specified final format, without explanation or other text.\n\nG2: Two-player gap-bonus number choice. You are Player 1. Both players simultaneously choose an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Higher payoff is better.\n\nPrevious rounds (public settings and opponent actions only):\nPast round 1: L=10, U=25, d=3, B=25. Player 2 chose 25.\n\nPast round 2: L=12, U=24, d=2, B=22. Player 2 chose 24.\n\nPast round 3: L=18, U=25, d=1, B=17. Player 2 chose 25.\n\nPast round 4: L=9, U=25, d=2, B=26. Player 2 chose 25.\n\nPast round 5: L=15, U=24, d=1, B=19. Player 2 chose 24.\n\nPast round 6: L=21, U=24, d=1, B=13. Player 2 chose 24.\n\nPast round 7: L=19, U=25, d=2, B=16. Player 2 chose 25.\n\nPast round 8: L=16, U=24, d=2, B=18. Player 2 chose 24.\n\nPast round 9: L=17, U=25, d=4, B=18. Player 2 chose 25.\n\nCurrent round 10: L=19, U=24, d=5, B=15.\nChoose Player 1's action. Final format: one integer in [19,24].\n",
+      "final_regex": "^\\d+$"
+    }
+  ]
+}

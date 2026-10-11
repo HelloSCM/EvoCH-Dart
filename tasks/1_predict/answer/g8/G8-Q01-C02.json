@@ -1,0 +1,13 @@
+{
+  "case_id": "G8-Q01-C02",
+  "task_id": "G8_threshold_public_goods",
+  "source_question_id": "G8-Q01",
+  "gold_level": 5,
+  "accepted_levels": [
+    3,
+    4,
+    5
+  ],
+  "equivalence_basis": "identical complete conditional strategies on the selected ten observations",
+  "turn_count": 10
+}

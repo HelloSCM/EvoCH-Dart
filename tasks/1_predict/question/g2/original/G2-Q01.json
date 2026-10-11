@@ -1,0 +1,57 @@
+{
+  "source_question_id": "G2-Q01",
+  "task_id": "G2_gap_bonus_number_choice",
+  "game_rules": "G2: Two-player gap-bonus number choice. You observe Player 2 and predict that player's level. Each player simultaneously chooses an integer in the inclusive interval [L,U]. Your chosen number is your base payoff. If your number is exactly d less than the opponent's, you also receive bonus B=U-L+10. Each round's L, U, d, and B are shown; realized payoffs are not.\nLevel 0: Choose U.\nLevel k (1 <= k <= 5): If the opponent's Level (k-1) choice is x and x-d >= L, choose x-d; otherwise choose U.",
+  "rounds": [
+    {
+      "observation_round": 1,
+      "source_round": 1,
+      "player_visible_setting": "L=10, U=25, d=3, B=25."
+    },
+    {
+      "observation_round": 2,
+      "source_round": 2,
+      "player_visible_setting": "L=12, U=24, d=2, B=22."
+    },
+    {
+      "observation_round": 3,
+      "source_round": 3,
+      "player_visible_setting": "L=18, U=25, d=1, B=17."
+    },
+    {
+      "observation_round": 4,
+      "source_round": 4,
+      "player_visible_setting": "L=9, U=25, d=2, B=26."
+    },
+    {
+      "observation_round": 5,
+      "source_round": 5,
+      "player_visible_setting": "L=15, U=24, d=1, B=19."
+    },
+    {
+      "observation_round": 6,
+      "source_round": 6,
+      "player_visible_setting": "L=21, U=24, d=1, B=13."
+    },
+    {
+      "observation_round": 7,
+      "source_round": 7,
+      "player_visible_setting": "L=19, U=25, d=2, B=16."
+    },
+    {
+      "observation_round": 8,
+      "source_round": 8,
+      "player_visible_setting": "L=16, U=24, d=2, B=18."
+    },
+    {
+      "observation_round": 9,
+      "source_round": 9,
+      "player_visible_setting": "L=17, U=25, d=4, B=18."
+    },
+    {
+      "observation_round": 10,
+      "source_round": 10,
+      "player_visible_setting": "L=19, U=24, d=5, B=15."
+    }
+  ]
+}

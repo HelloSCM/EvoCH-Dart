@@ -1,0 +1,3 @@
+G1: Two-player matrix game. You observe Player 2 and predict that player's level. Both players see the complete payoff matrix for the round and act simultaneously. Each cell is (Player 1 payoff, Player 2 payoff); rows are Player 1's actions and columns are Player 2's actions. Higher payoff is better.
+Level 0: For each of your own actions, average your payoff over all possible opponent actions; choose the action with the highest average payoff.
+Level k (1 <= k <= 5): Assume the opponent chooses its Level (k-1) action and choose the action that maximizes your own payoff. The best action at every level is unique in each round.

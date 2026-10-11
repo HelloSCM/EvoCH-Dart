@@ -1,0 +1,131 @@
+{
+  "case_id": "G3-Q13-C03",
+  "task_id": "G3_kuhn_poker",
+  "source_question_id": "G3-Q13",
+  "condition": "independent",
+  "focal_player": "player_1",
+  "rules": "G3: Two-player Kuhn poker. You are Player 1. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative. The opponent's private card is unavailable before a showdown.",
+  "hands": [
+    {
+      "hand": 1,
+      "seat_balance_round": 1,
+      "own_role": "first",
+      "own_card": "J"
+    },
+    {
+      "hand": 2,
+      "seat_balance_round": 1,
+      "own_role": "second",
+      "own_card": "K"
+    },
+    {
+      "hand": 3,
+      "seat_balance_round": 2,
+      "own_role": "first",
+      "own_card": "J"
+    },
+    {
+      "hand": 4,
+      "seat_balance_round": 2,
+      "own_role": "second",
+      "own_card": "J"
+    },
+    {
+      "hand": 5,
+      "seat_balance_round": 3,
+      "own_role": "first",
+      "own_card": "J"
+    },
+    {
+      "hand": 6,
+      "seat_balance_round": 3,
+      "own_role": "second",
+      "own_card": "J"
+    },
+    {
+      "hand": 7,
+      "seat_balance_round": 4,
+      "own_role": "first",
+      "own_card": "K"
+    },
+    {
+      "hand": 8,
+      "seat_balance_round": 4,
+      "own_role": "second",
+      "own_card": "J"
+    },
+    {
+      "hand": 9,
+      "seat_balance_round": 5,
+      "own_role": "first",
+      "own_card": "Q"
+    },
+    {
+      "hand": 10,
+      "seat_balance_round": 5,
+      "own_role": "second",
+      "own_card": "K"
+    },
+    {
+      "hand": 11,
+      "seat_balance_round": 6,
+      "own_role": "first",
+      "own_card": "Q"
+    },
+    {
+      "hand": 12,
+      "seat_balance_round": 6,
+      "own_role": "second",
+      "own_card": "K"
+    },
+    {
+      "hand": 13,
+      "seat_balance_round": 7,
+      "own_role": "first",
+      "own_card": "J"
+    },
+    {
+      "hand": 14,
+      "seat_balance_round": 7,
+      "own_role": "second",
+      "own_card": "J"
+    },
+    {
+      "hand": 15,
+      "seat_balance_round": 8,
+      "own_role": "first",
+      "own_card": "K"
+    },
+    {
+      "hand": 16,
+      "seat_balance_round": 8,
+      "own_role": "second",
+      "own_card": "J"
+    },
+    {
+      "hand": 17,
+      "seat_balance_round": 9,
+      "own_role": "first",
+      "own_card": "K"
+    },
+    {
+      "hand": 18,
+      "seat_balance_round": 9,
+      "own_role": "second",
+      "own_card": "K"
+    },
+    {
+      "hand": 19,
+      "seat_balance_round": 10,
+      "own_role": "first",
+      "own_card": "J"
+    },
+    {
+      "hand": 20,
+      "seat_balance_round": 10,
+      "own_role": "second",
+      "own_card": "Q"
+    }
+  ],
+  "prompt_generation": "src/poker_runtime.py:next_prompt"
+}
