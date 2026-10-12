@@ -95,7 +95,33 @@ Each historical directory contains 63 cases: G1 10, G2 1, G3 20, G4 10,
 G5 10, G6 10, G7 1 and G8 1. Across the five levels there are 315 cases.
 The independent directory has 388 cases: 60, 6, 120, 60, 60, 60, 11 and 11
 for G1–G8 respectively. G4 uses all 15 original rounds per game; G3 uses all
-20 original hands per game. No model outputs or results have been generated.
+20 original hands per game.
+
+## Run a historical level
+
+From the repository root, select one opponent level with `--level 0` through
+`--level 4`. By default, the script runs Qwen3-4B, 8B, 14B, and 30B-A3B in
+sequence, using ten GPUs with one vLLM instance per GPU and no tensor parallelism:
+
+```bash
+conda run -n scm python tasks/3_baseline/run_level.py --level 2
+```
+
+To run one model or check the input files without loading a model:
+
+```bash
+conda run -n scm python tasks/3_baseline/run_level.py --level 2 --models qwen3-4b
+python tasks/3_baseline/run_level.py --level 2 --check-only
+```
+
+`--gpus 0,1,...` and `--max-num-seqs 24` can be changed. Each model receives an
+8,192-token thinking budget plus 128 tokens for its final action. G3 hands run
+sequentially so each prompt includes the preceding hands' visible history.
+The script reads `levelN/question/` and `levelN/answer/` and writes only to
+`levelN/output/`: case files in `output/g*/<model>/`, worker logs in
+`output/_logs/<model>/`, and model runtime reports in `output/_runs/`. A rerun
+skips complete case files and fills missing ones. It generates actions and
+trajectories; payoff scoring is a separate step.
 
 Regenerate question and answer files with:
 

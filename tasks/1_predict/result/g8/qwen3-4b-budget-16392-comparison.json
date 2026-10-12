@@ -1,0 +1,159 @@
+{
+  "task": "1_predict",
+  "game": "g8",
+  "model": "qwen3-4b",
+  "old_thinking_token_budget": 8196,
+  "new_thinking_token_budget": 16392,
+  "selected_turns": [
+    10
+  ],
+  "same_prompt_and_sampling_seed": true,
+  "original_outputs_preserved": true,
+  "replacement_rule": "Use all selected high-budget outputs, including those that change from correct to incorrect.",
+  "oracle_rule": "Choose an accepted-correct output when either attempt is accepted-correct; uses gold answers.",
+  "overall_selected": {
+    "selected": 6,
+    "old_correct_accepted": 0,
+    "new_correct_accepted": 4,
+    "oracle_correct_accepted": 4,
+    "wrong_to_right": 4,
+    "right_to_wrong": 0,
+    "old_truncated": 6,
+    "new_truncated": 0,
+    "old_invalid_final": 0,
+    "new_invalid_final": 0
+  },
+  "by_round": [
+    {
+      "turn": 10,
+      "selected": 6,
+      "old_correct_accepted": 0,
+      "new_correct_accepted": 4,
+      "oracle_correct_accepted": 4,
+      "wrong_to_right": 4,
+      "right_to_wrong": 0,
+      "old_truncated": 6,
+      "new_truncated": 0,
+      "old_invalid_final": 0,
+      "new_invalid_final": 0,
+      "replacement_round_correct": 4,
+      "oracle_round_correct": 4
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "G8-Q01-C01",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_accepted": false,
+      "new_correct_accepted": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9233
+    },
+    {
+      "case_id": "G8-Q01-C02",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        3,
+        4,
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 3,
+      "old_correct_accepted": false,
+      "new_correct_accepted": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10705
+    },
+    {
+      "case_id": "G8-Q01-C03",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_accepted": false,
+      "new_correct_accepted": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10981
+    },
+    {
+      "case_id": "G8-Q01-C04",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3,
+        4,
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_accepted": false,
+      "new_correct_accepted": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12997
+    },
+    {
+      "case_id": "G8-Q01-C05",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_accepted": false,
+      "new_correct_accepted": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 13655
+    },
+    {
+      "case_id": "G8-Q01-C06",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        3,
+        4,
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_accepted": false,
+      "new_correct_accepted": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9477
+    }
+  ]
+}

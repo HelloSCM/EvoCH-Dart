@@ -1,0 +1,45 @@
+{
+  "model": "qwen3-4b",
+  "selected": {
+    "selected": 6,
+    "old_correct_accepted": 0,
+    "new_correct_accepted": 4,
+    "oracle_correct_accepted": 4,
+    "wrong_to_right": 4,
+    "right_to_wrong": 0,
+    "old_truncated": 6,
+    "new_truncated": 0,
+    "old_invalid_final": 0,
+    "new_invalid_final": 0
+  },
+  "replacement": {
+    "predictions": 60,
+    "valid_final": 58,
+    "truncated": 38,
+    "possible_conclusion_conflicts": 8,
+    "correct_accepted": 20,
+    "accuracy_accepted": 0.333333,
+    "correct_exact": 15,
+    "accuracy_exact": 0.25,
+    "nontruncated_predictions": 22,
+    "nontruncated_correct_accepted": 11,
+    "nontruncated_accuracy_accepted": 0.5,
+    "nontruncated_correct_exact": 9,
+    "nontruncated_accuracy_exact": 0.409091
+  },
+  "oracle": {
+    "predictions": 60,
+    "valid_final": 58,
+    "truncated": 40,
+    "possible_conclusion_conflicts": 9,
+    "correct_accepted": 20,
+    "accuracy_accepted": 0.333333,
+    "correct_exact": 15,
+    "accuracy_exact": 0.25,
+    "nontruncated_predictions": 20,
+    "nontruncated_correct_accepted": 11,
+    "nontruncated_accuracy_accepted": 0.55,
+    "nontruncated_correct_exact": 9,
+    "nontruncated_accuracy_exact": 0.45
+  }
+}

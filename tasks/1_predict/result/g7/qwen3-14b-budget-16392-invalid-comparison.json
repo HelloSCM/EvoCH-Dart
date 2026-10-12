@@ -1,0 +1,67 @@
+{
+  "task": "1_predict",
+  "game": "g7",
+  "model": "qwen3-14b",
+  "comparison": "8196 vs 16392 thinking tokens on the two invalid G7 first-pass answers",
+  "primary_metric": "strict accuracy against gold_level",
+  "same_prompt_and_sampling_seed": true,
+  "original_outputs_preserved": true,
+  "selected": 2,
+  "old_correct": 0,
+  "new_correct": 2,
+  "old_accepted": 0,
+  "new_accepted": 2,
+  "net_correct_change": 2,
+  "wrong_to_right": 2,
+  "right_to_wrong": 0,
+  "new_truncated": 0,
+  "new_invalid_final": 0,
+  "projected_all_60_exact_correct": 60,
+  "projected_all_60_exact_accuracy": 1.0,
+  "by_round": [
+    {
+      "turn": 6,
+      "selected": 1,
+      "old_correct": 0,
+      "new_correct": 1,
+      "new_truncated": 0,
+      "projected_round_exact_correct": 6,
+      "projected_round_exact_accuracy": 1.0
+    },
+    {
+      "turn": 10,
+      "selected": 1,
+      "old_correct": 0,
+      "new_correct": 1,
+      "new_truncated": 0,
+      "projected_round_exact_correct": 6,
+      "projected_round_exact_accuracy": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "G7-Q01-C01",
+      "turn": 6,
+      "old_prediction": null,
+      "new_prediction": 3,
+      "old_correct": false,
+      "new_correct": true,
+      "old_accepted": false,
+      "new_accepted": true,
+      "new_truncated": false,
+      "new_reasoning_tokens": 9117
+    },
+    {
+      "case_id": "G7-Q01-C01",
+      "turn": 10,
+      "old_prediction": null,
+      "new_prediction": 3,
+      "old_correct": false,
+      "new_correct": true,
+      "old_accepted": false,
+      "new_accepted": true,
+      "new_truncated": false,
+      "new_reasoning_tokens": 11009
+    }
+  ]
+}

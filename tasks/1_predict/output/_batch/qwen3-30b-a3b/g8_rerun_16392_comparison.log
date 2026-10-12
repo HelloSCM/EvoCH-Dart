@@ -1,0 +1,45 @@
+{
+  "model": "qwen3-30b-a3b",
+  "selected": {
+    "selected": 36,
+    "old_correct_accepted": 9,
+    "new_correct_accepted": 16,
+    "oracle_correct_accepted": 17,
+    "wrong_to_right": 8,
+    "right_to_wrong": 1,
+    "old_truncated": 21,
+    "new_truncated": 0,
+    "old_invalid_final": 12,
+    "new_invalid_final": 0
+  },
+  "replacement": {
+    "predictions": 60,
+    "valid_final": 58,
+    "truncated": 8,
+    "possible_conclusion_conflicts": 1,
+    "correct_accepted": 25,
+    "accuracy_accepted": 0.416667,
+    "correct_exact": 23,
+    "accuracy_exact": 0.383333,
+    "nontruncated_predictions": 52,
+    "nontruncated_correct_accepted": 22,
+    "nontruncated_accuracy_accepted": 0.423077,
+    "nontruncated_correct_exact": 21,
+    "nontruncated_accuracy_exact": 0.403846
+  },
+  "oracle": {
+    "predictions": 60,
+    "valid_final": 52,
+    "truncated": 21,
+    "possible_conclusion_conflicts": 1,
+    "correct_accepted": 26,
+    "accuracy_accepted": 0.433333,
+    "correct_exact": 24,
+    "accuracy_exact": 0.4,
+    "nontruncated_predictions": 39,
+    "nontruncated_correct_accepted": 19,
+    "nontruncated_accuracy_accepted": 0.487179,
+    "nontruncated_correct_exact": 18,
+    "nontruncated_accuracy_exact": 0.461538
+  }
+}

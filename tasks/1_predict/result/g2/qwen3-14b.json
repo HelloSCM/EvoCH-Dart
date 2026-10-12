@@ -1,0 +1,1206 @@
+{
+  "task": "1_predict",
+  "game": "g2",
+  "model": "qwen3-14b",
+  "scoring": {
+    "primary": "accuracy_accepted",
+    "accuracy_accepted": "prediction is in the case's accepted_levels",
+    "accuracy_exact": "prediction equals the case's gold_level",
+    "rounds": "Each turn is an independent prediction using observations through that turn."
+  },
+  "coverage": {
+    "expected_cases": 6,
+    "completed_cases": 6,
+    "expected_predictions": 60,
+    "completed_predictions": 60,
+    "source_questions": 1
+  },
+  "overall": {
+    "predictions": 60,
+    "correct_accepted": 60,
+    "accuracy_accepted": 1.0,
+    "correct_exact": 60,
+    "accuracy_exact": 1.0
+  },
+  "rounds": [
+    {
+      "turn": 1,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 2,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 3,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 4,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 5,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 6,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 7,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 8,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 9,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    },
+    {
+      "turn": 10,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0
+    }
+  ],
+  "by_gold_level": [
+    {
+      "gold_level": 0,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 1,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 2,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 3,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 4,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        }
+      ]
+    },
+    {
+      "gold_level": 5,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rounds": [
+        {
+          "turn": 1,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 2,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 3,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 4,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 5,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 6,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 7,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 8,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 9,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        },
+        {
+          "turn": 10,
+          "completed_cases": 1,
+          "predictions": 1,
+          "correct_accepted": 1,
+          "accuracy_accepted": 1.0,
+          "correct_exact": 1,
+          "accuracy_exact": 1.0
+        }
+      ]
+    }
+  ],
+  "by_source_question": [
+    {
+      "source_question_id": "G2-Q01",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 60,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 60,
+      "accuracy_exact": 1.0
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "G2-Q01-C01",
+      "source_question_id": "G2-Q01",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 4,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G2-Q01-C02",
+      "source_question_id": "G2-Q01",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 0,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G2-Q01-C03",
+      "source_question_id": "G2-Q01",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 2,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G2-Q01-C04",
+      "source_question_id": "G2-Q01",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 5,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G2-Q01-C05",
+      "source_question_id": "G2-Q01",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 1,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G2-Q01-C06",
+      "source_question_id": "G2-Q01",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "completed_turns": 10,
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "prediction": 3,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    }
+  ]
+}

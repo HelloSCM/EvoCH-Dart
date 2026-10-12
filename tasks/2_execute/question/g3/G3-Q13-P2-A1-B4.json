@@ -3,34 +3,12 @@
   "task_id": "G3_kuhn_poker",
   "source_question_id": "G3-Q13",
   "source_player": "player_2",
-  "target_player": "varies_by_turn",
+  "target_player": "player_1",
   "source_level": 1,
   "target_level": 4,
   "turns": [
     {
       "turn": 1,
-      "source_hand": 1,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 1; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 2,
-      "source_hand": 1,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 1; same node replacement. Suppose the public history at this decision point is ['check']. A Level 1 player with private card Q sampled check, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from check, bet.\n",
-      "final_regex": "(check|bet)"
-    },
-    {
-      "turn": 3,
       "source_hand": 2,
       "source_player": "player_2",
       "source_node": "start",
@@ -41,40 +19,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 4,
-      "source_hand": 2,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 2; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card J sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 5,
-      "source_hand": 3,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 3; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 6,
-      "source_hand": 3,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 3; same node replacement. Suppose the public history at this decision point is ['check']. A Level 1 player with private card Q sampled check, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from check, bet.\n",
-      "final_regex": "(check|bet)"
-    },
-    {
-      "turn": 7,
+      "turn": 2,
       "source_hand": 4,
       "source_player": "player_2",
       "source_node": "start",
@@ -85,29 +30,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 8,
-      "source_hand": 4,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 4; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 9,
-      "source_hand": 5,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 5; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card K sampled call, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 10,
+      "turn": 3,
       "source_hand": 5,
       "source_player": "player_2",
       "source_node": "check",
@@ -118,7 +41,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 11,
+      "turn": 4,
       "source_hand": 6,
       "source_player": "player_2",
       "source_node": "start",
@@ -129,40 +52,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 12,
-      "source_hand": 6,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 6; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card K sampled call, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 13,
-      "source_hand": 7,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 7; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 14,
-      "source_hand": 7,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 7; same node replacement. Suppose the public history at this decision point is ['check']. A Level 1 player with private card Q sampled check, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from check, bet.\n",
-      "final_regex": "(check|bet)"
-    },
-    {
-      "turn": 15,
+      "turn": 5,
       "source_hand": 8,
       "source_player": "player_2",
       "source_node": "start",
@@ -173,29 +63,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 16,
-      "source_hand": 8,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 8; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 17,
-      "source_hand": 9,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 9; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card K sampled call, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 18,
+      "turn": 6,
       "source_hand": 9,
       "source_player": "player_2",
       "source_node": "check",
@@ -206,7 +74,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 19,
+      "turn": 7,
       "source_hand": 10,
       "source_player": "player_2",
       "source_node": "start",
@@ -217,29 +85,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 20,
-      "source_hand": 10,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 10; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 21,
-      "source_hand": 11,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 11; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card J sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 22,
+      "turn": 8,
       "source_hand": 11,
       "source_player": "player_2",
       "source_node": "check",
@@ -250,7 +96,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 23,
+      "turn": 9,
       "source_hand": 12,
       "source_player": "player_2",
       "source_node": "start",
@@ -261,29 +107,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 24,
-      "source_hand": 12,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 12; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card J sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 25,
-      "source_hand": 13,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 13; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card K sampled call, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 26,
+      "turn": 10,
       "source_hand": 13,
       "source_player": "player_2",
       "source_node": "check",
@@ -294,7 +118,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 27,
+      "turn": 11,
       "source_hand": 14,
       "source_player": "player_2",
       "source_node": "start",
@@ -305,29 +129,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 28,
-      "source_hand": 14,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 14; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 29,
-      "source_hand": 15,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 15; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card J sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 30,
+      "turn": 12,
       "source_hand": 15,
       "source_player": "player_2",
       "source_node": "check",
@@ -338,7 +140,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 31,
+      "turn": 13,
       "source_hand": 16,
       "source_player": "player_2",
       "source_node": "start",
@@ -349,40 +151,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 32,
-      "source_hand": 16,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 16; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card K sampled call, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 33,
-      "source_hand": 17,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 17; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 34,
-      "source_hand": 17,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 17; same node replacement. Suppose the public history at this decision point is ['check']. A Level 1 player with private card Q sampled check, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from check, bet.\n",
-      "final_regex": "(check|bet)"
-    },
-    {
-      "turn": 35,
+      "turn": 14,
       "source_hand": 18,
       "source_player": "player_2",
       "source_node": "start",
@@ -393,29 +162,7 @@
       "final_regex": "(check|bet)"
     },
     {
-      "turn": 36,
-      "source_hand": 18,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 18; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card J sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 37,
-      "source_hand": 19,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 19; same node replacement. Suppose the public history at this decision point is ['bet']. A Level 1 player with private card Q sampled fold, ending the hand. If a Level 4 player held that same card and acted second at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
-    },
-    {
-      "turn": 38,
+      "turn": 15,
       "source_hand": 19,
       "source_player": "player_2",
       "source_node": "check",
@@ -426,7 +173,7 @@
       "final_regex": "(fold|call)"
     },
     {
-      "turn": 39,
+      "turn": 16,
       "source_hand": 20,
       "source_player": "player_2",
       "source_node": "start",
@@ -435,17 +182,6 @@
       "target_node": "check",
       "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 20; immediate response. Suppose the public history before the opponent's move is []. The Level 1 opponent's sampled conditional action here is check. You act second in this hand; it is your turn. Your private card is Q. Current public history: ['check'].\nCompute one Level 4 action at this decision point. Final format: one action word from check, bet.\n",
       "final_regex": "(check|bet)"
-    },
-    {
-      "turn": 40,
-      "source_hand": 20,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "prompt": "Compute one action permitted by the specified Level b policy in this game setting. A sampled Level a action is shown, with 0 <= a < b <= 5. Follow the full Level 0 rule and the recursive level rules; a single sampled action does not replace a complete randomized or conditional strategy. If Level b permits several actions, any one of them is correct. This is an independent strategy-execution question. After thinking, give only one Level b action in the stated final format, without explanation or other text.\n\nG3: Two-player Kuhn poker. The deck has one J, one Q, and one K, ranked K > Q > J. Each player sees only their own card. Both ante 1. The first actor may check or bet. After a bet, the second actor may fold or call. After a check, the second actor may check or bet; if the second actor bets, the first may fold or call. A bet costs 1; no raises are allowed. Two checks or a call lead to a showdown. A fold ends the hand. A winner's net payoff is +1 after two checks or a fold and +2 after a called bet; the loser's payoff is the negative.\nLevel 0: With K, bet when no one has bet and call when facing a bet. With J, check or fold respectively. With Q, choose either legal action independently with probability 1/2.\nLevel k (1 <= k <= 5): Best respond to the opponent's complete conditional Level (k-1) policy using only your card, seat, and public actions. Update beliefs about the opponent's card from public actions and include continuation play in expected payoff. Randomize uniformly among tied best actions. If the public history is unreachable under the preceding level's policy, randomize uniformly between both legal actions.\nThe opponent's private card is never given to the acting player.\n\nHand 20; same node replacement. Suppose the public history at this decision point is ['check', 'bet']. A Level 1 player with private card J sampled fold, ending the hand. If a Level 4 player held that same card and acted first at this same decision point, what would that player do?\nCompute one Level 4 action at this decision point. Final format: one action word from fold, call.\n",
-      "final_regex": "(fold|call)"
     }
   ]
 }

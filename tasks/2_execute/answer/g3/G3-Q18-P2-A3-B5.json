@@ -3,44 +3,12 @@
   "task_id": "G3_kuhn_poker",
   "source_question_id": "G3-Q18",
   "source_player": "player_2",
-  "target_player": "varies_by_turn",
+  "target_player": "player_1",
   "source_level": 3,
   "target_level": 5,
   "turns": [
     {
       "turn": 1,
-      "source_hand": 1,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "fold",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 2,
-      "source_hand": 1,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "source_action": "check",
-      "target_player": "player_2",
-      "target_node": "check",
-      "accepted_actions": [
-        "bet"
-      ],
-      "sampled_target_action": "bet",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 3,
       "source_hand": 2,
       "source_player": "player_2",
       "source_node": "start",
@@ -56,40 +24,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 4,
-      "source_hand": 2,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "fold",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 5,
-      "source_hand": 3,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 6,
+      "turn": 2,
       "source_hand": 3,
       "source_player": "player_2",
       "source_node": "check",
@@ -105,7 +40,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 7,
+      "turn": 3,
       "source_hand": 4,
       "source_player": "player_2",
       "source_node": "start",
@@ -122,40 +57,7 @@
       "accepted_action_count": 2
     },
     {
-      "turn": 8,
-      "source_hand": 4,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 9,
-      "source_hand": 5,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 10,
+      "turn": 4,
       "source_hand": 5,
       "source_player": "player_2",
       "source_node": "check",
@@ -171,7 +73,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 11,
+      "turn": 5,
       "source_hand": 6,
       "source_player": "player_2",
       "source_node": "start",
@@ -187,56 +89,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 12,
-      "source_hand": 6,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "call",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 13,
-      "source_hand": 7,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 14,
-      "source_hand": 7,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "source_action": "check",
-      "target_player": "player_2",
-      "target_node": "check",
-      "accepted_actions": [
-        "bet"
-      ],
-      "sampled_target_action": "bet",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 15,
+      "turn": 6,
       "source_hand": 8,
       "source_player": "player_2",
       "source_node": "start",
@@ -253,56 +106,7 @@
       "accepted_action_count": 2
     },
     {
-      "turn": 16,
-      "source_hand": 8,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 17,
-      "source_hand": 9,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "fold",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 18,
-      "source_hand": 9,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "source_action": "check",
-      "target_player": "player_2",
-      "target_node": "check",
-      "accepted_actions": [
-        "bet"
-      ],
-      "sampled_target_action": "bet",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 19,
+      "turn": 7,
       "source_hand": 10,
       "source_player": "player_2",
       "source_node": "start",
@@ -318,40 +122,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 20,
-      "source_hand": 10,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 21,
-      "source_hand": 11,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "call",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 22,
+      "turn": 8,
       "source_hand": 11,
       "source_player": "player_2",
       "source_node": "check",
@@ -367,7 +138,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 23,
+      "turn": 9,
       "source_hand": 12,
       "source_player": "player_2",
       "source_node": "start",
@@ -383,55 +154,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 24,
-      "source_hand": 12,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "fold",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 25,
-      "source_hand": 13,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 26,
-      "source_hand": 13,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "source_action": "check",
-      "target_player": "player_2",
-      "target_node": "check",
-      "accepted_actions": [
-        "bet"
-      ],
-      "sampled_target_action": "bet",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 27,
+      "turn": 10,
       "source_hand": 14,
       "source_player": "player_2",
       "source_node": "start",
@@ -447,55 +170,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 28,
-      "source_hand": 14,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "fold",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 29,
-      "source_hand": 15,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 30,
-      "source_hand": 15,
-      "source_player": "player_2",
-      "source_node": "check",
-      "mode": "same_node_replacement",
-      "source_action": "check",
-      "target_player": "player_2",
-      "target_node": "check",
-      "accepted_actions": [
-        "bet"
-      ],
-      "sampled_target_action": "bet",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 31,
+      "turn": 11,
       "source_hand": 16,
       "source_player": "player_2",
       "source_node": "start",
@@ -511,41 +186,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 32,
-      "source_hand": 16,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "call",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 33,
-      "source_hand": 17,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "fold",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 34,
+      "turn": 12,
       "source_hand": 17,
       "source_player": "player_2",
       "source_node": "check",
@@ -561,7 +202,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 35,
+      "turn": 13,
       "source_hand": 18,
       "source_player": "player_2",
       "source_node": "start",
@@ -577,41 +218,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 36,
-      "source_hand": 18,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "call",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 37,
-      "source_hand": 19,
-      "source_player": "player_2",
-      "source_node": "bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "bet",
-      "accepted_actions": [
-        "fold",
-        "call"
-      ],
-      "sampled_target_action": "call",
-      "legal_action_count": 2,
-      "accepted_action_count": 2
-    },
-    {
-      "turn": 38,
+      "turn": 14,
       "source_hand": 19,
       "source_player": "player_2",
       "source_node": "check",
@@ -627,7 +234,7 @@
       "accepted_action_count": 1
     },
     {
-      "turn": 39,
+      "turn": 15,
       "source_hand": 20,
       "source_player": "player_2",
       "source_node": "start",
@@ -639,22 +246,6 @@
         "bet"
       ],
       "sampled_target_action": "bet",
-      "legal_action_count": 2,
-      "accepted_action_count": 1
-    },
-    {
-      "turn": 40,
-      "source_hand": 20,
-      "source_player": "player_2",
-      "source_node": "check_bet",
-      "mode": "same_node_replacement",
-      "source_action": "call",
-      "target_player": "player_2",
-      "target_node": "check_bet",
-      "accepted_actions": [
-        "fold"
-      ],
-      "sampled_target_action": "fold",
       "legal_action_count": 2,
       "accepted_action_count": 1
     }

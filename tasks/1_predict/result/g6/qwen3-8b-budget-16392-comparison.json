@@ -1,0 +1,3317 @@
+{
+  "task": "1_predict",
+  "game": "g6",
+  "model": "qwen3-8b",
+  "old_thinking_token_budget": 8196,
+  "new_thinking_token_budget": 16392,
+  "selected_turns": [
+    8,
+    9,
+    10
+  ],
+  "same_prompt_and_sampling_seed": true,
+  "original_outputs_preserved": true,
+  "replacement_rule": "Use all selected high-budget outputs, including those that change from correct to incorrect.",
+  "oracle_rule": "Choose an exact-correct output when either attempt is exact-correct; uses gold answers.",
+  "overall_selected": {
+    "selected": 180,
+    "old_correct_exact": 35,
+    "new_correct_exact": 64,
+    "oracle_correct_exact": 83,
+    "wrong_to_right": 48,
+    "right_to_wrong": 19,
+    "old_truncated": 134,
+    "new_truncated": 0,
+    "old_invalid_final": 18,
+    "new_invalid_final": 0
+  },
+  "by_round": [
+    {
+      "turn": 8,
+      "selected": 60,
+      "old_correct_exact": 11,
+      "new_correct_exact": 19,
+      "oracle_correct_exact": 27,
+      "wrong_to_right": 16,
+      "right_to_wrong": 8,
+      "old_truncated": 46,
+      "new_truncated": 0,
+      "old_invalid_final": 7,
+      "new_invalid_final": 0,
+      "replacement_round_correct": 19,
+      "oracle_round_correct": 27
+    },
+    {
+      "turn": 9,
+      "selected": 60,
+      "old_correct_exact": 11,
+      "new_correct_exact": 20,
+      "oracle_correct_exact": 25,
+      "wrong_to_right": 14,
+      "right_to_wrong": 5,
+      "old_truncated": 44,
+      "new_truncated": 0,
+      "old_invalid_final": 7,
+      "new_invalid_final": 0,
+      "replacement_round_correct": 20,
+      "oracle_round_correct": 25
+    },
+    {
+      "turn": 10,
+      "selected": 60,
+      "old_correct_exact": 13,
+      "new_correct_exact": 25,
+      "oracle_correct_exact": 31,
+      "wrong_to_right": 18,
+      "right_to_wrong": 6,
+      "old_truncated": 44,
+      "new_truncated": 0,
+      "old_invalid_final": 4,
+      "new_invalid_final": 0,
+      "replacement_round_correct": 25,
+      "oracle_round_correct": 31
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "G6-Q01-C01",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 3,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9797
+    },
+    {
+      "case_id": "G6-Q01-C01",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6596
+    },
+    {
+      "case_id": "G6-Q01-C01",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7760
+    },
+    {
+      "case_id": "G6-Q01-C02",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7506
+    },
+    {
+      "case_id": "G6-Q01-C02",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11816
+    },
+    {
+      "case_id": "G6-Q01-C02",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9483
+    },
+    {
+      "case_id": "G6-Q01-C03",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10474
+    },
+    {
+      "case_id": "G6-Q01-C03",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9437
+    },
+    {
+      "case_id": "G6-Q01-C03",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9435
+    },
+    {
+      "case_id": "G6-Q01-C04",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12911
+    },
+    {
+      "case_id": "G6-Q01-C04",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9173
+    },
+    {
+      "case_id": "G6-Q01-C04",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8702
+    },
+    {
+      "case_id": "G6-Q01-C05",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 3,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9884
+    },
+    {
+      "case_id": "G6-Q01-C05",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8574
+    },
+    {
+      "case_id": "G6-Q01-C05",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9853
+    },
+    {
+      "case_id": "G6-Q01-C06",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9978
+    },
+    {
+      "case_id": "G6-Q01-C06",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8195
+    },
+    {
+      "case_id": "G6-Q01-C06",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10749
+    },
+    {
+      "case_id": "G6-Q02-C01",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": null,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9546
+    },
+    {
+      "case_id": "G6-Q02-C01",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7827
+    },
+    {
+      "case_id": "G6-Q02-C01",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10590
+    },
+    {
+      "case_id": "G6-Q02-C02",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7540
+    },
+    {
+      "case_id": "G6-Q02-C02",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8911
+    },
+    {
+      "case_id": "G6-Q02-C02",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9094
+    },
+    {
+      "case_id": "G6-Q02-C03",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7503
+    },
+    {
+      "case_id": "G6-Q02-C03",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7626
+    },
+    {
+      "case_id": "G6-Q02-C03",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9464
+    },
+    {
+      "case_id": "G6-Q02-C04",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9084
+    },
+    {
+      "case_id": "G6-Q02-C04",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11167
+    },
+    {
+      "case_id": "G6-Q02-C04",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10102
+    },
+    {
+      "case_id": "G6-Q02-C05",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": null,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12048
+    },
+    {
+      "case_id": "G6-Q02-C05",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 3,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10048
+    },
+    {
+      "case_id": "G6-Q02-C05",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8392
+    },
+    {
+      "case_id": "G6-Q02-C06",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 3,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11148
+    },
+    {
+      "case_id": "G6-Q02-C06",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7854
+    },
+    {
+      "case_id": "G6-Q02-C06",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8996
+    },
+    {
+      "case_id": "G6-Q03-C01",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8799
+    },
+    {
+      "case_id": "G6-Q03-C01",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9252
+    },
+    {
+      "case_id": "G6-Q03-C01",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10029
+    },
+    {
+      "case_id": "G6-Q03-C02",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9997
+    },
+    {
+      "case_id": "G6-Q03-C02",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9678
+    },
+    {
+      "case_id": "G6-Q03-C02",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9021
+    },
+    {
+      "case_id": "G6-Q03-C03",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 3,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10379
+    },
+    {
+      "case_id": "G6-Q03-C03",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6515
+    },
+    {
+      "case_id": "G6-Q03-C03",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7787
+    },
+    {
+      "case_id": "G6-Q03-C04",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7768
+    },
+    {
+      "case_id": "G6-Q03-C04",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8068
+    },
+    {
+      "case_id": "G6-Q03-C04",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 13420
+    },
+    {
+      "case_id": "G6-Q03-C05",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7280
+    },
+    {
+      "case_id": "G6-Q03-C05",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6931
+    },
+    {
+      "case_id": "G6-Q03-C05",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9751
+    },
+    {
+      "case_id": "G6-Q03-C06",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9070
+    },
+    {
+      "case_id": "G6-Q03-C06",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10124
+    },
+    {
+      "case_id": "G6-Q03-C06",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8114
+    },
+    {
+      "case_id": "G6-Q04-C01",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10374
+    },
+    {
+      "case_id": "G6-Q04-C01",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 3,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8586
+    },
+    {
+      "case_id": "G6-Q04-C01",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9617
+    },
+    {
+      "case_id": "G6-Q04-C02",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7805
+    },
+    {
+      "case_id": "G6-Q04-C02",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6950
+    },
+    {
+      "case_id": "G6-Q04-C02",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10801
+    },
+    {
+      "case_id": "G6-Q04-C03",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8651
+    },
+    {
+      "case_id": "G6-Q04-C03",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": null,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7129
+    },
+    {
+      "case_id": "G6-Q04-C03",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 5740
+    },
+    {
+      "case_id": "G6-Q04-C04",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8283
+    },
+    {
+      "case_id": "G6-Q04-C04",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7882
+    },
+    {
+      "case_id": "G6-Q04-C04",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11338
+    },
+    {
+      "case_id": "G6-Q04-C05",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10009
+    },
+    {
+      "case_id": "G6-Q04-C05",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7748
+    },
+    {
+      "case_id": "G6-Q04-C05",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10176
+    },
+    {
+      "case_id": "G6-Q04-C06",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": null,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7875
+    },
+    {
+      "case_id": "G6-Q04-C06",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10908
+    },
+    {
+      "case_id": "G6-Q04-C06",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10366
+    },
+    {
+      "case_id": "G6-Q05-C01",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8479
+    },
+    {
+      "case_id": "G6-Q05-C01",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9406
+    },
+    {
+      "case_id": "G6-Q05-C01",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8636
+    },
+    {
+      "case_id": "G6-Q05-C02",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8555
+    },
+    {
+      "case_id": "G6-Q05-C02",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8291
+    },
+    {
+      "case_id": "G6-Q05-C02",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8662
+    },
+    {
+      "case_id": "G6-Q05-C03",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 1,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9437
+    },
+    {
+      "case_id": "G6-Q05-C03",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10044
+    },
+    {
+      "case_id": "G6-Q05-C03",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 3,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9360
+    },
+    {
+      "case_id": "G6-Q05-C04",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9748
+    },
+    {
+      "case_id": "G6-Q05-C04",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7414
+    },
+    {
+      "case_id": "G6-Q05-C04",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9582
+    },
+    {
+      "case_id": "G6-Q05-C05",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9708
+    },
+    {
+      "case_id": "G6-Q05-C05",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11587
+    },
+    {
+      "case_id": "G6-Q05-C05",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9500
+    },
+    {
+      "case_id": "G6-Q05-C06",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12235
+    },
+    {
+      "case_id": "G6-Q05-C06",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7302
+    },
+    {
+      "case_id": "G6-Q05-C06",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8730
+    },
+    {
+      "case_id": "G6-Q06-C01",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7985
+    },
+    {
+      "case_id": "G6-Q06-C01",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12802
+    },
+    {
+      "case_id": "G6-Q06-C01",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8325
+    },
+    {
+      "case_id": "G6-Q06-C02",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10542
+    },
+    {
+      "case_id": "G6-Q06-C02",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6896
+    },
+    {
+      "case_id": "G6-Q06-C02",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9162
+    },
+    {
+      "case_id": "G6-Q06-C03",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": null,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6794
+    },
+    {
+      "case_id": "G6-Q06-C03",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8467
+    },
+    {
+      "case_id": "G6-Q06-C03",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10180
+    },
+    {
+      "case_id": "G6-Q06-C04",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8814
+    },
+    {
+      "case_id": "G6-Q06-C04",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9158
+    },
+    {
+      "case_id": "G6-Q06-C04",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 3,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10063
+    },
+    {
+      "case_id": "G6-Q06-C05",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 3,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11004
+    },
+    {
+      "case_id": "G6-Q06-C05",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8467
+    },
+    {
+      "case_id": "G6-Q06-C05",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6495
+    },
+    {
+      "case_id": "G6-Q06-C06",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8544
+    },
+    {
+      "case_id": "G6-Q06-C06",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8771
+    },
+    {
+      "case_id": "G6-Q06-C06",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12102
+    },
+    {
+      "case_id": "G6-Q07-C01",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9088
+    },
+    {
+      "case_id": "G6-Q07-C01",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8316
+    },
+    {
+      "case_id": "G6-Q07-C01",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8857
+    },
+    {
+      "case_id": "G6-Q07-C02",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6949
+    },
+    {
+      "case_id": "G6-Q07-C02",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9156
+    },
+    {
+      "case_id": "G6-Q07-C02",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6906
+    },
+    {
+      "case_id": "G6-Q07-C03",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": null,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6963
+    },
+    {
+      "case_id": "G6-Q07-C03",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": null,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8117
+    },
+    {
+      "case_id": "G6-Q07-C03",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11943
+    },
+    {
+      "case_id": "G6-Q07-C04",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9102
+    },
+    {
+      "case_id": "G6-Q07-C04",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 3,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10764
+    },
+    {
+      "case_id": "G6-Q07-C04",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": null,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12576
+    },
+    {
+      "case_id": "G6-Q07-C05",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 5536
+    },
+    {
+      "case_id": "G6-Q07-C05",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9363
+    },
+    {
+      "case_id": "G6-Q07-C05",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9219
+    },
+    {
+      "case_id": "G6-Q07-C06",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10269
+    },
+    {
+      "case_id": "G6-Q07-C06",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8043
+    },
+    {
+      "case_id": "G6-Q07-C06",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 3,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9219
+    },
+    {
+      "case_id": "G6-Q08-C01",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11106
+    },
+    {
+      "case_id": "G6-Q08-C01",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": null,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8084
+    },
+    {
+      "case_id": "G6-Q08-C01",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9900
+    },
+    {
+      "case_id": "G6-Q08-C02",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8247
+    },
+    {
+      "case_id": "G6-Q08-C02",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8725
+    },
+    {
+      "case_id": "G6-Q08-C02",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11208
+    },
+    {
+      "case_id": "G6-Q08-C03",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9128
+    },
+    {
+      "case_id": "G6-Q08-C03",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6789
+    },
+    {
+      "case_id": "G6-Q08-C03",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9074
+    },
+    {
+      "case_id": "G6-Q08-C04",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10145
+    },
+    {
+      "case_id": "G6-Q08-C04",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8778
+    },
+    {
+      "case_id": "G6-Q08-C04",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7351
+    },
+    {
+      "case_id": "G6-Q08-C05",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 5943
+    },
+    {
+      "case_id": "G6-Q08-C05",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8786
+    },
+    {
+      "case_id": "G6-Q08-C05",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10192
+    },
+    {
+      "case_id": "G6-Q08-C06",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7388
+    },
+    {
+      "case_id": "G6-Q08-C06",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9338
+    },
+    {
+      "case_id": "G6-Q08-C06",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11662
+    },
+    {
+      "case_id": "G6-Q09-C01",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10294
+    },
+    {
+      "case_id": "G6-Q09-C01",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8493
+    },
+    {
+      "case_id": "G6-Q09-C01",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9913
+    },
+    {
+      "case_id": "G6-Q09-C02",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9033
+    },
+    {
+      "case_id": "G6-Q09-C02",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10541
+    },
+    {
+      "case_id": "G6-Q09-C02",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9582
+    },
+    {
+      "case_id": "G6-Q09-C03",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9448
+    },
+    {
+      "case_id": "G6-Q09-C03",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 1,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11973
+    },
+    {
+      "case_id": "G6-Q09-C03",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 4987
+    },
+    {
+      "case_id": "G6-Q09-C04",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7665
+    },
+    {
+      "case_id": "G6-Q09-C04",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10454
+    },
+    {
+      "case_id": "G6-Q09-C04",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8099
+    },
+    {
+      "case_id": "G6-Q09-C05",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7805
+    },
+    {
+      "case_id": "G6-Q09-C05",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8843
+    },
+    {
+      "case_id": "G6-Q09-C05",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 1,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8319
+    },
+    {
+      "case_id": "G6-Q09-C06",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9907
+    },
+    {
+      "case_id": "G6-Q09-C06",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8253
+    },
+    {
+      "case_id": "G6-Q09-C06",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 1,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9704
+    },
+    {
+      "case_id": "G6-Q10-C01",
+      "turn": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11197
+    },
+    {
+      "case_id": "G6-Q10-C01",
+      "turn": 9,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7785
+    },
+    {
+      "case_id": "G6-Q10-C01",
+      "turn": 10,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 9751
+    },
+    {
+      "case_id": "G6-Q10-C02",
+      "turn": 8,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10049
+    },
+    {
+      "case_id": "G6-Q10-C02",
+      "turn": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": null,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": true,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10087
+    },
+    {
+      "case_id": "G6-Q10-C02",
+      "turn": 10,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7309
+    },
+    {
+      "case_id": "G6-Q10-C03",
+      "turn": 8,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 12128
+    },
+    {
+      "case_id": "G6-Q10-C03",
+      "turn": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 6629
+    },
+    {
+      "case_id": "G6-Q10-C03",
+      "turn": 10,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "old_prediction": 3,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8354
+    },
+    {
+      "case_id": "G6-Q10-C04",
+      "turn": 8,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8316
+    },
+    {
+      "case_id": "G6-Q10-C04",
+      "turn": 9,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8953
+    },
+    {
+      "case_id": "G6-Q10-C04",
+      "turn": 10,
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 10763
+    },
+    {
+      "case_id": "G6-Q10-C05",
+      "turn": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 0,
+      "old_correct_exact": false,
+      "new_correct_exact": true,
+      "oracle_selected": "rerun",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11789
+    },
+    {
+      "case_id": "G6-Q10-C05",
+      "turn": 9,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": false,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 11925
+    },
+    {
+      "case_id": "G6-Q10-C05",
+      "turn": 10,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "old_prediction": 0,
+      "new_prediction": 0,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": false,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7623
+    },
+    {
+      "case_id": "G6-Q10-C06",
+      "turn": 8,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8499
+    },
+    {
+      "case_id": "G6-Q10-C06",
+      "turn": 9,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 1,
+      "old_correct_exact": true,
+      "new_correct_exact": false,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 8461
+    },
+    {
+      "case_id": "G6-Q10-C06",
+      "turn": 10,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "old_prediction": 2,
+      "new_prediction": 2,
+      "old_correct_exact": true,
+      "new_correct_exact": true,
+      "oracle_selected": "first_pass",
+      "old_truncated": true,
+      "new_truncated": false,
+      "old_invalid_final": false,
+      "new_invalid_final": false,
+      "new_reasoning_tokens": 7818
+    }
+  ]
+}

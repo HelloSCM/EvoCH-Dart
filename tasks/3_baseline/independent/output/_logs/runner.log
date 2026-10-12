@@ -1,0 +1,8 @@
+MODEL_START 2026-10-11T17:03:52+00:00 model=qwen3-4b pending=388 gpus=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+MODEL_END 2026-10-11T17:50:17+00:00 model=qwen3-4b elapsed=2785.7s coverage={'g1': 60, 'g2': 6, 'g3': 120, 'g4': 60, 'g5': 60, 'g6': 60, 'g7': 11, 'g8': 11}
+MODEL_START 2026-10-11T17:50:17+00:00 model=qwen3-8b pending=388 gpus=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+MODEL_END 2026-10-11T19:01:09+00:00 model=qwen3-8b elapsed=4251.8s coverage={'g1': 60, 'g2': 6, 'g3': 120, 'g4': 60, 'g5': 60, 'g6': 60, 'g7': 11, 'g8': 11}
+MODEL_START 2026-10-11T19:01:09+00:00 model=qwen3-14b pending=388 gpus=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+MODEL_END 2026-10-11T20:43:55+00:00 model=qwen3-14b elapsed=6165.4s coverage={'g1': 60, 'g2': 6, 'g3': 120, 'g4': 60, 'g5': 60, 'g6': 60, 'g7': 11, 'g8': 11}
+MODEL_START 2026-10-11T20:43:55+00:00 model=qwen3-30b-a3b pending=388 gpus=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+MODEL_END 2026-10-11T21:47:09+00:00 model=qwen3-30b-a3b elapsed=3794.7s coverage={'g1': 60, 'g2': 6, 'g3': 120, 'g4': 60, 'g5': 60, 'g6': 60, 'g7': 11, 'g8': 11}

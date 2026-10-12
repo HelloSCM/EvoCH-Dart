@@ -1,0 +1,60 @@
+{
+  "case_id": "G5-K10-Q05-C01",
+  "task_id": "G5_private_value_auction",
+  "source_question_id": "G5-K10-Q05",
+  "model": "qwen3-30b-a3b",
+  "turn_count": 10,
+  "source_result": "result/g5/qwen3-30b-a3b-budget-16392-best-of-two.json",
+  "predictions": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "predicted_level": 0
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "predicted_level": null
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "predicted_level": 1
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "predicted_level": 1
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "predicted_level": null
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "predicted_level": 1
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "predicted_level": 1
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "predicted_level": 1
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "predicted_level": 1
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "predicted_level": 1
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "task": "1_predict",
+  "game": "g7",
+  "model": "qwen3-30b-a3b",
+  "status": "first_pass_provisional",
+  "primary_metric": "accuracy_exact",
+  "rule": "Rows include every incorrect primary prediction or any technical issue; flags may overlap.",
+  "issue_note": "Possible conclusion conflicts are heuristic flags and have not been manually adjudicated.",
+  "counts": {
+    "predictions": 60,
+    "rows": 5,
+    "incorrect_primary": 2,
+    "technical_issue": 5,
+    "truncated": 3,
+    "invalid_final": 1,
+    "possible_conclusion_conflict": 3
+  },
+  "rows": [
+    {
+      "case_id": "G7-Q01-C01",
+      "source_question_id": "G7-Q01",
+      "turn": 6,
+      "source_round": 6,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "prediction": 3,
+      "primary_metric": "accuracy_exact",
+      "correct_primary": true,
+      "correct_exact": true,
+      "correct_accepted": true,
+      "technical_issue": true,
+      "truncated": true,
+      "invalid_final": false,
+      "possible_conclusion_conflict": true,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 8196,
+      "finish_reason": "stop",
+      "prompt_sha256": "1d1d5ba46cf13e37c9e06008d465be1e6e996f5ec894a4d2f82df62a7d8b7453"
+    },
+    {
+      "case_id": "G7-Q01-C01",
+      "source_question_id": "G7-Q01",
+      "turn": 9,
+      "source_round": 9,
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "prediction": null,
+      "primary_metric": "accuracy_exact",
+      "correct_primary": false,
+      "correct_exact": false,
+      "correct_accepted": false,
+      "technical_issue": true,
+      "truncated": true,
+      "invalid_final": true,
+      "possible_conclusion_conflict": false,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 8196,
+      "finish_reason": "length",
+      "prompt_sha256": "8a1138d2ad015229b24b4a29c6b02053388bd7ca11dd6d20ca39719698b87810"
+    },
+    {
+      "case_id": "G7-Q01-C02",
+      "source_question_id": "G7-Q01",
+      "turn": 1,
+      "source_round": 1,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "prediction": 5,
+      "primary_metric": "accuracy_exact",
+      "correct_primary": true,
+      "correct_exact": true,
+      "correct_accepted": true,
+      "technical_issue": true,
+      "truncated": false,
+      "invalid_final": false,
+      "possible_conclusion_conflict": true,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 1270,
+      "finish_reason": "stop",
+      "prompt_sha256": "2c14cdf89cd312333c684951e802d205fa3d774bfb713d4aaf0ee46ce68668a5"
+    },
+    {
+      "case_id": "G7-Q01-C05",
+      "source_question_id": "G7-Q01",
+      "turn": 2,
+      "source_round": 2,
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "prediction": 2,
+      "primary_metric": "accuracy_exact",
+      "correct_primary": true,
+      "correct_exact": true,
+      "correct_accepted": true,
+      "technical_issue": true,
+      "truncated": false,
+      "invalid_final": false,
+      "possible_conclusion_conflict": true,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 2207,
+      "finish_reason": "stop",
+      "prompt_sha256": "a2993a0874ec11d522357e569b2ca4cc0ec98ee0b12c00c3a3c87e2bac224785"
+    },
+    {
+      "case_id": "G7-Q01-C06",
+      "source_question_id": "G7-Q01",
+      "turn": 8,
+      "source_round": 8,
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "prediction": 2,
+      "primary_metric": "accuracy_exact",
+      "correct_primary": false,
+      "correct_exact": false,
+      "correct_accepted": false,
+      "technical_issue": true,
+      "truncated": true,
+      "invalid_final": false,
+      "possible_conclusion_conflict": false,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 8196,
+      "finish_reason": "stop",
+      "prompt_sha256": "87049f2afcdff6a5d99e3af25f3696a2df9966c0f18f9a7a35eb8bb83c6df171"
+    }
+  ]
+}

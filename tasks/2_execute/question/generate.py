@@ -1,8 +1,9 @@
 """Generate Level-a to Level-b execution questions from the benchmark.
 
-Every stored sampled action at Levels 0–4 is used with every higher target
-level through 5. Questions are self-contained English prompts. Answers use
-the complete target policy support, never only its sampled action.
+Player 2's stored sampled actions at Levels 0–4 are used with every higher
+target level through 5 to ask for Player 1's action. Questions are
+self-contained English prompts. Answers use the complete target policy support,
+never only its sampled action.
 """
 
 from __future__ import annotations
@@ -307,14 +308,10 @@ def build() -> None:
             assert action["levels"] == list(range(6))
             save(question_dir / "original" / game_path.name,
                  original_settings(task, game))
-            if task in ("g7", "g8"):
-                sources = ["players_2_plus"]
-            else:
-                sources = ["player_1", "player_2"]
+            sources = ["players_2_plus"] if task in ("g7", "g8") else ["player_2"]
             for source, (a, b) in product(sources, LEVEL_PAIRS):
-                target = ("player_1" if source == "players_2_plus" else
-                          "player_2" if source == "player_1" else "player_1")
-                tag = "OPP" if source == "players_2_plus" else "P1" if source == "player_1" else "P2"
+                target = "player_1"
+                tag = "OPP" if source == "players_2_plus" else "P2"
                 case_id = f"{game['question_id']}-{tag}-A{a}-B{b}"
                 qturns, aturns = [], []
                 if task == "g3":
@@ -323,28 +320,32 @@ def build() -> None:
                         for node in POKER_NODES[role]:
                             q, ans = poker_turn(game, action, source, a, b, hand_index,
                                                 node, len(qturns) + 1)
-                            qturns.append(q)
-                            aturns.append(ans)
+                            if q["target_player"] == "player_1":
+                                q["turn"] = ans["turn"] = len(qturns) + 1
+                                qturns.append(q)
+                                aturns.append(ans)
                 else:
                     for index in range(len(game["rounds"])):
                         q, ans = normal_turn(task, game, action, source, target, a, b, index)
                         qturns.append(q)
                         aturns.append(ans)
-                case_target = "varies_by_turn" if task == "g3" else target
                 question = {"case_id": case_id, "task_id": task_name,
                             "source_question_id": game["question_id"],
-                            "source_player": source, "target_player": case_target,
+                            "source_player": source, "target_player": target,
                             "source_level": a, "target_level": b,
                             "turns": qturns}
                 answer = {"case_id": case_id, "task_id": task_name,
                           "source_question_id": game["question_id"],
-                          "source_player": source, "target_player": case_target,
+                          "source_player": source, "target_player": target,
                           "source_level": a, "target_level": b,
                           "turns": aturns}
                 save(question_dir / f"{case_id}.json", question)
                 save(answer_dir / f"{case_id}.json", answer)
                 task_cases += 1
                 task_turns += len(qturns)
+        for directory in (question_dir, answer_dir):
+            for old_player_1_case in directory.glob("*-P1-A*-B*.json"):
+                old_player_1_case.unlink()
         total_cases += task_cases
         total_turns += task_turns
         print(f"{task}: {task_cases} cases, {task_turns} prompts", flush=True)

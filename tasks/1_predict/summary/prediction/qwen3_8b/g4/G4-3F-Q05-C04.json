@@ -1,0 +1,60 @@
+{
+  "case_id": "G4-3F-Q05-C04",
+  "task_id": "G4_colonel_blotto",
+  "source_question_id": "G4-3F-Q05",
+  "model": "qwen3-8b",
+  "turn_count": 10,
+  "source_result": "result/g4/qwen3-8b-first-pass.json",
+  "predictions": [
+    {
+      "turn": 1,
+      "source_round": 1,
+      "predicted_level": 2
+    },
+    {
+      "turn": 2,
+      "source_round": 2,
+      "predicted_level": 2
+    },
+    {
+      "turn": 3,
+      "source_round": 3,
+      "predicted_level": 2
+    },
+    {
+      "turn": 4,
+      "source_round": 4,
+      "predicted_level": 2
+    },
+    {
+      "turn": 5,
+      "source_round": 5,
+      "predicted_level": 1
+    },
+    {
+      "turn": 6,
+      "source_round": 6,
+      "predicted_level": 2
+    },
+    {
+      "turn": 7,
+      "source_round": 7,
+      "predicted_level": 3
+    },
+    {
+      "turn": 8,
+      "source_round": 8,
+      "predicted_level": 2
+    },
+    {
+      "turn": 9,
+      "source_round": 9,
+      "predicted_level": null
+    },
+    {
+      "turn": 10,
+      "source_round": 10,
+      "predicted_level": 2
+    }
+  ]
+}

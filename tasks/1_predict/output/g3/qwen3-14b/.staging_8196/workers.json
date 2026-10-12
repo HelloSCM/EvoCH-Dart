@@ -1,0 +1,52 @@
+[
+  {
+    "gpu": 0,
+    "pid": 2100859,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu0.log"
+  },
+  {
+    "gpu": 1,
+    "pid": 2100860,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu1.log"
+  },
+  {
+    "gpu": 2,
+    "pid": 2100861,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu2.log"
+  },
+  {
+    "gpu": 3,
+    "pid": 2100862,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu3.log"
+  },
+  {
+    "gpu": 4,
+    "pid": 2100863,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu4.log"
+  },
+  {
+    "gpu": 5,
+    "pid": 2100864,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu5.log"
+  },
+  {
+    "gpu": 6,
+    "pid": 2100865,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu6.log"
+  },
+  {
+    "gpu": 7,
+    "pid": 2100866,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu7.log"
+  },
+  {
+    "gpu": 8,
+    "pid": 2100867,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu8.log"
+  },
+  {
+    "gpu": 9,
+    "pid": 2100868,
+    "log": "/home/scm25/research/EvoCH/tasks/1_predict/output/g3/qwen3-14b/.staging_8196/worker_gpu9.log"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "task": "1_predict",
+  "game": "g2",
+  "model": "qwen3-30b-a3b",
+  "status": "first_pass_provisional",
+  "primary_metric": "accuracy_accepted",
+  "rule": "Rows include every incorrect primary prediction or any technical issue; flags may overlap.",
+  "issue_note": "Possible conclusion conflicts are heuristic flags and have not been manually adjudicated.",
+  "counts": {
+    "predictions": 60,
+    "rows": 3,
+    "incorrect_primary": 3,
+    "technical_issue": 2,
+    "truncated": 2,
+    "invalid_final": 2,
+    "possible_conclusion_conflict": 0
+  },
+  "rows": [
+    {
+      "case_id": "G2-Q01-C01",
+      "source_question_id": "G2-Q01",
+      "turn": 5,
+      "source_round": 5,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "prediction": 5,
+      "primary_metric": "accuracy_accepted",
+      "correct_primary": false,
+      "correct_exact": false,
+      "correct_accepted": false,
+      "technical_issue": false,
+      "truncated": false,
+      "invalid_final": false,
+      "possible_conclusion_conflict": false,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 6103,
+      "finish_reason": "stop",
+      "prompt_sha256": "2eb36fabfccec18380ca8dae84d6db2fb638597d95b1485eeb5b144c431af772"
+    },
+    {
+      "case_id": "G2-Q01-C01",
+      "source_question_id": "G2-Q01",
+      "turn": 9,
+      "source_round": 9,
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "prediction": null,
+      "primary_metric": "accuracy_accepted",
+      "correct_primary": false,
+      "correct_exact": false,
+      "correct_accepted": false,
+      "technical_issue": true,
+      "truncated": true,
+      "invalid_final": true,
+      "possible_conclusion_conflict": false,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 8196,
+      "finish_reason": "length",
+      "prompt_sha256": "fce187a1dd678d50bf1d3e979a9739bfda158d1415e756b8386ed6224a3b01da"
+    },
+    {
+      "case_id": "G2-Q01-C04",
+      "source_question_id": "G2-Q01",
+      "turn": 8,
+      "source_round": 8,
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "prediction": null,
+      "primary_metric": "accuracy_accepted",
+      "correct_primary": false,
+      "correct_exact": false,
+      "correct_accepted": false,
+      "technical_issue": true,
+      "truncated": true,
+      "invalid_final": true,
+      "possible_conclusion_conflict": false,
+      "thinking_token_budget": 8196,
+      "reasoning_tokens": 8196,
+      "finish_reason": "length",
+      "prompt_sha256": "a4a464a3ea803167a52402a190bccf96453c99a3de278eb445aa0ef877ce9bf1"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "qwen3-4b": {
+    "cases": 388,
+    "decisions": 6001,
+    "invalid": 0,
+    "budget_hits": 294,
+    "missing_think_end": 0,
+    "g3_fallbacks": 0,
+    "by_game": {
+      "g1": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g2": {
+        "cases": 6,
+        "decisions": 60
+      },
+      "g3": {
+        "cases": 120,
+        "decisions": 3021
+      },
+      "g4": {
+        "cases": 60,
+        "decisions": 900
+      },
+      "g5": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g6": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g7": {
+        "cases": 11,
+        "decisions": 110
+      },
+      "g8": {
+        "cases": 11,
+        "decisions": 110
+      }
+    },
+    "elapsed_seconds": 2785.676
+  },
+  "qwen3-8b": {
+    "cases": 388,
+    "decisions": 5831,
+    "invalid": 0,
+    "budget_hits": 491,
+    "missing_think_end": 0,
+    "g3_fallbacks": 0,
+    "by_game": {
+      "g1": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g2": {
+        "cases": 6,
+        "decisions": 60
+      },
+      "g3": {
+        "cases": 120,
+        "decisions": 2851
+      },
+      "g4": {
+        "cases": 60,
+        "decisions": 900
+      },
+      "g5": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g6": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g7": {
+        "cases": 11,
+        "decisions": 110
+      },
+      "g8": {
+        "cases": 11,
+        "decisions": 110
+      }
+    },
+    "elapsed_seconds": 4251.842
+  },
+  "qwen3-14b": {
+    "cases": 388,
+    "decisions": 5556,
+    "invalid": 0,
+    "budget_hits": 236,
+    "missing_think_end": 0,
+    "g3_fallbacks": 0,
+    "by_game": {
+      "g1": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g2": {
+        "cases": 6,
+        "decisions": 60
+      },
+      "g3": {
+        "cases": 120,
+        "decisions": 2576
+      },
+      "g4": {
+        "cases": 60,
+        "decisions": 900
+      },
+      "g5": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g6": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g7": {
+        "cases": 11,
+        "decisions": 110
+      },
+      "g8": {
+        "cases": 11,
+        "decisions": 110
+      }
+    },
+    "elapsed_seconds": 6165.36
+  },
+  "qwen3-30b-a3b": {
+    "cases": 388,
+    "decisions": 6001,
+    "invalid": 0,
+    "budget_hits": 43,
+    "missing_think_end": 0,
+    "g3_fallbacks": 0,
+    "by_game": {
+      "g1": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g2": {
+        "cases": 6,
+        "decisions": 60
+      },
+      "g3": {
+        "cases": 120,
+        "decisions": 3021
+      },
+      "g4": {
+        "cases": 60,
+        "decisions": 900
+      },
+      "g5": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g6": {
+        "cases": 60,
+        "decisions": 600
+      },
+      "g7": {
+        "cases": 11,
+        "decisions": 110
+      },
+      "g8": {
+        "cases": 11,
+        "decisions": 110
+      }
+    },
+    "elapsed_seconds": 3794.694
+  }
+}

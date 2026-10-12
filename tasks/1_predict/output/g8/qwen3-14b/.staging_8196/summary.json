@@ -1,0 +1,22 @@
+{
+  "cases": 6,
+  "turns": 60,
+  "truncated": 14,
+  "invalid_final": 3,
+  "truncated_turns": [
+    "G8-Q01-C02:T6",
+    "G8-Q01-C02:T7",
+    "G8-Q01-C02:T9",
+    "G8-Q01-C03:T5",
+    "G8-Q01-C03:T7",
+    "G8-Q01-C03:T8",
+    "G8-Q01-C04:T3",
+    "G8-Q01-C04:T6",
+    "G8-Q01-C04:T8",
+    "G8-Q01-C05:T5",
+    "G8-Q01-C05:T6",
+    "G8-Q01-C06:T5",
+    "G8-Q01-C06:T6",
+    "G8-Q01-C06:T9"
+  ]
+}

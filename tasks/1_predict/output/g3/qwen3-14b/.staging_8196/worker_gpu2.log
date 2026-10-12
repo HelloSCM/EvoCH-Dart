@@ -1,0 +1,175 @@
+shard 2/10: 120 pending
+INFO 10-11 06:54:02 [utils.py:240] non-default args: {'dtype': 'bfloat16', 'seed': 20261010, 'max_model_len': 12288, 'gpu_memory_utilization': 0.95, 'max_num_seqs': 16, 'disable_log_stats': True, 'reasoning_config': ReasoningConfig(reasoning_parser='qwen3', reasoning_start_str='', reasoning_end_str=''), 'model': '/data/scm25/model/Qwen/Qwen3-14B'}
+INFO 10-11 06:54:02 [model.py:568] Resolved architecture: Qwen3ForCausalLM
+INFO 10-11 06:54:02 [model.py:1697] Using max model len 12288
+INFO 10-11 06:54:02 [scheduler.py:239] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 10-11 06:54:02 [vllm.py:886] Asynchronous scheduling is enabled.
+INFO 10-11 06:54:02 [kernel.py:212] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'])
+(EngineCore pid=2107418) INFO 10-11 06:54:04 [core.py:109] Initializing a V1 LLM engine (v0.21.0) with config: model='/data/scm25/model/Qwen/Qwen3-14B', speculative_config=None, tokenizer='/data/scm25/model/Qwen/Qwen3-14B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=12288, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=20261010, served_model_name=/data/scm25/model/Qwen/Qwen3-14B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'fuse_act_padding': False}, 'max_cudagraph_capture_size': 32, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native']), enable_flashinfer_autotune=False, moe_backend='auto')
+(EngineCore pid=2107418) INFO 10-11 06:54:08 [parallel_state.py:1410] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.80.6.36:39809 backend=nccl
+(EngineCore pid=2107418) INFO 10-11 06:54:08 [parallel_state.py:1723] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=2107418) INFO 10-11 06:54:09 [topk_topp_sampler.py:70] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0; using PyTorch-native sampler.
+(EngineCore pid=2107418) INFO 10-11 06:54:10 [gpu_model_runner.py:4857] Starting to load model /data/scm25/model/Qwen/Qwen3-14B...
+(EngineCore pid=2107418) INFO 10-11 06:54:10 [cuda.py:372] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=2107418) INFO 10-11 06:54:10 [flash_attn.py:641] Using FlashAttention version 2
+(EngineCore pid=2107418) INFO 10-11 06:54:10 [weight_utils.py:938] Filesystem type for checkpoints: EXT4. Checkpoint size: 27.51 GiB. Available RAM: 2195.04 GiB.
+(EngineCore pid=2107418) INFO 10-11 06:54:10 [weight_utils.py:961] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:   0% Completed | 0/8 [00:00<?, ?it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  12% Completed | 1/8 [00:00<00:01,  3.90it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  25% Completed | 2/8 [00:00<00:01,  3.33it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  38% Completed | 3/8 [00:00<00:01,  2.97it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  50% Completed | 4/8 [00:01<00:01,  2.76it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  62% Completed | 5/8 [00:01<00:01,  2.56it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  75% Completed | 6/8 [00:02<00:00,  2.35it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards:  88% Completed | 7/8 [00:02<00:00,  2.40it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards: 100% Completed | 8/8 [00:02<00:00,  2.89it/s]
+(EngineCore pid=2107418) Loading safetensors checkpoint shards: 100% Completed | 8/8 [00:02<00:00,  2.76it/s]
+(EngineCore pid=2107418) 
+(EngineCore pid=2107418) INFO 10-11 06:54:13 [default_loader.py:397] Loading weights took 2.91 seconds
+(EngineCore pid=2107418) INFO 10-11 06:54:14 [gpu_model_runner.py:4959] Model loading took 27.52 GiB memory and 3.340618 seconds
+(EngineCore pid=2107418) INFO 10-11 06:54:18 [backends.py:1089] Using cache directory: /home/scm25/.cache/vllm/torch_compile_cache/854a39f23a/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=2107418) INFO 10-11 06:54:18 [backends.py:1148] Dynamo bytecode transform time: 4.15 s
+(EngineCore pid=2107418) INFO 10-11 06:54:21 [backends.py:378] Cache the graph of compile range (1, 16384) for later use
+(EngineCore pid=2107418) INFO 10-11 06:54:25 [backends.py:393] Compiling a graph for compile range (1, 16384) takes 6.40 s
+(EngineCore pid=2107418) INFO 10-11 06:54:28 [decorators.py:708] saved AOT compiled function to /home/scm25/.cache/vllm/torch_compile_cache/torch_aot_compile/aad44cd1e4e026729974dfd46d0c4f57c434f3771408c17100f8eeb9e6b6c011/rank_0_0/model
+(EngineCore pid=2107418) INFO 10-11 06:54:28 [monitor.py:53] torch.compile took 13.58 s in total
+(EngineCore pid=2107418) INFO 10-11 06:54:30 [monitor.py:81] Initial profiling/warmup run took 2.72 s
+(EngineCore pid=2107418) INFO 10-11 06:54:34 [gpu_model_runner.py:6063] Profiling CUDA graph memory: PIECEWISE=7 (largest=32), FULL=5 (largest=16)
+(EngineCore pid=2107418) INFO 10-11 06:54:36 [gpu_model_runner.py:6142] Estimated CUDA graph memory: 0.09 GiB total
+(EngineCore pid=2107418) INFO 10-11 06:54:36 [gpu_worker.py:462] Available KV cache memory: 60.2 GiB
+(EngineCore pid=2107418) INFO 10-11 06:54:36 [gpu_worker.py:477] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9500 is equivalent to --gpu-memory-utilization=0.9490 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.9510. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+(EngineCore pid=2107418) INFO 10-11 06:54:36 [kv_cache_utils.py:1710] GPU KV cache size: 394,528 tokens
+(EngineCore pid=2107418) INFO 10-11 06:54:36 [kv_cache_utils.py:1711] Maximum concurrency for 12,288 tokens per request: 32.11x
+(EngineCore pid=2107418) INFO 10-11 06:54:36 [kernel_warmup.py:44] Skipping FlashInfer autotune because it is disabled.
+(EngineCore pid=2107418) Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 4/7 [00:00<00:00, 33.66it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:00<00:00, 32.99it/s]
+(EngineCore pid=2107418) Capturing CUDA graphs (decode, FULL):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):  80%|████████  | 4/5 [00:00<00:00, 37.71it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 5/5 [00:00<00:00, 38.06it/s]
+(EngineCore pid=2107418) INFO 10-11 06:54:38 [gpu_model_runner.py:6243] Graph capturing finished in 1 secs, took 0.08 GiB
+(EngineCore pid=2107418) INFO 10-11 06:54:38 [gpu_worker.py:621] CUDA graph pool memory: 0.08 GiB (actual), 0.09 GiB (estimated), difference: 0.02 GiB (20.0%).
+(EngineCore pid=2107418) INFO 10-11 06:54:38 [jit_monitor.py:54] Kernel JIT monitor activated — Triton JIT compilations during inference will be logged as warnings.
+(EngineCore pid=2107418) INFO 10-11 06:54:38 [core.py:299] init engine (profile, create kv cache, warmup model) took 23.98 s (compilation: 13.58 s)
+(EngineCore pid=2107418) INFO 10-11 06:54:38 [kernel.py:212] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'])
+INFO 10-11 06:54:39 [hf.py:483] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+(EngineCore pid=2107418) WARNING 10-11 06:54:39 [jit_monitor.py:103] Triton kernel JIT compilation during inference: _compute_slot_mapping_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=2107418) WARNING 10-11 06:55:32 [jit_monitor.py:103] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+G3-Q01-C03 T1: final=0 reasoning=8196 truncated=True
+G3-Q01-C03 T2: final=0 reasoning=8031 truncated=False
+G3-Q01-C03 T3: final=0 reasoning=4638 truncated=False
+G3-Q01-C03 T4: final=0 reasoning=4165 truncated=False
+G3-Q01-C03 T5: final=0 reasoning=2120 truncated=False
+G3-Q01-C03 T6: final=0 reasoning=2245 truncated=False
+G3-Q01-C03 T7: final=0 reasoning=3547 truncated=False
+G3-Q01-C03 T8: final=1 reasoning=6513 truncated=False
+G3-Q01-C03 T9: final=0 reasoning=5033 truncated=False
+G3-Q01-C03 T10: final=0 reasoning=6497 truncated=False
+G3-Q03-C01 T1: final=2 reasoning=8196 truncated=True
+G3-Q03-C01 T2: final=1 reasoning=5201 truncated=False
+G3-Q03-C01 T3: final=1 reasoning=6176 truncated=False
+G3-Q03-C01 T4: final=3 reasoning=8196 truncated=True
+G3-Q03-C01 T5: final=1 reasoning=4717 truncated=False
+G3-Q03-C01 T6: final=2 reasoning=6625 truncated=False
+G3-Q03-C01 T7: final=1 reasoning=5304 truncated=False
+G3-Q03-C01 T8: final=1 reasoning=5700 truncated=False
+G3-Q03-C01 T9: final=2 reasoning=8196 truncated=True
+G3-Q03-C01 T10: final=1 reasoning=4331 truncated=False
+G3-Q04-C05 T1: final=1 reasoning=3876 truncated=False
+G3-Q04-C05 T2: final=3 reasoning=8196 truncated=True
+G3-Q04-C05 T3: final=0 reasoning=5677 truncated=False
+G3-Q04-C05 T4: final=1 reasoning=4330 truncated=False
+G3-Q04-C05 T5: final=1 reasoning=5058 truncated=False
+G3-Q04-C05 T6: final=1 reasoning=6753 truncated=False
+G3-Q04-C05 T7: final=1 reasoning=7314 truncated=False
+G3-Q04-C05 T8: final=2 reasoning=7322 truncated=False
+G3-Q04-C05 T9: final=3 reasoning=8196 truncated=True
+G3-Q04-C05 T10: final=2 reasoning=6469 truncated=False
+G3-Q06-C03 T1: final=0 reasoning=4468 truncated=False
+G3-Q06-C03 T2: final=0 reasoning=6147 truncated=False
+G3-Q06-C03 T3: final=0 reasoning=7150 truncated=False
+G3-Q06-C03 T4: final=0 reasoning=5330 truncated=False
+G3-Q06-C03 T5: final=3 reasoning=8196 truncated=True
+G3-Q06-C03 T6: final=1 reasoning=5869 truncated=False
+G3-Q06-C03 T7: final=2 reasoning=8196 truncated=True
+G3-Q06-C03 T8: final=3 reasoning=8196 truncated=True
+G3-Q06-C03 T9: final=2 reasoning=5623 truncated=False
+G3-Q06-C03 T10: final=3 reasoning=8196 truncated=True
+G3-Q08-C01 T1: final=0 reasoning=6646 truncated=False
+G3-Q08-C01 T2: final=1 reasoning=6098 truncated=False
+G3-Q08-C01 T3: final=2 reasoning=8196 truncated=True
+G3-Q08-C01 T4: final=2 reasoning=6280 truncated=False
+G3-Q08-C01 T5: final=2 reasoning=7727 truncated=False
+G3-Q08-C01 T6: final=2 reasoning=6611 truncated=False
+G3-Q08-C01 T7: final=2 reasoning=6344 truncated=False
+G3-Q08-C01 T8: final=1 reasoning=5261 truncated=False
+G3-Q08-C01 T9: final=2 reasoning=5179 truncated=False
+G3-Q08-C01 T10: final=3 reasoning=8196 truncated=True
+G3-Q09-C05 T1: final=0 reasoning=6206 truncated=False
+G3-Q09-C05 T2: final=0 reasoning=2896 truncated=False
+G3-Q09-C05 T3: final=0 reasoning=3584 truncated=False
+G3-Q09-C05 T4: final=0 reasoning=4922 truncated=False
+G3-Q09-C05 T5: final=0 reasoning=2364 truncated=False
+G3-Q09-C05 T6: final=0 reasoning=8069 truncated=False
+G3-Q09-C05 T7: final=0 reasoning=4167 truncated=False
+G3-Q09-C05 T8: final=1 reasoning=6383 truncated=False
+G3-Q09-C05 T9: final=0 reasoning=3794 truncated=False
+G3-Q09-C05 T10: final=1 reasoning=7815 truncated=False
+G3-Q11-C03 T1: final=0 reasoning=7647 truncated=False
+G3-Q11-C03 T2: final=0 reasoning=4864 truncated=False
+G3-Q11-C03 T3: final=0 reasoning=8196 truncated=True
+G3-Q11-C03 T4: final=0 reasoning=3513 truncated=False
+G3-Q11-C03 T5: final=0 reasoning=3865 truncated=False
+G3-Q11-C03 T6: final=0 reasoning=3921 truncated=False
+G3-Q11-C03 T7: final=0 reasoning=3410 truncated=False
+G3-Q11-C03 T8: final=0 reasoning=4500 truncated=False
+G3-Q11-C03 T9: final=0 reasoning=5025 truncated=False
+G3-Q11-C03 T10: final=0 reasoning=3735 truncated=False
+G3-Q13-C01 T1: final=0 reasoning=4159 truncated=False
+G3-Q13-C01 T2: final=0 reasoning=7776 truncated=False
+G3-Q13-C01 T3: final=1 reasoning=4290 truncated=False
+G3-Q13-C01 T4: final=2 reasoning=7616 truncated=False
+G3-Q13-C01 T5: final=2 reasoning=7876 truncated=False
+G3-Q13-C01 T6: final=1 reasoning=5523 truncated=False
+G3-Q13-C01 T7: final=1 reasoning=6956 truncated=False
+G3-Q13-C01 T8: final=2 reasoning=7004 truncated=False
+G3-Q13-C01 T9: final=2 reasoning=6694 truncated=False
+G3-Q13-C01 T10: final=1 reasoning=6899 truncated=False
+G3-Q14-C05 T1: final=0 reasoning=8196 truncated=True
+G3-Q14-C05 T2: final=0 reasoning=4794 truncated=False
+G3-Q14-C05 T3: final=0 reasoning=8196 truncated=True
+G3-Q14-C05 T4: final=0 reasoning=7731 truncated=False
+G3-Q14-C05 T5: final=0 reasoning=5444 truncated=False
+G3-Q14-C05 T6: final=0 reasoning=4931 truncated=False
+G3-Q14-C05 T7: final=1 reasoning=4950 truncated=False
+G3-Q14-C05 T8: final=1 reasoning=5297 truncated=False
+G3-Q14-C05 T9: final=0 reasoning=4410 truncated=False
+G3-Q14-C05 T10: final=0 reasoning=3157 truncated=False
+G3-Q16-C03 T1: final=1 reasoning=4516 truncated=False
+G3-Q16-C03 T2: final=2 reasoning=6771 truncated=False
+G3-Q16-C03 T3: final=3 reasoning=8196 truncated=True
+G3-Q16-C03 T4: final=2 reasoning=8196 truncated=True
+G3-Q16-C03 T5: final=2 reasoning=6608 truncated=False
+G3-Q16-C03 T6: final=3 reasoning=8196 truncated=True
+G3-Q16-C03 T7: final=2 reasoning=7732 truncated=False
+G3-Q16-C03 T8: final=2 reasoning=7504 truncated=False
+G3-Q16-C03 T9: final=2 reasoning=6293 truncated=False
+G3-Q16-C03 T10: final=1 reasoning=7716 truncated=False
+G3-Q18-C01 T1: final=0 reasoning=5290 truncated=False
+G3-Q18-C01 T2: final=0 reasoning=3810 truncated=False
+G3-Q18-C01 T3: final=0 reasoning=3416 truncated=False
+G3-Q18-C01 T4: final=0 reasoning=3713 truncated=False
+G3-Q18-C01 T5: final=0 reasoning=3910 truncated=False
+G3-Q18-C01 T6: final=0 reasoning=2779 truncated=False
+G3-Q18-C01 T7: final=0 reasoning=2531 truncated=False
+G3-Q18-C01 T8: final=3 reasoning=8196 truncated=True
+G3-Q18-C01 T9: final=1 reasoning=5747 truncated=False
+G3-Q18-C01 T10: final=0 reasoning=7863 truncated=False
+G3-Q19-C05 T1: final=1 reasoning=4709 truncated=False
+G3-Q19-C05 T2: final=1 reasoning=4754 truncated=False
+G3-Q19-C05 T3: final=2 reasoning=8196 truncated=True
+G3-Q19-C05 T4: final=2 reasoning=8196 truncated=True
+G3-Q19-C05 T5: final=1 reasoning=4656 truncated=False
+G3-Q19-C05 T6: final=1 reasoning=6613 truncated=False
+G3-Q19-C05 T7: final=1 reasoning=5190 truncated=False
+G3-Q19-C05 T8: final=1 reasoning=8196 truncated=True
+G3-Q19-C05 T9: final=3 reasoning=8196 truncated=True
+G3-Q19-C05 T10: final=1 reasoning=5530 truncated=False
+(EngineCore pid=2107418) INFO 10-11 07:22:42 [core.py:1242] Shutdown initiated (timeout=0)
+(EngineCore pid=2107418) INFO 10-11 07:22:42 [core.py:1265] Shutdown complete

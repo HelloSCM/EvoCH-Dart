@@ -1,0 +1,13 @@
+{
+  "cases": 6,
+  "turns": 60,
+  "truncated": 5,
+  "invalid_final": 2,
+  "truncated_turns": [
+    "G7-Q01-C01:T6",
+    "G7-Q01-C01:T10",
+    "G7-Q01-C02:T5",
+    "G7-Q01-C02:T8",
+    "G7-Q01-C03:T10"
+  ]
+}

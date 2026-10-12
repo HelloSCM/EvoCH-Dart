@@ -1,0 +1,962 @@
+{
+  "task": "1_predict",
+  "game": "g7",
+  "model": "qwen3-14b",
+  "scoring": {
+    "primary": "accuracy_exact",
+    "rule": "Replace only invalid first-pass final answers with their rerun outputs; score the resulting single prediction against gold_level.",
+    "rerun_selection": "Only the two invalid first-pass answers were rerun at 16392 thinking tokens.",
+    "remark": "Selection uses final-answer validity, not gold_level; this is a format-retry policy.",
+    "accuracy_accepted": "Secondary equivalent-strategy accuracy on the selected single prediction.",
+    "raw_attempts": "First-pass and rerun raw outputs remain separate under output/g7/qwen3-14b/."
+  },
+  "coverage": {
+    "expected_cases": 6,
+    "completed_cases": 6,
+    "expected_predictions": 60,
+    "completed_predictions": 60,
+    "rerun_predictions": 2
+  },
+  "overall": {
+    "predictions": 60,
+    "correct_accepted": 60,
+    "accuracy_accepted": 1.0,
+    "correct_exact": 60,
+    "accuracy_exact": 1.0,
+    "rerun_prompts": 2,
+    "selected_from_rerun": 2,
+    "first_pass_truncated": 5
+  },
+  "rounds": [
+    {
+      "turn": 1,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "turn": 2,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "turn": 3,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "turn": 4,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "turn": 5,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 1
+    },
+    {
+      "turn": 6,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 1,
+      "selected_from_rerun": 1,
+      "first_pass_truncated": 1
+    },
+    {
+      "turn": 7,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "turn": 8,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 1
+    },
+    {
+      "turn": 9,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "turn": 10,
+      "completed_cases": 6,
+      "predictions": 6,
+      "correct_accepted": 6,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 6,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 1,
+      "selected_from_rerun": 1,
+      "first_pass_truncated": 2
+    }
+  ],
+  "by_gold_level": [
+    {
+      "gold_level": 0,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "gold_level": 1,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "gold_level": 2,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 0
+    },
+    {
+      "gold_level": 3,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 2,
+      "selected_from_rerun": 2,
+      "first_pass_truncated": 2
+    },
+    {
+      "gold_level": 4,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 1
+    },
+    {
+      "gold_level": 5,
+      "completed_cases": 1,
+      "predictions": 10,
+      "correct_accepted": 10,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 10,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 0,
+      "selected_from_rerun": 0,
+      "first_pass_truncated": 2
+    }
+  ],
+  "by_source_question": [
+    {
+      "source_question_id": "G7-Q01",
+      "completed_cases": 6,
+      "predictions": 60,
+      "correct_accepted": 60,
+      "accuracy_accepted": 1.0,
+      "correct_exact": 60,
+      "accuracy_exact": 1.0,
+      "rerun_prompts": 2,
+      "selected_from_rerun": 2,
+      "first_pass_truncated": 5
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "G7-Q01-C01",
+      "source_question_id": "G7-Q01",
+      "gold_level": 3,
+      "accepted_levels": [
+        3
+      ],
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0,
+        "rerun_prompts": 2,
+        "selected_from_rerun": 2,
+        "first_pass_truncated": 2
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "source_round": 1,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "source_round": 2,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "source_round": 3,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "source_round": 4,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "source_round": 5,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "source_round": 6,
+          "prediction": 3,
+          "selected_attempt": "rerun_16392",
+          "rerun_available": true,
+          "first_pass_truncated": true,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "source_round": 7,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "source_round": 8,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "source_round": 9,
+          "prediction": 3,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "source_round": 10,
+          "prediction": 3,
+          "selected_attempt": "rerun_16392",
+          "rerun_available": true,
+          "first_pass_truncated": true,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G7-Q01-C02",
+      "source_question_id": "G7-Q01",
+      "gold_level": 5,
+      "accepted_levels": [
+        5
+      ],
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0,
+        "rerun_prompts": 0,
+        "selected_from_rerun": 0,
+        "first_pass_truncated": 2
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "source_round": 1,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "source_round": 2,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "source_round": 3,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "source_round": 4,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "source_round": 5,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": true,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "source_round": 6,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "source_round": 7,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "source_round": 8,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": true,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "source_round": 9,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "source_round": 10,
+          "prediction": 5,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G7-Q01-C03",
+      "source_question_id": "G7-Q01",
+      "gold_level": 4,
+      "accepted_levels": [
+        4
+      ],
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0,
+        "rerun_prompts": 0,
+        "selected_from_rerun": 0,
+        "first_pass_truncated": 1
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "source_round": 1,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "source_round": 2,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "source_round": 3,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "source_round": 4,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "source_round": 5,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "source_round": 6,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "source_round": 7,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "source_round": 8,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "source_round": 9,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "source_round": 10,
+          "prediction": 4,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": true,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G7-Q01-C04",
+      "source_question_id": "G7-Q01",
+      "gold_level": 1,
+      "accepted_levels": [
+        1
+      ],
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0,
+        "rerun_prompts": 0,
+        "selected_from_rerun": 0,
+        "first_pass_truncated": 0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "source_round": 1,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "source_round": 2,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "source_round": 3,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "source_round": 4,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "source_round": 5,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "source_round": 6,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "source_round": 7,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "source_round": 8,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "source_round": 9,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "source_round": 10,
+          "prediction": 1,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G7-Q01-C05",
+      "source_question_id": "G7-Q01",
+      "gold_level": 2,
+      "accepted_levels": [
+        2
+      ],
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0,
+        "rerun_prompts": 0,
+        "selected_from_rerun": 0,
+        "first_pass_truncated": 0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "source_round": 1,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "source_round": 2,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "source_round": 3,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "source_round": 4,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "source_round": 5,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "source_round": 6,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "source_round": 7,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "source_round": 8,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "source_round": 9,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "source_round": 10,
+          "prediction": 2,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    },
+    {
+      "case_id": "G7-Q01-C06",
+      "source_question_id": "G7-Q01",
+      "gold_level": 0,
+      "accepted_levels": [
+        0
+      ],
+      "score": {
+        "predictions": 10,
+        "correct_accepted": 10,
+        "accuracy_accepted": 1.0,
+        "correct_exact": 10,
+        "accuracy_exact": 1.0,
+        "rerun_prompts": 0,
+        "selected_from_rerun": 0,
+        "first_pass_truncated": 0
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "source_round": 1,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 2,
+          "source_round": 2,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 3,
+          "source_round": 3,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 4,
+          "source_round": 4,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 5,
+          "source_round": 5,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 6,
+          "source_round": 6,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 7,
+          "source_round": 7,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 8,
+          "source_round": 8,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 9,
+          "source_round": 9,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        },
+        {
+          "turn": 10,
+          "source_round": 10,
+          "prediction": 0,
+          "selected_attempt": "first_pass_8196",
+          "rerun_available": false,
+          "first_pass_truncated": false,
+          "correct_accepted": true,
+          "correct_exact": true
+        }
+      ]
+    }
+  ]
+}

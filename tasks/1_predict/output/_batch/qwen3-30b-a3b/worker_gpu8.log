@@ -1,0 +1,426 @@
+qwen3-30b-a3b shard 8/10: 370 pending
+INFO 10-11 11:42:01 [utils.py:240] non-default args: {'dtype': 'bfloat16', 'seed': 20261010, 'max_model_len': 12288, 'gpu_memory_utilization': 0.95, 'max_num_seqs': 16, 'disable_log_stats': True, 'reasoning_config': ReasoningConfig(reasoning_parser='qwen3', reasoning_start_str='', reasoning_end_str=''), 'model': '/data/scm25/model/Qwen/Qwen3-30B-A3B'}
+INFO 10-11 11:42:08 [model.py:568] Resolved architecture: Qwen3MoeForCausalLM
+INFO 10-11 11:42:08 [model.py:1697] Using max model len 12288
+INFO 10-11 11:42:08 [scheduler.py:239] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 10-11 11:42:08 [vllm.py:886] Asynchronous scheduling is enabled.
+INFO 10-11 11:42:08 [kernel.py:212] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'])
+(EngineCore pid=2342023) INFO 10-11 11:42:10 [core.py:109] Initializing a V1 LLM engine (v0.21.0) with config: model='/data/scm25/model/Qwen/Qwen3-30B-A3B', speculative_config=None, tokenizer='/data/scm25/model/Qwen/Qwen3-30B-A3B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=12288, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=20261010, served_model_name=/data/scm25/model/Qwen/Qwen3-30B-A3B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'fuse_act_padding': False}, 'max_cudagraph_capture_size': 32, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native']), enable_flashinfer_autotune=False, moe_backend='auto')
+(EngineCore pid=2342023) INFO 10-11 11:42:14 [parallel_state.py:1410] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.80.6.36:48319 backend=nccl
+(EngineCore pid=2342023) INFO 10-11 11:42:14 [parallel_state.py:1723] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0, EPLB rank N/A
+(EngineCore pid=2342023) INFO 10-11 11:42:15 [topk_topp_sampler.py:70] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0; using PyTorch-native sampler.
+(EngineCore pid=2342023) INFO 10-11 11:42:16 [gpu_model_runner.py:4857] Starting to load model /data/scm25/model/Qwen/Qwen3-30B-A3B...
+(EngineCore pid=2342023) INFO 10-11 11:42:16 [cuda.py:372] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=2342023) INFO 10-11 11:42:16 [flash_attn.py:641] Using FlashAttention version 2
+(EngineCore pid=2342023) INFO 10-11 11:42:16 [unquantized.py:288] Using FlashInfer CUTLASS Unquantized MoE backend out of potential backends: ['FlashInfer TRTLLM', 'FlashInfer CUTLASS', 'TRITON', 'BATCHED_TRITON'].
+(EngineCore pid=2342023) INFO 10-11 11:42:16 [weight_utils.py:938] Filesystem type for checkpoints: EXT4. Checkpoint size: 56.87 GiB. Available RAM: 2196.06 GiB.
+(EngineCore pid=2342023) INFO 10-11 11:42:16 [weight_utils.py:961] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:   0% Completed | 0/16 [00:00<?, ?it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:   6% Completed | 1/16 [00:00<00:06,  2.50it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  12% Completed | 2/16 [00:00<00:05,  2.63it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  19% Completed | 3/16 [00:01<00:05,  2.46it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  25% Completed | 4/16 [00:01<00:04,  2.64it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  31% Completed | 5/16 [00:01<00:04,  2.55it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  38% Completed | 6/16 [00:02<00:04,  2.38it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  44% Completed | 7/16 [00:02<00:03,  2.32it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  50% Completed | 8/16 [00:03<00:03,  2.24it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  56% Completed | 9/16 [00:03<00:03,  2.29it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  62% Completed | 10/16 [00:04<00:02,  2.28it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  69% Completed | 11/16 [00:04<00:02,  2.42it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  75% Completed | 12/16 [00:04<00:01,  2.56it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  81% Completed | 13/16 [00:05<00:01,  2.63it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  88% Completed | 14/16 [00:05<00:00,  2.77it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards:  94% Completed | 15/16 [00:05<00:00,  2.91it/s]
+(EngineCore pid=2342023) Loading safetensors checkpoint shards: 100% Completed | 16/16 [00:05<00:00,  2.68it/s]
+(EngineCore pid=2342023) 
+(EngineCore pid=2342023) INFO 10-11 11:42:22 [default_loader.py:397] Loading weights took 5.97 seconds
+(EngineCore pid=2342023) INFO 10-11 11:42:22 [unquantized.py:345] Using MoEPrepareAndFinalizeNoDPEPModular
+(EngineCore pid=2342023) INFO 10-11 11:42:23 [gpu_model_runner.py:4959] Model loading took 56.88 GiB memory and 6.359158 seconds
+(EngineCore pid=2342023) INFO 10-11 11:42:28 [backends.py:1089] Using cache directory: /home/scm25/.cache/vllm/torch_compile_cache/877413ed47/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=2342023) INFO 10-11 11:42:28 [backends.py:1148] Dynamo bytecode transform time: 4.80 s
+(EngineCore pid=2342023) INFO 10-11 11:42:31 [backends.py:378] Cache the graph of compile range (1, 16384) for later use
+(EngineCore pid=2342023) INFO 10-11 11:42:35 [backends.py:393] Compiling a graph for compile range (1, 16384) takes 6.31 s
+(EngineCore pid=2342023) INFO 10-11 11:42:38 [decorators.py:708] saved AOT compiled function to /home/scm25/.cache/vllm/torch_compile_cache/torch_aot_compile/eb4ea607f727b7ccddf9acf4930e45f0189fc84c44cfd86956c478459c6c2902/rank_0_0/model
+(EngineCore pid=2342023) INFO 10-11 11:42:38 [monitor.py:53] torch.compile took 14.79 s in total
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140] EngineCore failed to start.
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140] Traceback (most recent call last):
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1114, in run_engine_core
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return func(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 880, in __init__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     super().__init__(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 128, in __init__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     kv_cache_config = self._initialize_kv_caches(vllm_config)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return func(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 250, in _initialize_kv_caches
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     available_gpu_memory = self.model_executor.determine_available_memory()
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/executor/abstract.py", line 147, in determine_available_memory
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.collective_rpc("determine_available_memory")
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/executor/uniproc_executor.py", line 93, in collective_rpc
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     result = run_method(self.driver_worker, method, args, kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/serial_utils.py", line 510, in run_method
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return func(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return func(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py", line 392, in determine_available_memory
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     self.model_runner.profile_run()
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py", line 5948, in profile_run
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     hidden_states, last_hidden_states = self._dummy_run(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                                         ^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return func(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py", line 5616, in _dummy_run
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     outputs = self.model(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]               ^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/cuda_graph.py", line 254, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.runnable(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self._call_impl(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return forward_call(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/models/qwen3_moe.py", line 771, in forward
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     hidden_states = self.model(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                     ^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/decorators.py", line 670, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     output = self.aot_compiled_fn(self, *args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_dynamo/aot_compile.py", line 224, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.fn(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/models/qwen3_moe.py", line 478, in forward
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     def forward(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/caching.py", line 217, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.optimized_call(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "<string>", line 255, in execution_fn
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/cuda_graph.py", line 254, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.runnable(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/piecewise_backend.py", line 380, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return range_entry.runnable(*args)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_inductor/standalone_compile.py", line 122, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self._compiled_fn(*args)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1263, in _fn
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return fn(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/aot_autograd.py", line 1200, in forward
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return compiled_fn(full_args)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 580, in runtime_wrapper
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     all_outs = call_func_at_runtime_with_args(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/utils.py", line 138, in call_func_at_runtime_with_args
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     out = normalize_as_list(f(args))
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                             ^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 2298, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.compiled_fn(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 783, in wrapper
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return compiled_fn(runtime_args)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 1011, in inner_fn
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     outs = compiled_fn(args)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_inductor/output_code.py", line 656, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.current_callable(inputs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_inductor/utils.py", line 3401, in run
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     out = model(new_inputs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]           ^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/.cache/vllm/torch_compile_cache/torch_aot_compile/eb4ea607f727b7ccddf9acf4930e45f0189fc84c44cfd86956c478459c6c2902/inductor_cache/vj/cvjivdeeso6xmbrfyuvpyfnebkthjs5pk4loscsgy5kycrz6xmzc.py", line 1078, in call
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     buf4 = torch.ops.vllm.moe_forward.default(buf2, buf3, None, None, arg5_1, 0)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_ops.py", line 865, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self._op(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_compile.py", line 54, in inner
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return disable_fn(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1263, in _fn
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return fn(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 409, in __torch_dispatch__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     res = func(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]           ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_ops.py", line 865, in __call__
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self._op(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py", line 99, in _moe_forward
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return layer.runner._forward_impl(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py", line 795, in _forward_impl
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     shared_output, hidden_states = self._apply_quant_method(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py", line 538, in _apply_quant_method
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     fused_out = self._quant_method.apply(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/unquantized_fused_moe_method.py", line 286, in apply
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.forward(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/custom_op.py", line 136, in forward
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self._forward_method(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/unquantized_fused_moe_method.py", line 303, in forward_native
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.moe_kernel.apply(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py", line 1633, in apply
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return self.impl.apply(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py", line 1410, in apply
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     fused_out = self._fused_experts(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                 ^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py", line 1264, in _fused_experts
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     self.fused_experts.apply(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/experts/flashinfer_cutlass_moe.py", line 369, in apply
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     _ = flashinfer_cutlass_fused_moe(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/utils/flashinfer.py", line 99, in wrapper
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return impl(*args, **kwargs)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/fused_moe/core.py", line 794, in cutlass_fused_moe
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     return get_cutlass_fused_moe_module(device_arch).cutlass_fused_moe(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/fused_moe/core.py", line 207, in get_cutlass_fused_moe_module
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     module = gen_cutlass_fused_moe_sm120_module(use_fast_build).build_and_load()
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/core.py", line 318, in build_and_load
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     self.build(verbose, need_lock=False)
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/core.py", line 303, in build
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     self.write_ninja()
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/core.py", line 274, in write_ninja
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     content = generate_ninja_build_for_op(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/cpp_ext.py", line 216, in generate_ninja_build_for_op
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     cuda_home = get_cuda_path()
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]                 ^^^^^^^^^^^^^^^
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/cpp_ext.py", line 61, in get_cuda_path
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140]     raise RuntimeError(
+(EngineCore pid=2342023) ERROR 10-11 11:42:38 [core.py:1140] RuntimeError: Could not find nvcc and default cuda_home='/usr/local/cuda' doesn't exist
+(EngineCore pid=2342023) Process EngineCore:
+(EngineCore pid=2342023) Traceback (most recent call last):
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=2342023)     self.run()
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/multiprocessing/process.py", line 108, in run
+(EngineCore pid=2342023)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1144, in run_engine_core
+(EngineCore pid=2342023)     raise e
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1114, in run_engine_core
+(EngineCore pid=2342023)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=2342023)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=2342023)     return func(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 880, in __init__
+(EngineCore pid=2342023)     super().__init__(
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 128, in __init__
+(EngineCore pid=2342023)     kv_cache_config = self._initialize_kv_caches(vllm_config)
+(EngineCore pid=2342023)                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=2342023)     return func(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 250, in _initialize_kv_caches
+(EngineCore pid=2342023)     available_gpu_memory = self.model_executor.determine_available_memory()
+(EngineCore pid=2342023)                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/executor/abstract.py", line 147, in determine_available_memory
+(EngineCore pid=2342023)     return self.collective_rpc("determine_available_memory")
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/executor/uniproc_executor.py", line 93, in collective_rpc
+(EngineCore pid=2342023)     result = run_method(self.driver_worker, method, args, kwargs)
+(EngineCore pid=2342023)              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/serial_utils.py", line 510, in run_method
+(EngineCore pid=2342023)     return func(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(EngineCore pid=2342023)     return func(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py", line 392, in determine_available_memory
+(EngineCore pid=2342023)     self.model_runner.profile_run()
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py", line 5948, in profile_run
+(EngineCore pid=2342023)     hidden_states, last_hidden_states = self._dummy_run(
+(EngineCore pid=2342023)                                         ^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(EngineCore pid=2342023)     return func(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py", line 5616, in _dummy_run
+(EngineCore pid=2342023)     outputs = self.model(
+(EngineCore pid=2342023)               ^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/cuda_graph.py", line 254, in __call__
+(EngineCore pid=2342023)     return self.runnable(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+(EngineCore pid=2342023)     return self._call_impl(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+(EngineCore pid=2342023)     return forward_call(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/models/qwen3_moe.py", line 771, in forward
+(EngineCore pid=2342023)     hidden_states = self.model(
+(EngineCore pid=2342023)                     ^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/decorators.py", line 670, in __call__
+(EngineCore pid=2342023)     output = self.aot_compiled_fn(self, *args, **kwargs)
+(EngineCore pid=2342023)              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_dynamo/aot_compile.py", line 224, in __call__
+(EngineCore pid=2342023)     return self.fn(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/models/qwen3_moe.py", line 478, in forward
+(EngineCore pid=2342023)     def forward(
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/caching.py", line 217, in __call__
+(EngineCore pid=2342023)     return self.optimized_call(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "<string>", line 255, in execution_fn
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/cuda_graph.py", line 254, in __call__
+(EngineCore pid=2342023)     return self.runnable(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/compilation/piecewise_backend.py", line 380, in __call__
+(EngineCore pid=2342023)     return range_entry.runnable(*args)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_inductor/standalone_compile.py", line 122, in __call__
+(EngineCore pid=2342023)     return self._compiled_fn(*args)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1263, in _fn
+(EngineCore pid=2342023)     return fn(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/aot_autograd.py", line 1200, in forward
+(EngineCore pid=2342023)     return compiled_fn(full_args)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 580, in runtime_wrapper
+(EngineCore pid=2342023)     all_outs = call_func_at_runtime_with_args(
+(EngineCore pid=2342023)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/utils.py", line 138, in call_func_at_runtime_with_args
+(EngineCore pid=2342023)     out = normalize_as_list(f(args))
+(EngineCore pid=2342023)                             ^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 2298, in __call__
+(EngineCore pid=2342023)     return self.compiled_fn(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 783, in wrapper
+(EngineCore pid=2342023)     return compiled_fn(runtime_args)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 1011, in inner_fn
+(EngineCore pid=2342023)     outs = compiled_fn(args)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_inductor/output_code.py", line 656, in __call__
+(EngineCore pid=2342023)     return self.current_callable(inputs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_inductor/utils.py", line 3401, in run
+(EngineCore pid=2342023)     out = model(new_inputs)
+(EngineCore pid=2342023)           ^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/.cache/vllm/torch_compile_cache/torch_aot_compile/eb4ea607f727b7ccddf9acf4930e45f0189fc84c44cfd86956c478459c6c2902/inductor_cache/vj/cvjivdeeso6xmbrfyuvpyfnebkthjs5pk4loscsgy5kycrz6xmzc.py", line 1078, in call
+(EngineCore pid=2342023)     buf4 = torch.ops.vllm.moe_forward.default(buf2, buf3, None, None, arg5_1, 0)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_ops.py", line 865, in __call__
+(EngineCore pid=2342023)     return self._op(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_compile.py", line 54, in inner
+(EngineCore pid=2342023)     return disable_fn(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1263, in _fn
+(EngineCore pid=2342023)     return fn(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 409, in __torch_dispatch__
+(EngineCore pid=2342023)     res = func(*args, **kwargs)
+(EngineCore pid=2342023)           ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/torch/_ops.py", line 865, in __call__
+(EngineCore pid=2342023)     return self._op(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py", line 99, in _moe_forward
+(EngineCore pid=2342023)     return layer.runner._forward_impl(
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py", line 795, in _forward_impl
+(EngineCore pid=2342023)     shared_output, hidden_states = self._apply_quant_method(
+(EngineCore pid=2342023)                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py", line 538, in _apply_quant_method
+(EngineCore pid=2342023)     fused_out = self._quant_method.apply(
+(EngineCore pid=2342023)                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/unquantized_fused_moe_method.py", line 286, in apply
+(EngineCore pid=2342023)     return self.forward(
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/custom_op.py", line 136, in forward
+(EngineCore pid=2342023)     return self._forward_method(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/unquantized_fused_moe_method.py", line 303, in forward_native
+(EngineCore pid=2342023)     return self.moe_kernel.apply(
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py", line 1633, in apply
+(EngineCore pid=2342023)     return self.impl.apply(
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py", line 1410, in apply
+(EngineCore pid=2342023)     fused_out = self._fused_experts(
+(EngineCore pid=2342023)                 ^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py", line 1264, in _fused_experts
+(EngineCore pid=2342023)     self.fused_experts.apply(
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/experts/flashinfer_cutlass_moe.py", line 369, in apply
+(EngineCore pid=2342023)     _ = flashinfer_cutlass_fused_moe(
+(EngineCore pid=2342023)         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/utils/flashinfer.py", line 99, in wrapper
+(EngineCore pid=2342023)     return impl(*args, **kwargs)
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/fused_moe/core.py", line 794, in cutlass_fused_moe
+(EngineCore pid=2342023)     return get_cutlass_fused_moe_module(device_arch).cutlass_fused_moe(
+(EngineCore pid=2342023)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/fused_moe/core.py", line 207, in get_cutlass_fused_moe_module
+(EngineCore pid=2342023)     module = gen_cutlass_fused_moe_sm120_module(use_fast_build).build_and_load()
+(EngineCore pid=2342023)              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/core.py", line 318, in build_and_load
+(EngineCore pid=2342023)     self.build(verbose, need_lock=False)
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/core.py", line 303, in build
+(EngineCore pid=2342023)     self.write_ninja()
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/core.py", line 274, in write_ninja
+(EngineCore pid=2342023)     content = generate_ninja_build_for_op(
+(EngineCore pid=2342023)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/cpp_ext.py", line 216, in generate_ninja_build_for_op
+(EngineCore pid=2342023)     cuda_home = get_cuda_path()
+(EngineCore pid=2342023)                 ^^^^^^^^^^^^^^^
+(EngineCore pid=2342023)   File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/flashinfer/jit/cpp_ext.py", line 61, in get_cuda_path
+(EngineCore pid=2342023)     raise RuntimeError(
+(EngineCore pid=2342023) RuntimeError: Could not find nvcc and default cuda_home='/usr/local/cuda' doesn't exist
+Traceback (most recent call last):
+  File "/home/scm25/research/EvoCH/tasks/1_predict/src/run_qwen3_first_pass_all.py", line 235, in <module>
+    main()
+  File "/home/scm25/research/EvoCH/tasks/1_predict/src/run_qwen3_first_pass_all.py", line 231, in main
+    run(args.model, args.shard_index, args.shard_count, args.batch_size)
+  File "/home/scm25/research/EvoCH/tasks/1_predict/src/run_qwen3_first_pass_all.py", line 122, in run
+    llm = LLM(
+          ^^^^
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/entrypoints/llm.py", line 381, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/llm_engine.py", line 170, in from_engine_args
+    return cls(
+           ^^^^
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/llm_engine.py", line 104, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 101, in make_client
+    return SyncMPClient(vllm_config, executor_class, log_stats)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 723, in __init__
+    super().__init__(
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+    with launch_core_engines(
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/utils.py", line 1128, in launch_core_engines
+    wait_for_engine_startup(
+  File "/home/scm25/miniconda3/envs/scm/lib/python3.11/site-packages/vllm/v1/engine/utils.py", line 1187, in wait_for_engine_startup
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
