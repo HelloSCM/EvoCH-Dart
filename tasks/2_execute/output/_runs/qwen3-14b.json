@@ -1,0 +1,107 @@
+{
+  "model": "qwen3-14b",
+  "model_path": "/data/scm25/model/Qwen/Qwen3-14B",
+  "started_at_utc": "2026-10-12T03:48:16+00:00",
+  "finished_at_utc": "2026-10-12T08:20:09+00:00",
+  "elapsed_seconds": 16313.722,
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "max_num_seqs_per_worker": 24,
+  "pending_cases_at_start": 945,
+  "coverage_by_game": {
+    "g1": 150,
+    "g2": 15,
+    "g3": 300,
+    "g4": 150,
+    "g5": 150,
+    "g6": 150,
+    "g7": 15,
+    "g8": 15
+  },
+  "expected_cases": 945,
+  "completed_cases": 945,
+  "workers": [
+    {
+      "gpu": 0,
+      "completed_cases": 94,
+      "worker_elapsed_seconds": 16259.922,
+      "status": "complete"
+    },
+    {
+      "gpu": 1,
+      "completed_cases": 97,
+      "worker_elapsed_seconds": 16285.817,
+      "status": "complete"
+    },
+    {
+      "gpu": 2,
+      "completed_cases": 93,
+      "worker_elapsed_seconds": 16223.805,
+      "status": "complete"
+    },
+    {
+      "gpu": 3,
+      "completed_cases": 92,
+      "worker_elapsed_seconds": 16278.497,
+      "status": "complete"
+    },
+    {
+      "gpu": 4,
+      "completed_cases": 96,
+      "worker_elapsed_seconds": 16221.788,
+      "status": "complete"
+    },
+    {
+      "gpu": 5,
+      "completed_cases": 95,
+      "worker_elapsed_seconds": 16307.889,
+      "status": "complete"
+    },
+    {
+      "gpu": 6,
+      "completed_cases": 94,
+      "worker_elapsed_seconds": 16304.21,
+      "status": "complete"
+    },
+    {
+      "gpu": 7,
+      "completed_cases": 95,
+      "worker_elapsed_seconds": 16255.699,
+      "status": "complete"
+    },
+    {
+      "gpu": 8,
+      "completed_cases": 97,
+      "worker_elapsed_seconds": 16199.315,
+      "status": "complete"
+    },
+    {
+      "gpu": 9,
+      "completed_cases": 92,
+      "worker_elapsed_seconds": 16257.364,
+      "status": "complete"
+    }
+  ],
+  "worker_exit_codes": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0
+  }
+}

@@ -1,0 +1,147 @@
+START 2026-10-12T12:37:43+00:00 gpu=5 model=qwen3-8b
+INFO 10-12 12:37:50 [utils.py:240] non-default args: {'dtype': 'bfloat16', 'seed': 20261011, 'max_model_len': 12288, 'gpu_memory_utilization': 0.95, 'max_num_seqs': 24, 'disable_log_stats': True, 'structured_outputs_config': StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='qwen3', reasoning_parser_plugin='', enable_in_reasoning=False), 'reasoning_config': ReasoningConfig(reasoning_parser='qwen3', reasoning_start_str='', reasoning_end_str=''), 'model': '/data/scm25/model/Qwen/Qwen3-8B'}
+INFO 10-12 12:37:50 [model.py:568] Resolved architecture: Qwen3ForCausalLM
+INFO 10-12 12:37:50 [model.py:1697] Using max model len 12288
+INFO 10-12 12:37:50 [scheduler.py:239] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 10-12 12:37:50 [vllm.py:886] Asynchronous scheduling is enabled.
+INFO 10-12 12:37:50 [kernel.py:212] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'])
+(EngineCore pid=3426434) INFO 10-12 12:37:52 [core.py:109] Initializing a V1 LLM engine (v0.21.0) with config: model='/data/scm25/model/Qwen/Qwen3-8B', speculative_config=None, tokenizer='/data/scm25/model/Qwen/Qwen3-8B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=12288, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='qwen3', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=20261011, served_model_name=/data/scm25/model/Qwen/Qwen3-8B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'fuse_act_padding': False}, 'max_cudagraph_capture_size': 48, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native']), enable_flashinfer_autotune=False, moe_backend='auto')
+(EngineCore pid=3426434) INFO 10-12 12:37:55 [parallel_state.py:1410] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.80.6.36:42415 backend=nccl
+(EngineCore pid=3426434) INFO 10-12 12:37:55 [parallel_state.py:1723] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=3426434) INFO 10-12 12:37:57 [topk_topp_sampler.py:70] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0; using PyTorch-native sampler.
+(EngineCore pid=3426434) INFO 10-12 12:37:57 [gpu_model_runner.py:4857] Starting to load model /data/scm25/model/Qwen/Qwen3-8B...
+(EngineCore pid=3426434) INFO 10-12 12:37:57 [cuda.py:372] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=3426434) INFO 10-12 12:37:57 [flash_attn.py:641] Using FlashAttention version 2
+(EngineCore pid=3426434) INFO 10-12 12:37:57 [weight_utils.py:938] Filesystem type for checkpoints: EXT4. Checkpoint size: 15.26 GiB. Available RAM: 2198.59 GiB.
+(EngineCore pid=3426434) INFO 10-12 12:37:57 [weight_utils.py:961] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+(EngineCore pid=3426434) Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+(EngineCore pid=3426434) Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:00<00:01,  3.80it/s]
+(EngineCore pid=3426434) Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:00<00:00,  3.57it/s]
+(EngineCore pid=3426434) Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:00<00:00,  3.44it/s]
+(EngineCore pid=3426434) Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:01<00:00,  3.89it/s]
+(EngineCore pid=3426434) Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:01<00:00,  4.39it/s]
+(EngineCore pid=3426434) 
+(EngineCore pid=3426434) INFO 10-12 12:37:59 [default_loader.py:397] Loading weights took 1.15 seconds
+(EngineCore pid=3426434) INFO 10-12 12:37:59 [gpu_model_runner.py:4959] Model loading took 15.27 GiB memory and 1.568674 seconds
+(EngineCore pid=3426434) INFO 10-12 12:38:01 [backends.py:1089] Using cache directory: /home/scm25/.cache/vllm/torch_compile_cache/d3813fa719/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=3426434) INFO 10-12 12:38:01 [backends.py:1148] Dynamo bytecode transform time: 1.26 s
+(EngineCore pid=3426434) INFO 10-12 12:38:02 [backends.py:292] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 1.385 s
+(EngineCore pid=3426434) INFO 10-12 12:38:02 [decorators.py:311] Directly load AOT compilation from path /home/scm25/.cache/vllm/torch_compile_cache/torch_aot_compile/59bc2f0fac98e0a0ccb4295364f57ef5bdf6e6c30803e6a5e16e4bff0d1a1e42/rank_0_0/model
+(EngineCore pid=3426434) INFO 10-12 12:38:02 [monitor.py:53] torch.compile took 2.81 s in total
+(EngineCore pid=3426434) INFO 10-12 12:38:03 [monitor.py:81] Initial profiling/warmup run took 0.08 s
+(EngineCore pid=3426434) INFO 10-12 12:38:04 [gpu_model_runner.py:6063] Profiling CUDA graph memory: PIECEWISE=9 (largest=48), FULL=6 (largest=24)
+(EngineCore pid=3426434) INFO 10-12 12:38:05 [gpu_model_runner.py:6142] Estimated CUDA graph memory: 0.09 GiB total
+(EngineCore pid=3426434) INFO 10-12 12:38:06 [gpu_worker.py:462] Available KV cache memory: 73.14 GiB
+(EngineCore pid=3426434) INFO 10-12 12:38:06 [gpu_worker.py:477] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9500 is equivalent to --gpu-memory-utilization=0.9491 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.9509. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+(EngineCore pid=3426434) INFO 10-12 12:38:06 [kv_cache_utils.py:1710] GPU KV cache size: 532,624 tokens
+(EngineCore pid=3426434) INFO 10-12 12:38:06 [kv_cache_utils.py:1711] Maximum concurrency for 12,288 tokens per request: 43.35x
+(EngineCore pid=3426434) INFO 10-12 12:38:06 [kernel_warmup.py:44] Skipping FlashInfer autotune because it is disabled.
+(EngineCore pid=3426434) Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/9 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  67%|██████▋   | 6/9 [00:00<00:00, 50.76it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 9/9 [00:00<00:00, 46.98it/s]
+(EngineCore pid=3426434) Capturing CUDA graphs (decode, FULL):   0%|          | 0/6 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 6/6 [00:00<00:00, 57.60it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 6/6 [00:00<00:00, 57.51it/s]
+(EngineCore pid=3426434) INFO 10-12 12:38:07 [gpu_model_runner.py:6243] Graph capturing finished in 1 secs, took 0.09 GiB
+(EngineCore pid=3426434) INFO 10-12 12:38:07 [gpu_worker.py:621] CUDA graph pool memory: 0.09 GiB (actual), 0.09 GiB (estimated), difference: 0.0 GiB (0.0%).
+(EngineCore pid=3426434) INFO 10-12 12:38:07 [jit_monitor.py:54] Kernel JIT monitor activated — Triton JIT compilations during inference will be logged as warnings.
+(EngineCore pid=3426434) INFO 10-12 12:38:07 [core.py:299] init engine (profile, create kv cache, warmup model) took 7.51 s (compilation: 2.81 s)
+(EngineCore pid=3426434) INFO 10-12 12:38:07 [kernel.py:212] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'])
+READY 2026-10-12T12:38:07+00:00 gpu=5 load_seconds=23.83
+INFO 10-12 12:38:08 [hf.py:483] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+(EngineCore pid=3426434) WARNING 10-12 12:38:08 [jit_monitor.py:103] Triton kernel JIT compilation during inference: _compute_slot_mapping_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=3426434) WARNING 10-12 12:38:08 [jit_monitor.py:103] Triton kernel JIT compilation during inference: apply_token_bitmask_inplace_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+DONE 2026-10-12T12:40:37+00:00 gpu=5 g4 G4-3F-Q01-P2-A0-B4 seconds=150.209
+DONE 2026-10-12T12:43:05+00:00 gpu=5 g4 G4-3F-Q01-P2-A4-B5 seconds=147.503
+DONE 2026-10-12T12:45:33+00:00 gpu=5 g4 G4-3F-Q02-P2-A2-B4 seconds=148.468
+DONE 2026-10-12T12:48:01+00:00 gpu=5 g4 G4-3F-Q03-P2-A0-B5 seconds=147.844
+DONE 2026-10-12T12:50:17+00:00 gpu=5 g4 G4-3F-Q03-P2-A3-B5 seconds=135.991
+DONE 2026-10-12T12:52:48+00:00 gpu=5 g4 G4-3F-Q04-P2-A1-B4 seconds=150.805
+DONE 2026-10-12T12:55:19+00:00 gpu=5 g4 G4-3F-Q05-P2-A0-B2 seconds=150.853
+DONE 2026-10-12T12:57:47+00:00 gpu=5 g4 G4-3F-Q05-P2-A3-B4 seconds=148.229
+DONE 2026-10-12T13:00:12+00:00 gpu=5 g4 G4-4F-Q01-P2-A1-B4 seconds=144.484
+DONE 2026-10-12T13:02:37+00:00 gpu=5 g4 G4-4F-Q02-P2-A0-B3 seconds=145.104
+DONE 2026-10-12T13:04:50+00:00 gpu=5 g4 G4-4F-Q02-P2-A2-B5 seconds=133.053
+DONE 2026-10-12T13:07:17+00:00 gpu=5 g4 G4-4F-Q03-P2-A1-B3 seconds=147.098
+DONE 2026-10-12T13:09:37+00:00 gpu=5 g4 G4-4F-Q04-P2-A0-B4 seconds=140.074
+DONE 2026-10-12T13:11:55+00:00 gpu=5 g4 G4-4F-Q04-P2-A2-B5 seconds=137.955
+DONE 2026-10-12T13:14:17+00:00 gpu=5 g4 G4-4F-Q05-P2-A1-B4 seconds=142.279
+DONE 2026-10-12T13:16:29+00:00 gpu=5 g6 G6-Q01-P2-A0-B2 seconds=132.214
+DONE 2026-10-12T13:18:32+00:00 gpu=5 g6 G6-Q01-P2-A3-B4 seconds=122.611
+DONE 2026-10-12T13:20:32+00:00 gpu=5 g6 G6-Q02-P2-A1-B5 seconds=120.412
+DONE 2026-10-12T13:22:40+00:00 gpu=5 g6 G6-Q03-P2-A0-B4 seconds=127.814
+DONE 2026-10-12T13:24:23+00:00 gpu=5 g6 G6-Q03-P2-A3-B5 seconds=102.357
+DONE 2026-10-12T13:26:33+00:00 gpu=5 g6 G6-Q04-P2-A1-B3 seconds=130.703
+DONE 2026-10-12T13:28:42+00:00 gpu=5 g6 G6-Q05-P2-A0-B3 seconds=128.876
+DONE 2026-10-12T13:30:36+00:00 gpu=5 g6 G6-Q05-P2-A3-B5 seconds=113.971
+DONE 2026-10-12T13:32:48+00:00 gpu=5 g6 G6-Q06-P2-A1-B3 seconds=131.619
+DONE 2026-10-12T13:34:47+00:00 gpu=5 g6 G6-Q07-P2-A0-B4 seconds=119.072
+DONE 2026-10-12T13:36:48+00:00 gpu=5 g6 G6-Q07-P2-A2-B4 seconds=120.666
+DONE 2026-10-12T13:39:02+00:00 gpu=5 g6 G6-Q08-P2-A1-B2 seconds=134.401
+DONE 2026-10-12T13:41:09+00:00 gpu=5 g6 G6-Q09-P2-A0-B1 seconds=126.806
+DONE 2026-10-12T13:42:51+00:00 gpu=5 g6 G6-Q09-P2-A2-B4 seconds=101.957
+DONE 2026-10-12T13:44:50+00:00 gpu=5 g6 G6-Q10-P2-A0-B5 seconds=119.621
+DONE 2026-10-12T13:46:47+00:00 gpu=5 g6 G6-Q10-P2-A4-B5 seconds=117.145
+DONE 2026-10-12T13:48:49+00:00 gpu=5 g5 G5-K10-Q01-P2-A1-B5 seconds=121.673
+DONE 2026-10-12T13:50:51+00:00 gpu=5 g5 G5-K10-Q02-P2-A0-B4 seconds=121.764
+DONE 2026-10-12T13:52:51+00:00 gpu=5 g5 G5-K10-Q02-P2-A3-B5 seconds=120.384
+DONE 2026-10-12T13:55:03+00:00 gpu=5 g5 G5-K10-Q03-P2-A1-B5 seconds=132.212
+DONE 2026-10-12T13:57:16+00:00 gpu=5 g5 G5-K10-Q04-P2-A0-B4 seconds=132.298
+DONE 2026-10-12T13:59:30+00:00 gpu=5 g5 G5-K10-Q04-P2-A3-B4 seconds=134.435
+DONE 2026-10-12T14:01:37+00:00 gpu=5 g5 G5-K10-Q05-P2-A1-B4 seconds=126.794
+DONE 2026-10-12T14:03:43+00:00 gpu=5 g5 G5-K20-Q01-P2-A0-B1 seconds=126.453
+DONE 2026-10-12T14:05:45+00:00 gpu=5 g5 G5-K20-Q01-P2-A2-B4 seconds=121.723
+DONE 2026-10-12T14:07:58+00:00 gpu=5 g5 G5-K20-Q02-P2-A1-B2 seconds=133.182
+DONE 2026-10-12T14:10:12+00:00 gpu=5 g5 G5-K20-Q03-P2-A0-B1 seconds=133.115
+DONE 2026-10-12T14:12:20+00:00 gpu=5 g5 G5-K20-Q03-P2-A2-B4 seconds=128.649
+DONE 2026-10-12T14:14:28+00:00 gpu=5 g5 G5-K20-Q04-P2-A1-B2 seconds=128.105
+DONE 2026-10-12T14:16:38+00:00 gpu=5 g5 G5-K20-Q05-P2-A0-B1 seconds=129.393
+DONE 2026-10-12T14:18:43+00:00 gpu=5 g5 G5-K20-Q05-P2-A2-B4 seconds=125.582
+DONE 2026-10-12T14:19:45+00:00 gpu=5 g1 G1-Q01-P2-A1-B4 seconds=61.776
+DONE 2026-10-12T14:20:30+00:00 gpu=5 g1 G1-Q02-P2-A2-B3 seconds=44.877
+DONE 2026-10-12T14:21:12+00:00 gpu=5 g1 G1-Q03-P2-A0-B1 seconds=42.03
+DONE 2026-10-12T14:22:06+00:00 gpu=5 g1 G1-Q03-P2-A2-B4 seconds=54.214
+DONE 2026-10-12T14:23:12+00:00 gpu=5 g1 G1-Q04-P2-A1-B3 seconds=66.06
+DONE 2026-10-12T14:24:23+00:00 gpu=5 g1 G1-Q05-P2-A0-B5 seconds=71.257
+DONE 2026-10-12T14:25:42+00:00 gpu=5 g1 G1-Q06-P2-A0-B2 seconds=78.657
+DONE 2026-10-12T14:27:07+00:00 gpu=5 g1 G1-Q06-P2-A3-B5 seconds=85.352
+DONE 2026-10-12T14:28:53+00:00 gpu=5 g1 G1-Q07-P2-A2-B4 seconds=105.879
+DONE 2026-10-12T14:29:57+00:00 gpu=5 g1 G1-Q08-P2-A2-B3 seconds=63.721
+DONE 2026-10-12T14:31:07+00:00 gpu=5 g1 G1-Q09-P2-A0-B4 seconds=69.981
+DONE 2026-10-12T14:32:34+00:00 gpu=5 g1 G1-Q09-P2-A4-B5 seconds=86.811
+DONE 2026-10-12T14:34:03+00:00 gpu=5 g1 G1-Q10-P2-A2-B5 seconds=88.758
+DONE 2026-10-12T14:34:29+00:00 gpu=5 g7 G7-Q01-OPP-A1-B5 seconds=26.637
+DONE 2026-10-12T14:34:58+00:00 gpu=5 g7 G7-Q01-OPP-A3-B4 seconds=28.312
+DONE 2026-10-12T14:35:58+00:00 gpu=5 g8 G8-Q01-OPP-A0-B5 seconds=60.501
+DONE 2026-10-12T14:36:47+00:00 gpu=5 g8 G8-Q01-OPP-A4-B5 seconds=48.688
+DONE 2026-10-12T14:37:41+00:00 gpu=5 g2 G2-Q01-P2-A1-B5 seconds=54.175
+(EngineCore pid=3426434) WARNING 10-12 14:38:46 [jit_monitor.py:103] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+DONE 2026-10-12T14:39:51+00:00 gpu=5 g3 G3-Q01-P2-A1-B3 seconds=129.625
+DONE 2026-10-12T14:41:56+00:00 gpu=5 g3 G3-Q02-P2-A0-B3 seconds=125.13
+DONE 2026-10-12T14:43:53+00:00 gpu=5 g3 G3-Q02-P2-A2-B5 seconds=117.39
+DONE 2026-10-12T14:46:07+00:00 gpu=5 g3 G3-Q03-P2-A1-B3 seconds=134.171
+DONE 2026-10-12T14:48:00+00:00 gpu=5 g3 G3-Q04-P2-A0-B5 seconds=113.143
+DONE 2026-10-12T14:50:02+00:00 gpu=5 g3 G3-Q04-P2-A3-B4 seconds=121.491
+DONE 2026-10-12T14:51:51+00:00 gpu=5 g3 G3-Q05-P2-A1-B5 seconds=108.658
+DONE 2026-10-12T14:53:34+00:00 gpu=5 g3 G3-Q06-P2-A0-B1 seconds=103.365
+DONE 2026-10-12T14:55:16+00:00 gpu=5 g3 G3-Q06-P2-A2-B4 seconds=102.377
+DONE 2026-10-12T14:57:04+00:00 gpu=5 g3 G3-Q07-P2-A0-B5 seconds=107.614
+DONE 2026-10-12T14:58:49+00:00 gpu=5 g3 G3-Q07-P2-A3-B5 seconds=105.311
+DONE 2026-10-12T15:00:38+00:00 gpu=5 g3 G3-Q08-P2-A1-B4 seconds=109.042
+DONE 2026-10-12T15:02:31+00:00 gpu=5 g3 G3-Q09-P2-A0-B1 seconds=112.273
+DONE 2026-10-12T15:04:28+00:00 gpu=5 g3 G3-Q09-P2-A2-B4 seconds=117.571
+DONE 2026-10-12T15:06:50+00:00 gpu=5 g3 G3-Q10-P2-A1-B2 seconds=141.506
+DONE 2026-10-12T15:08:56+00:00 gpu=5 g3 G3-Q11-P2-A0-B3 seconds=126.112
+DONE 2026-10-12T15:10:58+00:00 gpu=5 g3 G3-Q11-P2-A3-B4 seconds=122.321
+DONE 2026-10-12T15:12:58+00:00 gpu=5 g3 G3-Q12-P2-A1-B5 seconds=119.774
+DONE 2026-10-12T15:14:58+00:00 gpu=5 g3 G3-Q13-P2-A0-B4 seconds=120.118
+DONE 2026-10-12T15:16:54+00:00 gpu=5 g3 G3-Q13-P2-A4-B5 seconds=115.816
+DONE 2026-10-12T15:18:52+00:00 gpu=5 g3 G3-Q14-P2-A2-B3 seconds=117.863
+DONE 2026-10-12T15:20:44+00:00 gpu=5 g3 G3-Q15-P2-A0-B5 seconds=112.537
+DONE 2026-10-12T15:22:38+00:00 gpu=5 g3 G3-Q15-P2-A3-B5 seconds=114.008
+DONE 2026-10-12T15:24:33+00:00 gpu=5 g3 G3-Q16-P2-A1-B4 seconds=115.21
+DONE 2026-10-12T15:26:43+00:00 gpu=5 g3 G3-Q17-P2-A0-B2 seconds=129.901
+DONE 2026-10-12T15:28:17+00:00 gpu=5 g3 G3-Q17-P2-A3-B5 seconds=93.448
+DONE 2026-10-12T15:29:57+00:00 gpu=5 g3 G3-Q18-P2-A1-B5 seconds=100.562
+DONE 2026-10-12T15:32:20+00:00 gpu=5 g3 G3-Q19-P2-A0-B2 seconds=142.476
+DONE 2026-10-12T15:33:59+00:00 gpu=5 g3 G3-Q19-P2-A3-B5 seconds=98.707
+DONE 2026-10-12T15:35:35+00:00 gpu=5 g3 G3-Q20-P2-A1-B4 seconds=96.923
+STOP 2026-10-12T15:35:35+00:00 gpu=5 cases=94
+(EngineCore pid=3426434) INFO 10-12 15:35:35 [core.py:1242] Shutdown initiated (timeout=0)
+(EngineCore pid=3426434) INFO 10-12 15:35:35 [core.py:1265] Shutdown complete
